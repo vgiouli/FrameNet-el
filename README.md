@@ -90,3 +90,12 @@ with open("frames.json", encoding="utf-8") as f:
 frames = data["frames"]
 print(frames[0]["frame"])
 
+---
+
+## Contributors
+
+---
+
+## Contact
+Voula Giouli pgiouli@del.auth.gr
+
