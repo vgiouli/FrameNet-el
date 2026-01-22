@@ -77,6 +77,19 @@ Version v0.2 **does not yet include**:
 
 These aspects are planned for future releases.
 
+## Contributors
+
+Voula Giouli, Aristotle University of Thessaloniki and Institute for Language & Speech Processing, ATHENA RC, Greece
+Vera Pitsilidou, National & Kapodistrian University of Athens, Greece
+Hephestion Christopoulos, Aristotle University of Thessaloniki, Greece
+
+---
+
+## Contact
+Voula Giouli pgiouli@del.auth.gr
+
+
+
 ---
 
 ## Example Usage
@@ -91,11 +104,4 @@ frames = data["frames"]
 print(frames[0]["frame"])
 
 ---
-
-## Contributors
-
----
-
-## Contact
-Voula Giouli pgiouli@del.auth.gr
 
