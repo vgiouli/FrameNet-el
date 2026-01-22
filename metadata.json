@@ -1,0 +1,12 @@
+﻿{
+  "name": "FrameNet-EL",
+  "version": "0.1",
+  "release_date": "2026-01-22",
+  "language": "el",
+  "frames": 47,
+  "lexical_units": 261,
+  "format": "JSON",
+  "status": "beta",
+  "inspired_by": "Berkeley FrameNet",
+  "license": "TBD"
+}
