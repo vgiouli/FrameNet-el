@@ -43,7 +43,7 @@ Each LU entry contains:
 
 ---
 
-## Statistics (v0.1)
+## Statistics (v0.2)
 
 - Language: Greek (`el`)
 - Number of Frames: **90**
