@@ -1,1829 +1,1941 @@
 [
   {
     "id": "1",
-    "name": "επιφέρω.v",
-    "lemma": "επιφέρω",
-    "pos": "v",
-    "frame": "Causation"
-  },
-  {
-    "id": "2",
-    "name": "οδηγώ.v",
-    "lemma": "οδηγώ",
-    "pos": "v",
-    "frame": "Causation"
-  },
-  {
-    "id": "3",
-    "name": "προκαλώ.adj",
-    "lemma": "προκαλώ",
-    "pos": "adj",
-    "frame": "Causation"
-  },
-  {
-    "id": "4",
-    "name": "προκαλώ.v",
-    "lemma": "προκαλώ",
-    "pos": "v",
-    "frame": "Causation"
-  },
-  {
-    "id": "5",
-    "name": "φέρνω.v",
-    "lemma": "φέρνω",
-    "pos": "v",
-    "frame": "Causation"
-  },
-  {
-    "id": "6",
-    "name": "επίτευξη.n",
-    "lemma": "επίτευξη",
-    "pos": "n",
-    "frame": "Accomplishment"
-  },
-  {
-    "id": "7",
-    "name": "επιτυγχάνω.v",
-    "lemma": "επιτυγχάνω",
-    "pos": "v",
-    "frame": "Accomplishment"
-  },
-  {
-    "id": "8",
-    "name": "κατορθώνω.v",
-    "lemma": "κατορθώνω",
-    "pos": "v",
-    "frame": "Accomplishment"
-  },
-  {
-    "id": "9",
-    "name": "ολοκληρώνω.v",
-    "lemma": "ολοκληρώνω",
-    "pos": "v",
-    "frame": "Accomplishment"
-  },
-  {
-    "id": "10",
-    "name": "πετυχαίνω.v",
-    "lemma": "πετυχαίνω",
-    "pos": "v",
-    "frame": "Accomplishment"
-  },
-  {
-    "id": "11",
-    "name": "αλλάζω.v",
-    "lemma": "αλλάζω",
-    "pos": "v",
-    "frame": "Change_of_state"
-  },
-  {
-    "id": "12",
-    "name": "γίνομαι.v",
-    "lemma": "γίνομαι",
-    "pos": "v",
-    "frame": "Change_of_state"
-  },
-  {
-    "id": "13",
-    "name": "εξελίσσομαι.v",
-    "lemma": "εξελίσσομαι",
-    "pos": "v",
-    "frame": "Change_of_state"
-  },
-  {
-    "id": "14",
-    "name": "μεταβάλλομαι.v",
-    "lemma": "μεταβάλλομαι",
-    "pos": "v",
-    "frame": "Change_of_state"
-  },
-  {
-    "id": "15",
-    "name": "μετατρέπομαι.v",
-    "lemma": "μετατρέπομαι",
-    "pos": "v",
-    "frame": "Change_of_state"
-  },
-  {
-    "id": "16",
-    "name": "βρίσκομαι_σε_εξέλιξη.v",
-    "lemma": "βρίσκομαι_σε_εξέλιξη",
-    "pos": "v",
-    "frame": "Activity_ongoing"
-  },
-  {
-    "id": "17",
-    "name": "διεξάγω.v",
-    "lemma": "διεξάγω",
-    "pos": "v",
-    "frame": "Activity_ongoing"
-  },
-  {
-    "id": "18",
-    "name": "εκτελώ.v",
-    "lemma": "εκτελώ",
-    "pos": "v",
-    "frame": "Activity_ongoing"
-  },
-  {
-    "id": "19",
-    "name": "συνεχίζω.v",
-    "lemma": "συνεχίζω",
-    "pos": "v",
-    "frame": "Activity_ongoing"
-  },
-  {
-    "id": "20",
-    "name": "αξιοποιώ.v",
-    "lemma": "αξιοποιώ",
-    "pos": "v",
-    "frame": "Using"
-  },
-  {
-    "id": "21",
-    "name": "κάνω_χρήση.n",
-    "lemma": "κάνω_χρήση",
-    "pos": "n",
-    "frame": "Using"
-  },
-  {
-    "id": "22",
-    "name": "μεταχειρίζομαι.v",
-    "lemma": "μεταχειρίζομαι",
-    "pos": "v",
-    "frame": "Using"
-  },
-  {
-    "id": "23",
-    "name": "χρήστης.n",
-    "lemma": "χρήστης",
-    "pos": "n",
-    "frame": "Using"
-  },
-  {
-    "id": "24",
-    "name": "χρήστρια.n",
-    "lemma": "χρήστρια",
-    "pos": "n",
-    "frame": "Using"
-  },
-  {
-    "id": "25",
-    "name": "χρησιμοποιώ.v",
-    "lemma": "χρησιμοποιώ",
-    "pos": "v",
-    "frame": "Using"
-  },
-  {
-    "id": "26",
-    "name": "έχω.v",
-    "lemma": "έχω",
-    "pos": "v",
-    "frame": "Possession"
-  },
-  {
-    "id": "27",
-    "name": "ανήκω.v",
-    "lemma": "ανήκω",
-    "pos": "v",
-    "frame": "Possession"
-  },
-  {
-    "id": "28",
-    "name": "ιδιοκτήτης.n",
-    "lemma": "ιδιοκτήτης",
-    "pos": "n",
-    "frame": "Possession"
-  },
-  {
-    "id": "29",
-    "name": "ιδιοκτήτρια.n",
-    "lemma": "ιδιοκτήτρια",
-    "pos": "n",
-    "frame": "Possession"
-  },
-  {
-    "id": "30",
-    "name": "ιδιοκτησία.n",
-    "lemma": "ιδιοκτησία",
-    "pos": "n",
-    "frame": "Possession"
-  },
-  {
-    "id": "31",
-    "name": "κατέχω.v",
-    "lemma": "κατέχω",
-    "pos": "v",
-    "frame": "Possession"
-  },
-  {
-    "id": "32",
-    "name": "κτήση.n",
-    "lemma": "κτήση",
-    "pos": "n",
-    "frame": "Possession"
-  },
-  {
-    "id": "33",
-    "name": "για_να.conj",
-    "lemma": "για_να",
-    "pos": "conj",
-    "frame": "Purpose"
-  },
-  {
-    "id": "34",
-    "name": "επιδιώκω.v",
-    "lemma": "επιδιώκω",
-    "pos": "v",
-    "frame": "Purpose"
-  },
-  {
-    "id": "35",
-    "name": "με_σκοπό.conj",
-    "lemma": "με_σκοπό",
-    "pos": "conj",
-    "frame": "Purpose"
-  },
-  {
-    "id": "36",
-    "name": "στοχεύω.v",
-    "lemma": "στοχεύω",
-    "pos": "v",
-    "frame": "Purpose"
-  },
-  {
-    "id": "37",
-    "name": "ώστε.conj",
-    "lemma": "ώστε",
-    "pos": "conj",
-    "frame": "Purpose"
-  },
-  {
-    "id": "38",
-    "name": "αίτημα.n",
-    "lemma": "αίτημα",
-    "pos": "n",
-    "frame": "Request"
-  },
-  {
-    "id": "39",
-    "name": "αίτηση.n",
-    "lemma": "αίτηση",
-    "pos": "n",
-    "frame": "Request"
-  },
-  {
-    "id": "40",
-    "name": "αιτούμαι.v",
-    "lemma": "αιτούμαι",
-    "pos": "v",
-    "frame": "Request"
-  },
-  {
-    "id": "41",
-    "name": "απαίτηση.n",
-    "lemma": "απαίτηση",
-    "pos": "n",
-    "frame": "Request"
-  },
-  {
-    "id": "42",
-    "name": "απαιτητικά.adv",
-    "lemma": "απαιτητικά",
-    "pos": "adv",
-    "frame": "Request"
-  },
-  {
-    "id": "43",
-    "name": "απαιτητικός.adj",
-    "lemma": "απαιτητικός",
-    "pos": "adj",
-    "frame": "Request"
-  },
-  {
-    "id": "44",
-    "name": "απαιτώ.v",
-    "lemma": "απαιτώ",
-    "pos": "v",
-    "frame": "Request"
-  },
-  {
-    "id": "45",
-    "name": "ζήτηση.n",
-    "lemma": "ζήτηση",
-    "pos": "n",
-    "frame": "Request"
-  },
-  {
-    "id": "46",
-    "name": "ζητώ.v",
-    "lemma": "ζητώ",
-    "pos": "v",
-    "frame": "Request"
-  },
-  {
-    "id": "47",
-    "name": "παρακαλώ.v",
-    "lemma": "παρακαλώ",
-    "pos": "v",
-    "frame": "Request"
-  },
-  {
-    "id": "48",
-    "name": "αγχώνομαι.v",
-    "lemma": "αγχώνομαι",
-    "pos": "v",
-    "frame": "Emotion_active"
-  },
-  {
-    "id": "49",
-    "name": "θυμώνω.v",
-    "lemma": "θυμώνω",
-    "pos": "v",
-    "frame": "Emotion_active"
-  },
-  {
-    "id": "50",
-    "name": "λυπάμαι.v",
-    "lemma": "λυπάμαι",
-    "pos": "v",
-    "frame": "Emotion_active"
-  },
-  {
-    "id": "51",
-    "name": "φοβάμαι.v",
-    "lemma": "φοβάμαι",
-    "pos": "v",
-    "frame": "Emotion_active"
-  },
-  {
-    "id": "52",
-    "name": "χαίρομαι.v",
-    "lemma": "χαίρομαι",
-    "pos": "v",
-    "frame": "Emotion_active"
-  },
-  {
-    "id": "53",
-    "name": "αρνούμαι.v",
-    "lemma": "αρνούμαι",
-    "pos": "v",
-    "frame": "Agreement_or_disagreement"
-  },
-  {
-    "id": "54",
-    "name": "δέχομαι.v",
-    "lemma": "δέχομαι",
-    "pos": "v",
-    "frame": "Agreement_or_disagreement"
-  },
-  {
-    "id": "55",
-    "name": "διαφωνώ.v",
-    "lemma": "διαφωνώ",
-    "pos": "v",
-    "frame": "Agreement_or_disagreement"
-  },
-  {
-    "id": "56",
-    "name": "συμφωνώ.v",
-    "lemma": "συμφωνώ",
-    "pos": "v",
-    "frame": "Agreement_or_disagreement"
-  },
-  {
-    "id": "57",
-    "name": "υποστηρίζω.v",
-    "lemma": "υποστηρίζω",
-    "pos": "v",
-    "frame": "Agreement_or_disagreement"
-  },
-  {
-    "id": "58",
-    "name": "έρχομαι.v",
-    "lemma": "έρχομαι",
-    "pos": "v",
-    "frame": "Motion"
-  },
-  {
-    "id": "59",
-    "name": "κινούμαι.v",
-    "lemma": "κινούμαι",
-    "pos": "v",
-    "frame": "Motion"
-  },
-  {
-    "id": "60",
-    "name": "μετακινούμαι.v",
-    "lemma": "μετακινούμαι",
-    "pos": "v",
-    "frame": "Motion"
-  },
-  {
-    "id": "61",
-    "name": "πηγαίνω.v",
-    "lemma": "πηγαίνω",
-    "pos": "v",
-    "frame": "Motion"
-  },
-  {
-    "id": "62",
-    "name": "ταξιδεύω.v",
-    "lemma": "ταξιδεύω",
-    "pos": "v",
-    "frame": "Motion"
-  },
-  {
-    "id": "63",
-    "name": "αναγνωρίζω.v",
-    "lemma": "αναγνωρίζω",
-    "pos": "v",
-    "frame": "Associating_data"
-  },
-  {
-    "id": "64",
-    "name": "αποδίδω.v",
-    "lemma": "αποδίδω",
-    "pos": "v",
-    "frame": "Associating_data"
-  },
-  {
-    "id": "65",
-    "name": "βασίζω.v",
-    "lemma": "βασίζω",
-    "pos": "v",
-    "frame": "Associating_data"
-  },
-  {
-    "id": "66",
-    "name": "διαπιστώνω.v",
-    "lemma": "διαπιστώνω",
-    "pos": "v",
-    "frame": "Associating_data"
-  },
-  {
-    "id": "67",
-    "name": "εντοπίζω.v",
-    "lemma": "εντοπίζω",
-    "pos": "v",
-    "frame": "Associating_data"
-  },
-  {
-    "id": "68",
-    "name": "συνδέω.v",
-    "lemma": "συνδέω",
-    "pos": "v",
-    "frame": "Associating_data"
-  },
-  {
-    "id": "69",
-    "name": "συσχετίζω.v",
-    "lemma": "συσχετίζω",
-    "pos": "v",
-    "frame": "Associating_data"
-  },
-  {
-    "id": "70",
-    "name": "σχετίζω.v",
-    "lemma": "σχετίζω",
-    "pos": "v",
-    "frame": "Associating_data"
-  },
-  {
-    "id": "71",
-    "name": "απορρίπτω.v",
-    "lemma": "απορρίπτω",
-    "pos": "v",
-    "frame": "Accepting_or_refusing"
-  },
-  {
-    "id": "72",
-    "name": "αρνούμαι.v",
-    "lemma": "αρνούμαι",
-    "pos": "v",
-    "frame": "Accepting_or_refusing"
-  },
-  {
-    "id": "73",
-    "name": "δέχομαι.v",
-    "lemma": "δέχομαι",
-    "pos": "v",
-    "frame": "Accepting_or_refusing"
-  },
-  {
-    "id": "74",
-    "name": "ακολουθώ.v",
-    "lemma": "ακολουθώ",
-    "pos": "v",
-    "frame": "Accompaniment"
-  },
-  {
-    "id": "75",
-    "name": "μαζί.adv",
-    "lemma": "μαζί",
-    "pos": "adv",
-    "frame": "Accompaniment"
-  },
-  {
-    "id": "76",
-    "name": "παρέα.n",
-    "lemma": "παρέα",
-    "pos": "n",
-    "frame": "Accompaniment"
-  },
-  {
-    "id": "77",
-    "name": "συνοδεία.adv",
-    "lemma": "συνοδεία",
-    "pos": "adv",
-    "frame": "Accompaniment"
-  },
-  {
-    "id": "78",
-    "name": "συνοδεία.n",
-    "lemma": "συνοδεία",
-    "pos": "n",
-    "frame": "Accompaniment"
-  },
-  {
-    "id": "79",
-    "name": "συνοδεύω.v",
-    "lemma": "συνοδεύω",
-    "pos": "v",
-    "frame": "Accompaniment"
-  },
-  {
-    "id": "80",
-    "name": "συνοδός.n",
-    "lemma": "συνοδός",
-    "pos": "n",
-    "frame": "Accompaniment"
-  },
-  {
-    "id": "81",
-    "name": "ζεσταίνομαι.v",
-    "lemma": "ζεσταίνομαι",
-    "pos": "v",
-    "frame": "Absorb_heat"
-  },
-  {
-    "id": "82",
-    "name": "θερμαίνομαι.v",
-    "lemma": "θερμαίνομαι",
-    "pos": "v",
-    "frame": "Absorb_heat"
-  },
-  {
-    "id": "83",
-    "name": "αναγκάζω.v",
-    "lemma": "αναγκάζω",
-    "pos": "v",
-    "frame": "Imposing_obligation"
-  },
-  {
-    "id": "84",
-    "name": "εξαναγκάζω.v",
-    "lemma": "εξαναγκάζω",
-    "pos": "v",
-    "frame": "Imposing_obligation"
-  },
-  {
-    "id": "85",
-    "name": "επιβάλλω.v",
-    "lemma": "επιβάλλω",
-    "pos": "v",
-    "frame": "Imposing_obligation"
-  },
-  {
-    "id": "86",
-    "name": "επιβολή.n",
-    "lemma": "επιβολή",
-    "pos": "n",
-    "frame": "Imposing_obligation"
-  },
-  {
-    "id": "87",
-    "name": "υποχρέωση.n",
-    "lemma": "υποχρέωση",
-    "pos": "n",
-    "frame": "Imposing_obligation"
-  },
-  {
-    "id": "88",
-    "name": "υποχρεώνω.v",
-    "lemma": "υποχρεώνω",
-    "pos": "v",
-    "frame": "Imposing_obligation"
-  },
-  {
-    "id": "89",
-    "name": "αναπτύσσομαι.v",
-    "lemma": "αναπτύσσομαι",
-    "pos": "v",
-    "frame": "Process"
-  },
-  {
-    "id": "90",
-    "name": "εξελίσσομαι.v",
-    "lemma": "εξελίσσομαι",
-    "pos": "v",
-    "frame": "Process"
-  },
-  {
-    "id": "91",
-    "name": "προχωρώ.v",
-    "lemma": "προχωρώ",
-    "pos": "v",
-    "frame": "Process"
-  },
-  {
-    "id": "92",
-    "name": "συνεχίζομαι.v",
-    "lemma": "συνεχίζομαι",
-    "pos": "v",
-    "frame": "Process"
-  },
-  {
-    "id": "93",
-    "name": "αγοράζω.v",
-    "lemma": "αγοράζω",
-    "pos": "v",
-    "frame": "Transaction"
-  },
-  {
-    "id": "94",
-    "name": "αγοράστρια.v",
-    "lemma": "αγοράστρια",
-    "pos": "v",
-    "frame": "Transaction"
-  },
-  {
-    "id": "95",
-    "name": "αγοραστής.v",
-    "lemma": "αγοραστής",
-    "pos": "v",
-    "frame": "Transaction"
-  },
-  {
-    "id": "96",
-    "name": "ανταλλάσσω.v",
-    "lemma": "ανταλλάσσω",
-    "pos": "v",
-    "frame": "Transaction"
-  },
-  {
-    "id": "97",
-    "name": "εξαγορά.n",
-    "lemma": "εξαγορά",
-    "pos": "n",
-    "frame": "Transaction"
-  },
-  {
-    "id": "98",
-    "name": "εξαγοράζω.v",
-    "lemma": "εξαγοράζω",
-    "pos": "v",
-    "frame": "Transaction"
-  },
-  {
-    "id": "99",
-    "name": "πουλώ.v",
-    "lemma": "πουλώ",
-    "pos": "v",
-    "frame": "Transaction"
-  },
-  {
-    "id": "100",
-    "name": "πωλήτρια.n",
-    "lemma": "πωλήτρια",
-    "pos": "n",
-    "frame": "Transaction"
-  },
-  {
-    "id": "101",
-    "name": "πωλητής.n",
-    "lemma": "πωλητής",
-    "pos": "n",
-    "frame": "Transaction"
-  },
-  {
-    "id": "102",
-    "name": "πώληση.n",
-    "lemma": "πώληση",
-    "pos": "n",
-    "frame": "Transaction"
-  },
-  {
-    "id": "103",
-    "name": "συναλλάσσομαι.v",
-    "lemma": "συναλλάσσομαι",
-    "pos": "v",
-    "frame": "Transaction"
-  },
-  {
-    "id": "104",
-    "name": "συναλλαγή.n",
-    "lemma": "συναλλαγή",
-    "pos": "n",
-    "frame": "Transaction"
-  },
-  {
-    "id": "105",
-    "name": "αφήνω.v",
-    "lemma": "αφήνω",
-    "pos": "v",
-    "frame": "Abandonment"
-  },
-  {
-    "id": "106",
-    "name": "αφήνω_πίσω.vmwe",
-    "lemma": "αφήνω_πίσω",
-    "pos": "vmwe",
-    "frame": "Abandonment"
-  },
-  {
-    "id": "107",
-    "name": "αφήνω_στα_κρύα_του_λουτρού.vmwe",
-    "lemma": "αφήνω_στα_κρύα_του_λουτρού",
-    "pos": "vmwe",
-    "frame": "Abandonment"
-  },
-  {
-    "id": "108",
-    "name": "εγκατάλειψη.n",
-    "lemma": "εγκατάλειψη",
-    "pos": "n",
-    "frame": "Abandonment"
-  },
-  {
-    "id": "109",
-    "name": "εγκαταλείπω.v",
-    "lemma": "εγκαταλείπω",
-    "pos": "v",
-    "frame": "Abandonment"
-  },
-  {
-    "id": "110",
-    "name": "παραιτούμαι.v",
-    "lemma": "παραιτούμαι",
-    "pos": "v",
-    "frame": "Abandonment"
-  },
-  {
-    "id": "111",
-    "name": "παρατώ.v",
-    "lemma": "παρατώ",
-    "pos": "v",
-    "frame": "Abandonment"
-  },
-  {
-    "id": "112",
-    "name": "αρχίζω.v",
-    "lemma": "αρχίζω",
-    "pos": "v",
-    "frame": "Cause_to_start"
-  },
-  {
-    "id": "113",
-    "name": "δρομολογώ.v",
-    "lemma": "δρομολογώ",
-    "pos": "v",
-    "frame": "Cause_to_start"
-  },
-  {
-    "id": "114",
-    "name": "ενεργοποιώ.v",
-    "lemma": "ενεργοποιώ",
-    "pos": "v",
-    "frame": "Cause_to_start"
-  },
-  {
-    "id": "115",
-    "name": "θέτω_σε_κίνηση.v",
-    "lemma": "θέτω_σε_κίνηση",
-    "pos": "v",
-    "frame": "Cause_to_start"
-  },
-  {
-    "id": "116",
-    "name": "ξεκινώ.v",
-    "lemma": "ξεκινώ",
-    "pos": "v",
-    "frame": "Cause_to_start"
-  },
-  {
-    "id": "117",
-    "name": "απεράτωση.n",
-    "lemma": "απεράτωση",
-    "pos": "n",
-    "frame": "Activity_finish"
-  },
-  {
-    "id": "118",
-    "name": "αποπερατώνω.v",
-    "lemma": "αποπερατώνω",
-    "pos": "v",
-    "frame": "Activity_finish"
-  },
-  {
-    "id": "119",
-    "name": "λήγω.v",
-    "lemma": "λήγω",
-    "pos": "v",
-    "frame": "Activity_finish"
-  },
-  {
-    "id": "120",
-    "name": "λήξη.n",
-    "lemma": "λήξη",
-    "pos": "n",
-    "frame": "Activity_finish"
-  },
-  {
-    "id": "121",
-    "name": "ολοκληρώνω.v",
-    "lemma": "ολοκληρώνω",
-    "pos": "v",
-    "frame": "Activity_finish"
-  },
-  {
-    "id": "122",
-    "name": "περάτωση.n",
-    "lemma": "περάτωση",
-    "pos": "n",
-    "frame": "Activity_finish"
-  },
-  {
-    "id": "123",
-    "name": "σταματώ.v",
-    "lemma": "σταματώ",
-    "pos": "v",
-    "frame": "Activity_finish"
-  },
-  {
-    "id": "124",
-    "name": "τελειώνω.v",
-    "lemma": "τελειώνω",
-    "pos": "v",
-    "frame": "Activity_finish"
-  },
-  {
-    "id": "125",
-    "name": "επικρατώ.v",
-    "lemma": "επικρατώ",
-    "pos": "v",
-    "frame": "Beat_opponent"
-  },
-  {
-    "id": "126",
-    "name": "καταβάλλω.v",
-    "lemma": "καταβάλλω",
-    "pos": "v",
-    "frame": "Beat_opponent"
-  },
-  {
-    "id": "127",
-    "name": "κερδίζω.v",
-    "lemma": "κερδίζω",
-    "pos": "v",
-    "frame": "Beat_opponent"
-  },
-  {
-    "id": "128",
-    "name": "νίκη.n",
-    "lemma": "νίκη",
-    "pos": "n",
-    "frame": "Beat_opponent"
-  },
-  {
-    "id": "129",
-    "name": "νικώ.v",
-    "lemma": "νικώ",
-    "pos": "v",
-    "frame": "Beat_opponent"
-  },
-  {
-    "id": "130",
-    "name": "αρχίζω.v",
-    "lemma": "αρχίζω",
-    "pos": "v",
-    "frame": "Activity_start"
-  },
-  {
-    "id": "131",
-    "name": "μπαίνω.v",
-    "lemma": "μπαίνω",
-    "pos": "v",
-    "frame": "Activity_start"
-  },
-  {
-    "id": "132",
-    "name": "ξεκινάω.v",
-    "lemma": "ξεκινάω",
-    "pos": "v",
-    "frame": "Activity_start"
-  },
-  {
-    "id": "133",
-    "name": "ξεκινώ.v",
-    "lemma": "ξεκινώ",
-    "pos": "v",
-    "frame": "Activity_start"
-  },
-  {
-    "id": "134",
-    "name": "παίρνω.v",
-    "lemma": "παίρνω",
-    "pos": "v",
-    "frame": "Activity_start"
-  },
-  {
-    "id": "135",
-    "name": "πιάνω.v",
-    "lemma": "πιάνω",
-    "pos": "v",
-    "frame": "Activity_start"
-  },
-  {
-    "id": "136",
-    "name": "διδάσκω.v",
-    "lemma": "διδάσκω",
-    "pos": "v",
-    "frame": "Transferring_knowledge"
-  },
-  {
-    "id": "137",
-    "name": "εξηγώ.v",
-    "lemma": "εξηγώ",
-    "pos": "v",
-    "frame": "Transferring_knowledge"
-  },
-  {
-    "id": "138",
-    "name": "μαθαίνω.v",
-    "lemma": "μαθαίνω",
-    "pos": "v",
-    "frame": "Transferring_knowledge"
-  },
-  {
-    "id": "139",
-    "name": "μελετώ.v",
-    "lemma": "μελετώ",
-    "pos": "v",
-    "frame": "Transferring_knowledge"
-  },
-  {
-    "id": "140",
-    "name": "έρχομαι_σε_σύγκρουση.v",
-    "lemma": "έρχομαι_σε_σύγκρουση",
-    "pos": "v",
-    "frame": "Conflict"
-  },
-  {
-    "id": "141",
-    "name": "αντιπαράθεση.n",
-    "lemma": "αντιπαράθεση",
-    "pos": "n",
-    "frame": "Conflict"
-  },
-  {
-    "id": "142",
-    "name": "αντιπαρατίθεμαι.v",
-    "lemma": "αντιπαρατίθεμαι",
-    "pos": "v",
-    "frame": "Conflict"
-  },
-  {
-    "id": "143",
-    "name": "διαμάχη.n",
-    "lemma": "διαμάχη",
-    "pos": "n",
-    "frame": "Conflict"
-  },
-  {
-    "id": "144",
-    "name": "συγκρούομαι.v",
-    "lemma": "συγκρούομαι",
-    "pos": "v",
-    "frame": "Conflict"
-  },
-  {
-    "id": "145",
-    "name": "σύγκρουση.n",
-    "lemma": "σύγκρουση",
-    "pos": "n",
-    "frame": "Conflict"
-  },
-  {
-    "id": "146",
-    "name": "δρω.v",
-    "lemma": "δρω",
-    "pos": "v",
-    "frame": "Intentionally_act"
-  },
-  {
-    "id": "147",
-    "name": "ενεργώ.v",
-    "lemma": "ενεργώ",
-    "pos": "v",
-    "frame": "Intentionally_act"
-  },
-  {
-    "id": "148",
-    "name": "επιχειρώ.v",
-    "lemma": "επιχειρώ",
-    "pos": "v",
-    "frame": "Intentionally_act"
-  },
-  {
-    "id": "149",
-    "name": "πράττω.v",
-    "lemma": "πράττω",
-    "pos": "v",
-    "frame": "Intentionally_act"
-  },
-  {
-    "id": "150",
-    "name": "προσπαθώ.v",
-    "lemma": "προσπαθώ",
-    "pos": "v",
-    "frame": "Intentionally_act"
-  },
-  {
-    "id": "151",
-    "name": "δέχομαι.v",
-    "lemma": "δέχομαι",
-    "pos": "v",
-    "frame": "Receiving"
-  },
-  {
-    "id": "152",
-    "name": "λαμβάνω.v",
-    "lemma": "λαμβάνω",
-    "pos": "v",
-    "frame": "Receiving"
-  },
-  {
-    "id": "153",
-    "name": "παίρνω.v",
-    "lemma": "παίρνω",
-    "pos": "v",
-    "frame": "Receiving"
-  },
-  {
-    "id": "154",
-    "name": "παραλαβή.n",
-    "lemma": "παραλαβή",
-    "pos": "n",
-    "frame": "Receiving"
-  },
-  {
-    "id": "155",
-    "name": "παραλαμβάνω.v",
-    "lemma": "παραλαμβάνω",
-    "pos": "v",
-    "frame": "Receiving"
-  },
-  {
-    "id": "156",
-    "name": "κακομεταχειρίζομαι.v",
-    "lemma": "κακομεταχειρίζομαι",
-    "pos": "v",
-    "frame": "Abusing"
-  },
-  {
-    "id": "157",
-    "name": "κακοποίηση.n",
-    "lemma": "κακοποίηση",
-    "pos": "n",
-    "frame": "Abusing"
-  },
-  {
-    "id": "158",
-    "name": "κακοποιητικός.adj",
-    "lemma": "κακοποιητικός",
-    "pos": "adj",
-    "frame": "Abusing"
-  },
-  {
-    "id": "159",
-    "name": "κακοποιώ.v",
-    "lemma": "κακοποιώ",
-    "pos": "v",
-    "frame": "Abusing"
-  },
-  {
-    "id": "160",
-    "name": "παρενοχλώ.v",
-    "lemma": "παρενοχλώ",
-    "pos": "v",
-    "frame": "Abusing"
-  },
-  {
-    "id": "161",
-    "name": "παρενόχληση.n",
-    "lemma": "παρενόχληση",
-    "pos": "n",
-    "frame": "Abusing"
-  },
-  {
-    "id": "162",
-    "name": "βγάζω_τον_σκασμό.vid",
-    "lemma": "βγάζω_τον_σκασμό",
-    "pos": "vid",
-    "frame": "Become_silent"
-  },
-  {
-    "id": "163",
-    "name": "δεν_βγάζω_άχνα.vid",
-    "lemma": "δεν_βγάζω_άχνα",
-    "pos": "vid",
-    "frame": "Become_silent"
-  },
-  {
-    "id": "164",
-    "name": "σιωπή.n",
-    "lemma": "σιωπή",
-    "pos": "n",
-    "frame": "Become_silent"
-  },
-  {
-    "id": "165",
-    "name": "σιωπώ.v",
-    "lemma": "σιωπώ",
-    "pos": "v",
-    "frame": "Become_silent"
-  },
-  {
-    "id": "166",
-    "name": "σκάω.v",
-    "lemma": "σκάω",
-    "pos": "v",
-    "frame": "Become_silent"
-  },
-  {
-    "id": "167",
-    "name": "σωπαίνω.v",
-    "lemma": "σωπαίνω",
-    "pos": "v",
-    "frame": "Become_silent"
-  },
-  {
-    "id": "168",
-    "name": "το_βουλώνω.vid",
-    "lemma": "το_βουλώνω",
-    "pos": "vid",
-    "frame": "Become_silent"
-  },
-  {
-    "id": "169",
-    "name": "ανάπτυξη.n",
-    "lemma": "ανάπτυξη",
-    "pos": "n",
-    "frame": "Biological_process"
-  },
-  {
-    "id": "170",
-    "name": "αναπνοή.n",
-    "lemma": "αναπνοή",
-    "pos": "n",
-    "frame": "Biological_process"
-  },
-  {
-    "id": "171",
-    "name": "κυκλοφορία.n",
-    "lemma": "κυκλοφορία",
-    "pos": "n",
-    "frame": "Biological_process"
-  },
-  {
-    "id": "172",
-    "name": "μεταβολισμός.n",
-    "lemma": "μεταβολισμός",
-    "pos": "n",
-    "frame": "Biological_process"
-  },
-  {
-    "id": "173",
-    "name": "πέψη.n",
-    "lemma": "πέψη",
-    "pos": "n",
-    "frame": "Biological_process"
-  },
-  {
-    "id": "174",
     "name": "ανεβαίνω.v",
     "lemma": "ανεβαίνω",
     "pos": "v",
     "frame": "Motion_directional"
   },
   {
-    "id": "175",
+    "id": "2",
     "name": "κατεβαίνω.v",
     "lemma": "κατεβαίνω",
     "pos": "v",
     "frame": "Motion_directional"
   },
   {
-    "id": "176",
+    "id": "3",
     "name": "κατευθύνομαι.v",
     "lemma": "κατευθύνομαι",
     "pos": "v",
     "frame": "Motion_directional"
   },
   {
-    "id": "177",
+    "id": "4",
     "name": "κινούμαι_προς.v",
     "lemma": "κινούμαι_προς",
     "pos": "v",
     "frame": "Motion_directional"
   },
   {
-    "id": "178",
+    "id": "5",
     "name": "προχωρώ_προς.v",
     "lemma": "προχωρώ_προς",
     "pos": "v",
     "frame": "Motion_directional"
   },
   {
-    "id": "179",
-    "name": "δροσίζω.v",
-    "lemma": "δροσίζω",
+    "id": "6",
+    "name": "αναγκάζω.v",
+    "lemma": "αναγκάζω",
     "pos": "v",
-    "frame": "Cause_temperature_change"
+    "frame": "Imposing_obligation"
   },
   {
-    "id": "180",
-    "name": "δροσισμός.n",
-    "lemma": "δροσισμός",
+    "id": "7",
+    "name": "εξαναγκάζω.v",
+    "lemma": "εξαναγκάζω",
+    "pos": "v",
+    "frame": "Imposing_obligation"
+  },
+  {
+    "id": "8",
+    "name": "επιβάλλω.v",
+    "lemma": "επιβάλλω",
+    "pos": "v",
+    "frame": "Imposing_obligation"
+  },
+  {
+    "id": "9",
+    "name": "επιβολή.n",
+    "lemma": "επιβολή",
     "pos": "n",
-    "frame": "Cause_temperature_change"
+    "frame": "Imposing_obligation"
   },
   {
-    "id": "181",
-    "name": "ζεσταίνω.v",
-    "lemma": "ζεσταίνω",
-    "pos": "v",
-    "frame": "Cause_temperature_change"
-  },
-  {
-    "id": "182",
-    "name": "θερμαίνω.v",
-    "lemma": "θερμαίνω",
-    "pos": "v",
-    "frame": "Cause_temperature_change"
-  },
-  {
-    "id": "183",
-    "name": "παγώνω.v",
-    "lemma": "παγώνω",
-    "pos": "v",
-    "frame": "Cause_temperature_change"
-  },
-  {
-    "id": "184",
-    "name": "ψύχω.v",
-    "lemma": "ψύχω",
-    "pos": "v",
-    "frame": "Cause_temperature_change"
-  },
-  {
-    "id": "185",
-    "name": "γήρανση.n",
-    "lemma": "γήρανση",
+    "id": "10",
+    "name": "υποχρέωση.n",
+    "lemma": "υποχρέωση",
     "pos": "n",
-    "frame": "Aging"
+    "frame": "Imposing_obligation"
   },
   {
-    "id": "186",
-    "name": "γερνώ.v",
-    "lemma": "γερνώ",
+    "id": "11",
+    "name": "υποχρεώνω.v",
+    "lemma": "υποχρεώνω",
     "pos": "v",
-    "frame": "Aging"
+    "frame": "Imposing_obligation"
   },
   {
-    "id": "187",
-    "name": "μεγαλώνω.v",
-    "lemma": "μεγαλώνω",
+    "id": "12",
+    "name": "αφήνω.v",
+    "lemma": "αφήνω",
     "pos": "v",
-    "frame": "Aging"
+    "frame": "Abandonment"
   },
   {
-    "id": "188",
-    "name": "ωρίμανση.n",
-    "lemma": "ωρίμανση",
+    "id": "13",
+    "name": "αφήνω_πίσω.vmwe",
+    "lemma": "αφήνω_πίσω",
+    "pos": "vmwe",
+    "frame": "Abandonment"
+  },
+  {
+    "id": "14",
+    "name": "αφήνω_στα_κρύα_του_λουτρού.vmwe",
+    "lemma": "αφήνω_στα_κρύα_του_λουτρού",
+    "pos": "vmwe",
+    "frame": "Abandonment"
+  },
+  {
+    "id": "15",
+    "name": "εγκατάλειψη.n",
+    "lemma": "εγκατάλειψη",
     "pos": "n",
-    "frame": "Aging"
+    "frame": "Abandonment"
   },
   {
-    "id": "189",
-    "name": "ωριμάζω.v",
-    "lemma": "ωριμάζω",
+    "id": "16",
+    "name": "εγκαταλείπω.v",
+    "lemma": "εγκαταλείπω",
     "pos": "v",
-    "frame": "Aging"
+    "frame": "Abandonment"
   },
   {
-    "id": "190",
+    "id": "17",
+    "name": "παραιτούμαι.v",
+    "lemma": "παραιτούμαι",
+    "pos": "v",
+    "frame": "Abandonment"
+  },
+  {
+    "id": "18",
+    "name": "παρατώ.v",
+    "lemma": "παρατώ",
+    "pos": "v",
+    "frame": "Abandonment"
+  },
+  {
+    "id": "19",
+    "name": "θυμίζω.v",
+    "lemma": "θυμίζω",
+    "pos": "v",
+    "frame": "Causing_to_remember"
+  },
+  {
+    "id": "20",
+    "name": "υπενθυμίζω.v",
+    "lemma": "υπενθυμίζω",
+    "pos": "v",
+    "frame": "Causing_to_remember"
+  },
+  {
+    "id": "21",
     "name": "δίνω.v",
     "lemma": "δίνω",
     "pos": "v",
     "frame": "Giving"
   },
   {
-    "id": "191",
+    "id": "22",
     "name": "δωρήτρια.n",
     "lemma": "δωρήτρια",
     "pos": "n",
     "frame": "Giving"
   },
   {
-    "id": "192",
+    "id": "23",
     "name": "δωρεά.n",
     "lemma": "δωρεά",
     "pos": "n",
     "frame": "Giving"
   },
   {
-    "id": "193",
+    "id": "24",
     "name": "δωρητής.n",
     "lemma": "δωρητής",
     "pos": "n",
     "frame": "Giving"
   },
   {
-    "id": "194",
+    "id": "25",
     "name": "παράδοση.n",
     "lemma": "παράδοση",
     "pos": "n",
     "frame": "Giving"
   },
   {
-    "id": "195",
+    "id": "26",
     "name": "παραδίδω.v",
     "lemma": "παραδίδω",
     "pos": "v",
     "frame": "Giving"
   },
   {
-    "id": "196",
+    "id": "27",
     "name": "προσφέρω.v",
     "lemma": "προσφέρω",
     "pos": "v",
     "frame": "Giving"
   },
   {
-    "id": "197",
+    "id": "28",
     "name": "προσφορά.n",
     "lemma": "προσφορά",
     "pos": "n",
     "frame": "Giving"
   },
   {
-    "id": "198",
+    "id": "29",
     "name": "χαρίζω.v",
     "lemma": "χαρίζω",
     "pos": "v",
     "frame": "Giving"
   },
   {
-    "id": "199",
-    "name": "ζώο.n",
-    "lemma": "ζώο",
-    "pos": "n",
-    "frame": "Animals"
-  },
-  {
-    "id": "200",
-    "name": "θηλαστικό.n",
-    "lemma": "θηλαστικό",
-    "pos": "n",
-    "frame": "Animals"
-  },
-  {
-    "id": "201",
-    "name": "κατοικίδιο.n",
-    "lemma": "κατοικίδιο",
-    "pos": "n",
-    "frame": "Animals"
-  },
-  {
-    "id": "202",
-    "name": "πτηνό.n",
-    "lemma": "πτηνό",
-    "pos": "n",
-    "frame": "Animals"
-  },
-  {
-    "id": "203",
-    "name": "αφανίζω.v",
-    "lemma": "αφανίζω",
+    "id": "30",
+    "name": "βρίσκομαι_σε_εξέλιξη.v",
+    "lemma": "βρίσκομαι_σε_εξέλιξη",
     "pos": "v",
-    "frame": "Destruction"
+    "frame": "Activity_ongoing"
   },
   {
-    "id": "204",
-    "name": "διαλύω.v",
-    "lemma": "διαλύω",
+    "id": "31",
+    "name": "διεξάγω.v",
+    "lemma": "διεξάγω",
     "pos": "v",
-    "frame": "Destruction"
+    "frame": "Activity_ongoing"
   },
   {
-    "id": "205",
-    "name": "καταστρέφω.v",
-    "lemma": "καταστρέφω",
+    "id": "32",
+    "name": "εκτελώ.v",
+    "lemma": "εκτελώ",
     "pos": "v",
-    "frame": "Destruction"
+    "frame": "Activity_ongoing"
   },
   {
-    "id": "206",
-    "name": "καταστροφή.n",
-    "lemma": "καταστροφή",
+    "id": "33",
+    "name": "συνεχίζω.v",
+    "lemma": "συνεχίζω",
+    "pos": "v",
+    "frame": "Activity_ongoing"
+  },
+  {
+    "id": "34",
+    "name": "ακουμπώ.v",
+    "lemma": "ακουμπώ",
+    "pos": "v",
+    "frame": "Placing"
+  },
+  {
+    "id": "35",
+    "name": "αφήνω.v",
+    "lemma": "αφήνω",
+    "pos": "v",
+    "frame": "Placing"
+  },
+  {
+    "id": "36",
+    "name": "βάζω.v",
+    "lemma": "βάζω",
+    "pos": "v",
+    "frame": "Placing"
+  },
+  {
+    "id": "37",
+    "name": "εναποθέτω.v",
+    "lemma": "εναποθέτω",
+    "pos": "v",
+    "frame": "Placing"
+  },
+  {
+    "id": "38",
+    "name": "τοποθετώ.v",
+    "lemma": "τοποθετώ",
+    "pos": "v",
+    "frame": "Placing"
+  },
+  {
+    "id": "39",
+    "name": "έρχομαι_σε_σύγκρουση.v",
+    "lemma": "έρχομαι_σε_σύγκρουση",
+    "pos": "v",
+    "frame": "Conflict"
+  },
+  {
+    "id": "40",
+    "name": "αντιπαράθεση.n",
+    "lemma": "αντιπαράθεση",
     "pos": "n",
-    "frame": "Destruction"
+    "frame": "Conflict"
   },
   {
-    "id": "207",
-    "name": "κατεδαφίζω.v",
-    "lemma": "κατεδαφίζω",
+    "id": "41",
+    "name": "αντιπαρατίθεμαι.v",
+    "lemma": "αντιπαρατίθεμαι",
     "pos": "v",
-    "frame": "Destruction"
+    "frame": "Conflict"
   },
   {
-    "id": "208",
-    "name": "αρπάζω.v",
-    "lemma": "αρπάζω",
-    "pos": "v",
-    "frame": "Taking"
-  },
-  {
-    "id": "209",
-    "name": "αρπαγή.n",
-    "lemma": "αρπαγή",
+    "id": "42",
+    "name": "διαμάχη.n",
+    "lemma": "διαμάχη",
     "pos": "n",
-    "frame": "Taking"
+    "frame": "Conflict"
   },
   {
-    "id": "210",
-    "name": "αφαιρώ.v",
-    "lemma": "αφαιρώ",
+    "id": "43",
+    "name": "συγκρούομαι.v",
+    "lemma": "συγκρούομαι",
     "pos": "v",
-    "frame": "Taking"
+    "frame": "Conflict"
   },
   {
-    "id": "211",
-    "name": "κατάσχεση.n",
-    "lemma": "κατάσχεση",
+    "id": "44",
+    "name": "σύγκρουση.n",
+    "lemma": "σύγκρουση",
     "pos": "n",
-    "frame": "Taking"
+    "frame": "Conflict"
   },
   {
-    "id": "212",
-    "name": "λήψη.n",
-    "lemma": "λήψη",
-    "pos": "n",
-    "frame": "Taking"
-  },
-  {
-    "id": "213",
-    "name": "λαμβάνω.v",
-    "lemma": "λαμβάνω",
-    "pos": "v",
-    "frame": "Taking"
-  },
-  {
-    "id": "214",
-    "name": "παίρνω.v",
-    "lemma": "παίρνω",
-    "pos": "v",
-    "frame": "Taking"
-  },
-  {
-    "id": "215",
-    "name": "διακοπή.n",
-    "lemma": "διακοπή",
-    "pos": "n",
-    "frame": "Cause_to_stop"
-  },
-  {
-    "id": "216",
-    "name": "διακόπτω.v",
-    "lemma": "διακόπτω",
-    "pos": "v",
-    "frame": "Cause_to_stop"
-  },
-  {
-    "id": "217",
-    "name": "κόβω.v",
-    "lemma": "κόβω",
-    "pos": "v",
-    "frame": "Cause_to_stop"
-  },
-  {
-    "id": "218",
-    "name": "παύω.v",
-    "lemma": "παύω",
-    "pos": "v",
-    "frame": "Cause_to_stop"
-  },
-  {
-    "id": "219",
-    "name": "σταματώ.v",
-    "lemma": "σταματώ",
-    "pos": "v",
-    "frame": "Cause_to_stop"
-  },
-  {
-    "id": "220",
-    "name": "αλληλεπίδραση.n",
-    "lemma": "αλληλεπίδραση",
-    "pos": "n",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "221",
-    "name": "αλληλεπιδρώ.v",
-    "lemma": "αλληλεπιδρώ",
-    "pos": "v",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "222",
-    "name": "επικοινωνία.n",
-    "lemma": "επικοινωνία",
-    "pos": "n",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "223",
-    "name": "επικοινωνώ.v",
-    "lemma": "επικοινωνώ",
-    "pos": "v",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "224",
-    "name": "συζήτηση.n",
-    "lemma": "συζήτηση",
-    "pos": "n",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "225",
-    "name": "συζητώ.v",
-    "lemma": "συζητώ",
-    "pos": "v",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "226",
-    "name": "συναναστρέφομαι.v",
-    "lemma": "συναναστρέφομαι",
-    "pos": "v",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "227",
-    "name": "συναναστροφή.n",
-    "lemma": "συναναστροφή",
-    "pos": "n",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "228",
-    "name": "συνεργάζομαι.v",
-    "lemma": "συνεργάζομαι",
-    "pos": "v",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "229",
-    "name": "συνεργάτης.n",
-    "lemma": "συνεργάτης",
-    "pos": "n",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "230",
-    "name": "συνεργάτιδα.n",
-    "lemma": "συνεργάτιδα",
-    "pos": "n",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "231",
-    "name": "συνεργασία.n",
-    "lemma": "συνεργασία",
-    "pos": "n",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "232",
-    "name": "συνεργατικά.adv",
-    "lemma": "συνεργατικά",
-    "pos": "adv",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "233",
-    "name": "συνεργατικός.adj",
-    "lemma": "συνεργατικός",
-    "pos": "adj",
-    "frame": "Social_interaction"
-  },
-  {
-    "id": "234",
-    "name": "δημιουργία.n",
-    "lemma": "δημιουργία",
-    "pos": "n",
-    "frame": "Creation"
-  },
-  {
-    "id": "235",
-    "name": "δημιουργός.n",
-    "lemma": "δημιουργός",
-    "pos": "n",
-    "frame": "Creation"
-  },
-  {
-    "id": "236",
-    "name": "δημιουργώ.v",
-    "lemma": "δημιουργώ",
-    "pos": "v",
-    "frame": "Creation"
-  },
-  {
-    "id": "237",
-    "name": "κατασκευάζω.v",
-    "lemma": "κατασκευάζω",
-    "pos": "v",
-    "frame": "Creation"
-  },
-  {
-    "id": "238",
-    "name": "κατασκευάστρια.n",
-    "lemma": "κατασκευάστρια",
-    "pos": "n",
-    "frame": "Creation"
-  },
-  {
-    "id": "239",
-    "name": "κατασκευή.n",
-    "lemma": "κατασκευή",
-    "pos": "n",
-    "frame": "Creation"
-  },
-  {
-    "id": "240",
-    "name": "κατασκευαστής.n",
-    "lemma": "κατασκευαστής",
-    "pos": "n",
-    "frame": "Creation"
-  },
-  {
-    "id": "241",
-    "name": "κατασκευαστικά.adv",
-    "lemma": "κατασκευαστικά",
-    "pos": "adv",
-    "frame": "Creation"
-  },
-  {
-    "id": "242",
-    "name": "κατασκευαστικός.adj",
-    "lemma": "κατασκευαστικός",
-    "pos": "adj",
-    "frame": "Creation"
-  },
-  {
-    "id": "243",
-    "name": "παράγω.v",
-    "lemma": "παράγω",
-    "pos": "v",
-    "frame": "Creation"
-  },
-  {
-    "id": "244",
-    "name": "συνθέτω.v",
-    "lemma": "συνθέτω",
-    "pos": "v",
-    "frame": "Creation"
-  },
-  {
-    "id": "245",
+    "id": "45",
     "name": "αυξάνομαι.v",
     "lemma": "αυξάνομαι",
     "pos": "v",
     "frame": "Change_of_intensity"
   },
   {
-    "id": "246",
+    "id": "46",
     "name": "δυναμώνω.v",
     "lemma": "δυναμώνω",
     "pos": "v",
     "frame": "Change_of_intensity"
   },
   {
-    "id": "247",
+    "id": "47",
     "name": "εντείνομαι.v",
     "lemma": "εντείνομαι",
     "pos": "v",
     "frame": "Change_of_intensity"
   },
   {
-    "id": "248",
+    "id": "48",
     "name": "εξασθενίζω.v",
     "lemma": "εξασθενίζω",
     "pos": "v",
     "frame": "Change_of_intensity"
   },
   {
-    "id": "249",
+    "id": "49",
     "name": "εξασθενώ.v",
     "lemma": "εξασθενώ",
     "pos": "v",
     "frame": "Change_of_intensity"
   },
   {
-    "id": "250",
+    "id": "50",
     "name": "επιτείνομαι.v",
     "lemma": "επιτείνομαι",
     "pos": "v",
     "frame": "Change_of_intensity"
   },
   {
-    "id": "251",
+    "id": "51",
     "name": "καταλαγιάζω.v",
     "lemma": "καταλαγιάζω",
     "pos": "v",
     "frame": "Change_of_intensity"
   },
   {
-    "id": "252",
+    "id": "52",
     "name": "κατασιγάζω.v",
     "lemma": "κατασιγάζω",
     "pos": "v",
     "frame": "Change_of_intensity"
   },
   {
-    "id": "253",
+    "id": "53",
     "name": "κλιμάκωση.n",
     "lemma": "κλιμάκωση",
     "pos": "n",
     "frame": "Change_of_intensity"
   },
   {
-    "id": "254",
+    "id": "54",
     "name": "κλιμακώνομαι.v",
     "lemma": "κλιμακώνομαι",
     "pos": "v",
     "frame": "Change_of_intensity"
   },
   {
-    "id": "255",
+    "id": "55",
     "name": "κοπάζω.v",
     "lemma": "κοπάζω",
     "pos": "v",
     "frame": "Change_of_intensity"
   },
   {
-    "id": "256",
+    "id": "56",
     "name": "μειώνομαι.v",
     "lemma": "μειώνομαι",
     "pos": "v",
     "frame": "Change_of_intensity"
   },
   {
-    "id": "257",
+    "id": "57",
+    "name": "ανάπτυξη.n",
+    "lemma": "ανάπτυξη",
+    "pos": "n",
+    "frame": "Biological_process"
+  },
+  {
+    "id": "58",
+    "name": "αναπνοή.n",
+    "lemma": "αναπνοή",
+    "pos": "n",
+    "frame": "Biological_process"
+  },
+  {
+    "id": "59",
+    "name": "κυκλοφορία.n",
+    "lemma": "κυκλοφορία",
+    "pos": "n",
+    "frame": "Biological_process"
+  },
+  {
+    "id": "60",
+    "name": "μεταβολισμός.n",
+    "lemma": "μεταβολισμός",
+    "pos": "n",
+    "frame": "Biological_process"
+  },
+  {
+    "id": "61",
+    "name": "πέψη.n",
+    "lemma": "πέψη",
+    "pos": "n",
+    "frame": "Biological_process"
+  },
+  {
+    "id": "62",
+    "name": "αλλάζω.v",
+    "lemma": "αλλάζω",
+    "pos": "v",
+    "frame": "Change_of_state"
+  },
+  {
+    "id": "63",
+    "name": "γίνομαι.v",
+    "lemma": "γίνομαι",
+    "pos": "v",
+    "frame": "Change_of_state"
+  },
+  {
+    "id": "64",
+    "name": "εξελίσσομαι.v",
+    "lemma": "εξελίσσομαι",
+    "pos": "v",
+    "frame": "Change_of_state"
+  },
+  {
+    "id": "65",
+    "name": "μεταβάλλομαι.v",
+    "lemma": "μεταβάλλομαι",
+    "pos": "v",
+    "frame": "Change_of_state"
+  },
+  {
+    "id": "66",
+    "name": "μετατρέπομαι.v",
+    "lemma": "μετατρέπομαι",
+    "pos": "v",
+    "frame": "Change_of_state"
+  },
+  {
+    "id": "67",
+    "name": "κακομεταχειρίζομαι.v",
+    "lemma": "κακομεταχειρίζομαι",
+    "pos": "v",
+    "frame": "Abusing"
+  },
+  {
+    "id": "68",
+    "name": "κακοποίηση.n",
+    "lemma": "κακοποίηση",
+    "pos": "n",
+    "frame": "Abusing"
+  },
+  {
+    "id": "69",
+    "name": "κακοποιητικός.adj",
+    "lemma": "κακοποιητικός",
+    "pos": "adj",
+    "frame": "Abusing"
+  },
+  {
+    "id": "70",
+    "name": "κακοποιώ.v",
+    "lemma": "κακοποιώ",
+    "pos": "v",
+    "frame": "Abusing"
+  },
+  {
+    "id": "71",
+    "name": "παρενοχλώ.v",
+    "lemma": "παρενοχλώ",
+    "pos": "v",
+    "frame": "Abusing"
+  },
+  {
+    "id": "72",
+    "name": "παρενόχληση.n",
+    "lemma": "παρενόχληση",
+    "pos": "n",
+    "frame": "Abusing"
+  },
+  {
+    "id": "73",
+    "name": "αρπάζω.v",
+    "lemma": "αρπάζω",
+    "pos": "v",
+    "frame": "Taking"
+  },
+  {
+    "id": "74",
+    "name": "αρπαγή.n",
+    "lemma": "αρπαγή",
+    "pos": "n",
+    "frame": "Taking"
+  },
+  {
+    "id": "75",
+    "name": "αφαιρώ.v",
+    "lemma": "αφαιρώ",
+    "pos": "v",
+    "frame": "Taking"
+  },
+  {
+    "id": "76",
+    "name": "κατάσχεση.n",
+    "lemma": "κατάσχεση",
+    "pos": "n",
+    "frame": "Taking"
+  },
+  {
+    "id": "77",
+    "name": "λήψη.n",
+    "lemma": "λήψη",
+    "pos": "n",
+    "frame": "Taking"
+  },
+  {
+    "id": "78",
+    "name": "λαμβάνω.v",
+    "lemma": "λαμβάνω",
+    "pos": "v",
+    "frame": "Taking"
+  },
+  {
+    "id": "79",
+    "name": "παίρνω.v",
+    "lemma": "παίρνω",
+    "pos": "v",
+    "frame": "Taking"
+  },
+  {
+    "id": "80",
+    "name": "διακοπή.n",
+    "lemma": "διακοπή",
+    "pos": "n",
+    "frame": "Cause_to_stop"
+  },
+  {
+    "id": "81",
+    "name": "διακόπτω.v",
+    "lemma": "διακόπτω",
+    "pos": "v",
+    "frame": "Cause_to_stop"
+  },
+  {
+    "id": "82",
+    "name": "κόβω.v",
+    "lemma": "κόβω",
+    "pos": "v",
+    "frame": "Cause_to_stop"
+  },
+  {
+    "id": "83",
+    "name": "παύω.v",
+    "lemma": "παύω",
+    "pos": "v",
+    "frame": "Cause_to_stop"
+  },
+  {
+    "id": "84",
+    "name": "σταματώ.v",
+    "lemma": "σταματώ",
+    "pos": "v",
+    "frame": "Cause_to_stop"
+  },
+  {
+    "id": "85",
     "name": "αποπειρώμαι.v",
     "lemma": "αποπειρώμαι",
     "pos": "v",
     "frame": "Attempt"
   },
   {
-    "id": "258",
+    "id": "86",
     "name": "δοκιμάζω.v",
     "lemma": "δοκιμάζω",
     "pos": "v",
     "frame": "Attempt"
   },
   {
-    "id": "259",
+    "id": "87",
     "name": "επιχειρώ.v",
     "lemma": "επιχειρώ",
     "pos": "v",
     "frame": "Attempt"
   },
   {
-    "id": "260",
+    "id": "88",
     "name": "κάνω_προσπάθεια.n",
     "lemma": "κάνω_προσπάθεια",
     "pos": "n",
     "frame": "Attempt"
   },
   {
-    "id": "261",
+    "id": "89",
     "name": "προσπαθώ.v",
     "lemma": "προσπαθώ",
     "pos": "v",
     "frame": "Attempt"
+  },
+  {
+    "id": "90",
+    "name": "ανακαλύπτω.v",
+    "lemma": "ανακαλύπτω",
+    "pos": "v",
+    "frame": "Achieving_first"
+  },
+  {
+    "id": "91",
+    "name": "επιφέρω.v",
+    "lemma": "επιφέρω",
+    "pos": "v",
+    "frame": "Causation"
+  },
+  {
+    "id": "92",
+    "name": "οδηγώ.v",
+    "lemma": "οδηγώ",
+    "pos": "v",
+    "frame": "Causation"
+  },
+  {
+    "id": "93",
+    "name": "προκαλώ.adj",
+    "lemma": "προκαλώ",
+    "pos": "adj",
+    "frame": "Causation"
+  },
+  {
+    "id": "94",
+    "name": "προκαλώ.v",
+    "lemma": "προκαλώ",
+    "pos": "v",
+    "frame": "Causation"
+  },
+  {
+    "id": "95",
+    "name": "φέρνω.v",
+    "lemma": "φέρνω",
+    "pos": "v",
+    "frame": "Causation"
+  },
+  {
+    "id": "96",
+    "name": "έχω.v",
+    "lemma": "έχω",
+    "pos": "v",
+    "frame": "Possession"
+  },
+  {
+    "id": "97",
+    "name": "ανήκω.v",
+    "lemma": "ανήκω",
+    "pos": "v",
+    "frame": "Possession"
+  },
+  {
+    "id": "98",
+    "name": "ιδιοκτήτης.n",
+    "lemma": "ιδιοκτήτης",
+    "pos": "n",
+    "frame": "Possession"
+  },
+  {
+    "id": "99",
+    "name": "ιδιοκτήτρια.n",
+    "lemma": "ιδιοκτήτρια",
+    "pos": "n",
+    "frame": "Possession"
+  },
+  {
+    "id": "100",
+    "name": "ιδιοκτησία.n",
+    "lemma": "ιδιοκτησία",
+    "pos": "n",
+    "frame": "Possession"
+  },
+  {
+    "id": "101",
+    "name": "κατέχω.v",
+    "lemma": "κατέχω",
+    "pos": "v",
+    "frame": "Possession"
+  },
+  {
+    "id": "102",
+    "name": "κτήση.n",
+    "lemma": "κτήση",
+    "pos": "n",
+    "frame": "Possession"
+  },
+  {
+    "id": "103",
+    "name": "αρνούμαι.v",
+    "lemma": "αρνούμαι",
+    "pos": "v",
+    "frame": "Agreement_or_disagreement"
+  },
+  {
+    "id": "104",
+    "name": "δέχομαι.v",
+    "lemma": "δέχομαι",
+    "pos": "v",
+    "frame": "Agreement_or_disagreement"
+  },
+  {
+    "id": "105",
+    "name": "διαφωνώ.v",
+    "lemma": "διαφωνώ",
+    "pos": "v",
+    "frame": "Agreement_or_disagreement"
+  },
+  {
+    "id": "106",
+    "name": "συμφωνώ.v",
+    "lemma": "συμφωνώ",
+    "pos": "v",
+    "frame": "Agreement_or_disagreement"
+  },
+  {
+    "id": "107",
+    "name": "υποστηρίζω.v",
+    "lemma": "υποστηρίζω",
+    "pos": "v",
+    "frame": "Agreement_or_disagreement"
+  },
+  {
+    "id": "108",
+    "name": "γήρανση.n",
+    "lemma": "γήρανση",
+    "pos": "n",
+    "frame": "Aging"
+  },
+  {
+    "id": "109",
+    "name": "γερνώ.v",
+    "lemma": "γερνώ",
+    "pos": "v",
+    "frame": "Aging"
+  },
+  {
+    "id": "110",
+    "name": "μεγαλώνω.v",
+    "lemma": "μεγαλώνω",
+    "pos": "v",
+    "frame": "Aging"
+  },
+  {
+    "id": "111",
+    "name": "ωρίμανση.n",
+    "lemma": "ωρίμανση",
+    "pos": "n",
+    "frame": "Aging"
+  },
+  {
+    "id": "112",
+    "name": "ωριμάζω.v",
+    "lemma": "ωριμάζω",
+    "pos": "v",
+    "frame": "Aging"
+  },
+  {
+    "id": "113",
+    "name": "αλληλεπίδραση.n",
+    "lemma": "αλληλεπίδραση",
+    "pos": "n",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "114",
+    "name": "αλληλεπιδρώ.v",
+    "lemma": "αλληλεπιδρώ",
+    "pos": "v",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "115",
+    "name": "επικοινωνία.n",
+    "lemma": "επικοινωνία",
+    "pos": "n",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "116",
+    "name": "επικοινωνώ.v",
+    "lemma": "επικοινωνώ",
+    "pos": "v",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "117",
+    "name": "συζήτηση.n",
+    "lemma": "συζήτηση",
+    "pos": "n",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "118",
+    "name": "συζητώ.v",
+    "lemma": "συζητώ",
+    "pos": "v",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "119",
+    "name": "συναναστρέφομαι.v",
+    "lemma": "συναναστρέφομαι",
+    "pos": "v",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "120",
+    "name": "συναναστροφή.n",
+    "lemma": "συναναστροφή",
+    "pos": "n",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "121",
+    "name": "συνεργάζομαι.v",
+    "lemma": "συνεργάζομαι",
+    "pos": "v",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "122",
+    "name": "συνεργάτης.n",
+    "lemma": "συνεργάτης",
+    "pos": "n",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "123",
+    "name": "συνεργάτιδα.n",
+    "lemma": "συνεργάτιδα",
+    "pos": "n",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "124",
+    "name": "συνεργασία.n",
+    "lemma": "συνεργασία",
+    "pos": "n",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "125",
+    "name": "συνεργατικά.adv",
+    "lemma": "συνεργατικά",
+    "pos": "adv",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "126",
+    "name": "συνεργατικός.adj",
+    "lemma": "συνεργατικός",
+    "pos": "adj",
+    "frame": "Social_interaction"
+  },
+  {
+    "id": "127",
+    "name": "απορρίπτω.v",
+    "lemma": "απορρίπτω",
+    "pos": "v",
+    "frame": "Accepting_or_refusing"
+  },
+  {
+    "id": "128",
+    "name": "αρνούμαι.v",
+    "lemma": "αρνούμαι",
+    "pos": "v",
+    "frame": "Accepting_or_refusing"
+  },
+  {
+    "id": "129",
+    "name": "δέχομαι.v",
+    "lemma": "δέχομαι",
+    "pos": "v",
+    "frame": "Accepting_or_refusing"
+  },
+  {
+    "id": "130",
+    "name": "δέχομαι.v",
+    "lemma": "δέχομαι",
+    "pos": "v",
+    "frame": "Receiving"
+  },
+  {
+    "id": "131",
+    "name": "λαμβάνω.v",
+    "lemma": "λαμβάνω",
+    "pos": "v",
+    "frame": "Receiving"
+  },
+  {
+    "id": "132",
+    "name": "παίρνω.v",
+    "lemma": "παίρνω",
+    "pos": "v",
+    "frame": "Receiving"
+  },
+  {
+    "id": "133",
+    "name": "παραλαβή.n",
+    "lemma": "παραλαβή",
+    "pos": "n",
+    "frame": "Receiving"
+  },
+  {
+    "id": "134",
+    "name": "παραλαμβάνω.v",
+    "lemma": "παραλαμβάνω",
+    "pos": "v",
+    "frame": "Receiving"
+  },
+  {
+    "id": "135",
+    "name": "επίτευξη.n",
+    "lemma": "επίτευξη",
+    "pos": "n",
+    "frame": "Accomplishment"
+  },
+  {
+    "id": "136",
+    "name": "επιτυγχάνω.v",
+    "lemma": "επιτυγχάνω",
+    "pos": "v",
+    "frame": "Accomplishment"
+  },
+  {
+    "id": "137",
+    "name": "κατορθώνω.v",
+    "lemma": "κατορθώνω",
+    "pos": "v",
+    "frame": "Accomplishment"
+  },
+  {
+    "id": "138",
+    "name": "ολοκληρώνω.v",
+    "lemma": "ολοκληρώνω",
+    "pos": "v",
+    "frame": "Accomplishment"
+  },
+  {
+    "id": "139",
+    "name": "πετυχαίνω.v",
+    "lemma": "πετυχαίνω",
+    "pos": "v",
+    "frame": "Accomplishment"
+  },
+  {
+    "id": "140",
+    "name": "δρω.v",
+    "lemma": "δρω",
+    "pos": "v",
+    "frame": "Intentionally_act"
+  },
+  {
+    "id": "141",
+    "name": "ενεργώ.v",
+    "lemma": "ενεργώ",
+    "pos": "v",
+    "frame": "Intentionally_act"
+  },
+  {
+    "id": "142",
+    "name": "επιχειρώ.v",
+    "lemma": "επιχειρώ",
+    "pos": "v",
+    "frame": "Intentionally_act"
+  },
+  {
+    "id": "143",
+    "name": "πράττω.v",
+    "lemma": "πράττω",
+    "pos": "v",
+    "frame": "Intentionally_act"
+  },
+  {
+    "id": "144",
+    "name": "προσπαθώ.v",
+    "lemma": "προσπαθώ",
+    "pos": "v",
+    "frame": "Intentionally_act"
+  },
+  {
+    "id": "145",
+    "name": "ακολουθώ.v",
+    "lemma": "ακολουθώ",
+    "pos": "v",
+    "frame": "Accompaniment"
+  },
+  {
+    "id": "146",
+    "name": "μαζί.adv",
+    "lemma": "μαζί",
+    "pos": "adv",
+    "frame": "Accompaniment"
+  },
+  {
+    "id": "147",
+    "name": "παρέα.n",
+    "lemma": "παρέα",
+    "pos": "n",
+    "frame": "Accompaniment"
+  },
+  {
+    "id": "148",
+    "name": "συνοδεία.adv",
+    "lemma": "συνοδεία",
+    "pos": "adv",
+    "frame": "Accompaniment"
+  },
+  {
+    "id": "149",
+    "name": "συνοδεία.n",
+    "lemma": "συνοδεία",
+    "pos": "n",
+    "frame": "Accompaniment"
+  },
+  {
+    "id": "150",
+    "name": "συνοδεύω.v",
+    "lemma": "συνοδεύω",
+    "pos": "v",
+    "frame": "Accompaniment"
+  },
+  {
+    "id": "151",
+    "name": "συνοδός.n",
+    "lemma": "συνοδός",
+    "pos": "n",
+    "frame": "Accompaniment"
+  },
+  {
+    "id": "152",
+    "name": "επικρατώ.v",
+    "lemma": "επικρατώ",
+    "pos": "v",
+    "frame": "Beat_opponent"
+  },
+  {
+    "id": "153",
+    "name": "καταβάλλω.v",
+    "lemma": "καταβάλλω",
+    "pos": "v",
+    "frame": "Beat_opponent"
+  },
+  {
+    "id": "154",
+    "name": "κερδίζω.v",
+    "lemma": "κερδίζω",
+    "pos": "v",
+    "frame": "Beat_opponent"
+  },
+  {
+    "id": "155",
+    "name": "νίκη.n",
+    "lemma": "νίκη",
+    "pos": "n",
+    "frame": "Beat_opponent"
+  },
+  {
+    "id": "156",
+    "name": "νικώ.v",
+    "lemma": "νικώ",
+    "pos": "v",
+    "frame": "Beat_opponent"
+  },
+  {
+    "id": "157",
+    "name": "αίτημα.n",
+    "lemma": "αίτημα",
+    "pos": "n",
+    "frame": "Request"
+  },
+  {
+    "id": "158",
+    "name": "αίτηση.n",
+    "lemma": "αίτηση",
+    "pos": "n",
+    "frame": "Request"
+  },
+  {
+    "id": "159",
+    "name": "αιτούμαι.v",
+    "lemma": "αιτούμαι",
+    "pos": "v",
+    "frame": "Request"
+  },
+  {
+    "id": "160",
+    "name": "απαίτηση.n",
+    "lemma": "απαίτηση",
+    "pos": "n",
+    "frame": "Request"
+  },
+  {
+    "id": "161",
+    "name": "απαιτητικά.adv",
+    "lemma": "απαιτητικά",
+    "pos": "adv",
+    "frame": "Request"
+  },
+  {
+    "id": "162",
+    "name": "απαιτητικός.adj",
+    "lemma": "απαιτητικός",
+    "pos": "adj",
+    "frame": "Request"
+  },
+  {
+    "id": "163",
+    "name": "απαιτώ.v",
+    "lemma": "απαιτώ",
+    "pos": "v",
+    "frame": "Request"
+  },
+  {
+    "id": "164",
+    "name": "ζήτηση.n",
+    "lemma": "ζήτηση",
+    "pos": "n",
+    "frame": "Request"
+  },
+  {
+    "id": "165",
+    "name": "ζητώ.v",
+    "lemma": "ζητώ",
+    "pos": "v",
+    "frame": "Request"
+  },
+  {
+    "id": "166",
+    "name": "παρακαλώ.v",
+    "lemma": "παρακαλώ",
+    "pos": "v",
+    "frame": "Request"
+  },
+  {
+    "id": "167",
+    "name": "αγχώνομαι.v",
+    "lemma": "αγχώνομαι",
+    "pos": "v",
+    "frame": "Emotion_active"
+  },
+  {
+    "id": "168",
+    "name": "θυμώνω.v",
+    "lemma": "θυμώνω",
+    "pos": "v",
+    "frame": "Emotion_active"
+  },
+  {
+    "id": "169",
+    "name": "λυπάμαι.v",
+    "lemma": "λυπάμαι",
+    "pos": "v",
+    "frame": "Emotion_active"
+  },
+  {
+    "id": "170",
+    "name": "φοβάμαι.v",
+    "lemma": "φοβάμαι",
+    "pos": "v",
+    "frame": "Emotion_active"
+  },
+  {
+    "id": "171",
+    "name": "χαίρομαι.v",
+    "lemma": "χαίρομαι",
+    "pos": "v",
+    "frame": "Emotion_active"
+  },
+  {
+    "id": "172",
+    "name": "απεράτωση.n",
+    "lemma": "απεράτωση",
+    "pos": "n",
+    "frame": "Activity_finish"
+  },
+  {
+    "id": "173",
+    "name": "αποπερατώνω.v",
+    "lemma": "αποπερατώνω",
+    "pos": "v",
+    "frame": "Activity_finish"
+  },
+  {
+    "id": "174",
+    "name": "λήγω.v",
+    "lemma": "λήγω",
+    "pos": "v",
+    "frame": "Activity_finish"
+  },
+  {
+    "id": "175",
+    "name": "λήξη.n",
+    "lemma": "λήξη",
+    "pos": "n",
+    "frame": "Activity_finish"
+  },
+  {
+    "id": "176",
+    "name": "ολοκληρώνω.v",
+    "lemma": "ολοκληρώνω",
+    "pos": "v",
+    "frame": "Activity_finish"
+  },
+  {
+    "id": "177",
+    "name": "περάτωση.n",
+    "lemma": "περάτωση",
+    "pos": "n",
+    "frame": "Activity_finish"
+  },
+  {
+    "id": "178",
+    "name": "σταματώ.v",
+    "lemma": "σταματώ",
+    "pos": "v",
+    "frame": "Activity_finish"
+  },
+  {
+    "id": "179",
+    "name": "τελειώνω.v",
+    "lemma": "τελειώνω",
+    "pos": "v",
+    "frame": "Activity_finish"
+  },
+  {
+    "id": "180",
+    "name": "διδάσκω.v",
+    "lemma": "διδάσκω",
+    "pos": "v",
+    "frame": "Transferring_knowledge"
+  },
+  {
+    "id": "181",
+    "name": "εξηγώ.v",
+    "lemma": "εξηγώ",
+    "pos": "v",
+    "frame": "Transferring_knowledge"
+  },
+  {
+    "id": "182",
+    "name": "μαθαίνω.v",
+    "lemma": "μαθαίνω",
+    "pos": "v",
+    "frame": "Transferring_knowledge"
+  },
+  {
+    "id": "183",
+    "name": "μελετώ.v",
+    "lemma": "μελετώ",
+    "pos": "v",
+    "frame": "Transferring_knowledge"
+  },
+  {
+    "id": "184",
+    "name": "για_να.conj",
+    "lemma": "για_να",
+    "pos": "conj",
+    "frame": "Purpose"
+  },
+  {
+    "id": "185",
+    "name": "επιδιώκω.v",
+    "lemma": "επιδιώκω",
+    "pos": "v",
+    "frame": "Purpose"
+  },
+  {
+    "id": "186",
+    "name": "με_σκοπό.conj",
+    "lemma": "με_σκοπό",
+    "pos": "conj",
+    "frame": "Purpose"
+  },
+  {
+    "id": "187",
+    "name": "στοχεύω.v",
+    "lemma": "στοχεύω",
+    "pos": "v",
+    "frame": "Purpose"
+  },
+  {
+    "id": "188",
+    "name": "ώστε.conj",
+    "lemma": "ώστε",
+    "pos": "conj",
+    "frame": "Purpose"
+  },
+  {
+    "id": "189",
+    "name": "διακοπή.n",
+    "lemma": "διακοπή",
+    "pos": "n",
+    "frame": "Activity_stop"
+  },
+  {
+    "id": "190",
+    "name": "διακόπτω.v",
+    "lemma": "διακόπτω",
+    "pos": "v",
+    "frame": "Activity_stop"
+  },
+  {
+    "id": "191",
+    "name": "παύω.v",
+    "lemma": "παύω",
+    "pos": "v",
+    "frame": "Activity_stop"
+  },
+  {
+    "id": "192",
+    "name": "σταματώ.v",
+    "lemma": "σταματώ",
+    "pos": "v",
+    "frame": "Activity_stop"
+  },
+  {
+    "id": "193",
+    "name": "ζεσταίνομαι.v",
+    "lemma": "ζεσταίνομαι",
+    "pos": "v",
+    "frame": "Absorb_heat"
+  },
+  {
+    "id": "194",
+    "name": "θερμαίνομαι.v",
+    "lemma": "θερμαίνομαι",
+    "pos": "v",
+    "frame": "Absorb_heat"
+  },
+  {
+    "id": "195",
+    "name": "βγάζω_τον_σκασμό.vid",
+    "lemma": "βγάζω_τον_σκασμό",
+    "pos": "vid",
+    "frame": "Become_silent"
+  },
+  {
+    "id": "196",
+    "name": "δεν_βγάζω_άχνα.vid",
+    "lemma": "δεν_βγάζω_άχνα",
+    "pos": "vid",
+    "frame": "Become_silent"
+  },
+  {
+    "id": "197",
+    "name": "σιωπή.n",
+    "lemma": "σιωπή",
+    "pos": "n",
+    "frame": "Become_silent"
+  },
+  {
+    "id": "198",
+    "name": "σιωπώ.v",
+    "lemma": "σιωπώ",
+    "pos": "v",
+    "frame": "Become_silent"
+  },
+  {
+    "id": "199",
+    "name": "σκάω.v",
+    "lemma": "σκάω",
+    "pos": "v",
+    "frame": "Become_silent"
+  },
+  {
+    "id": "200",
+    "name": "σωπαίνω.v",
+    "lemma": "σωπαίνω",
+    "pos": "v",
+    "frame": "Become_silent"
+  },
+  {
+    "id": "201",
+    "name": "το_βουλώνω.vid",
+    "lemma": "το_βουλώνω",
+    "pos": "vid",
+    "frame": "Become_silent"
+  },
+  {
+    "id": "202",
+    "name": "δροσίζω.v",
+    "lemma": "δροσίζω",
+    "pos": "v",
+    "frame": "Cause_temperature_change"
+  },
+  {
+    "id": "203",
+    "name": "δροσισμός.n",
+    "lemma": "δροσισμός",
+    "pos": "n",
+    "frame": "Cause_temperature_change"
+  },
+  {
+    "id": "204",
+    "name": "ζεσταίνω.v",
+    "lemma": "ζεσταίνω",
+    "pos": "v",
+    "frame": "Cause_temperature_change"
+  },
+  {
+    "id": "205",
+    "name": "θερμαίνω.v",
+    "lemma": "θερμαίνω",
+    "pos": "v",
+    "frame": "Cause_temperature_change"
+  },
+  {
+    "id": "206",
+    "name": "παγώνω.v",
+    "lemma": "παγώνω",
+    "pos": "v",
+    "frame": "Cause_temperature_change"
+  },
+  {
+    "id": "207",
+    "name": "ψύχω.v",
+    "lemma": "ψύχω",
+    "pos": "v",
+    "frame": "Cause_temperature_change"
+  },
+  {
+    "id": "208",
+    "name": "ζώο.n",
+    "lemma": "ζώο",
+    "pos": "n",
+    "frame": "Animals"
+  },
+  {
+    "id": "209",
+    "name": "θηλαστικό.n",
+    "lemma": "θηλαστικό",
+    "pos": "n",
+    "frame": "Animals"
+  },
+  {
+    "id": "210",
+    "name": "κατοικίδιο.n",
+    "lemma": "κατοικίδιο",
+    "pos": "n",
+    "frame": "Animals"
+  },
+  {
+    "id": "211",
+    "name": "πτηνό.n",
+    "lemma": "πτηνό",
+    "pos": "n",
+    "frame": "Animals"
+  },
+  {
+    "id": "212",
+    "name": "αγοράζω.v",
+    "lemma": "αγοράζω",
+    "pos": "v",
+    "frame": "Transaction"
+  },
+  {
+    "id": "213",
+    "name": "αγοράστρια.v",
+    "lemma": "αγοράστρια",
+    "pos": "v",
+    "frame": "Transaction"
+  },
+  {
+    "id": "214",
+    "name": "αγοραστής.v",
+    "lemma": "αγοραστής",
+    "pos": "v",
+    "frame": "Transaction"
+  },
+  {
+    "id": "215",
+    "name": "ανταλλάσσω.v",
+    "lemma": "ανταλλάσσω",
+    "pos": "v",
+    "frame": "Transaction"
+  },
+  {
+    "id": "216",
+    "name": "εξαγορά.n",
+    "lemma": "εξαγορά",
+    "pos": "n",
+    "frame": "Transaction"
+  },
+  {
+    "id": "217",
+    "name": "εξαγοράζω.v",
+    "lemma": "εξαγοράζω",
+    "pos": "v",
+    "frame": "Transaction"
+  },
+  {
+    "id": "218",
+    "name": "πουλώ.v",
+    "lemma": "πουλώ",
+    "pos": "v",
+    "frame": "Transaction"
+  },
+  {
+    "id": "219",
+    "name": "πωλήτρια.n",
+    "lemma": "πωλήτρια",
+    "pos": "n",
+    "frame": "Transaction"
+  },
+  {
+    "id": "220",
+    "name": "πωλητής.n",
+    "lemma": "πωλητής",
+    "pos": "n",
+    "frame": "Transaction"
+  },
+  {
+    "id": "221",
+    "name": "πώληση.n",
+    "lemma": "πώληση",
+    "pos": "n",
+    "frame": "Transaction"
+  },
+  {
+    "id": "222",
+    "name": "συναλλάσσομαι.v",
+    "lemma": "συναλλάσσομαι",
+    "pos": "v",
+    "frame": "Transaction"
+  },
+  {
+    "id": "223",
+    "name": "συναλλαγή.n",
+    "lemma": "συναλλαγή",
+    "pos": "n",
+    "frame": "Transaction"
+  },
+  {
+    "id": "224",
+    "name": "δημιουργία.n",
+    "lemma": "δημιουργία",
+    "pos": "n",
+    "frame": "Creation"
+  },
+  {
+    "id": "225",
+    "name": "δημιουργός.n",
+    "lemma": "δημιουργός",
+    "pos": "n",
+    "frame": "Creation"
+  },
+  {
+    "id": "226",
+    "name": "δημιουργώ.v",
+    "lemma": "δημιουργώ",
+    "pos": "v",
+    "frame": "Creation"
+  },
+  {
+    "id": "227",
+    "name": "κατασκευάζω.v",
+    "lemma": "κατασκευάζω",
+    "pos": "v",
+    "frame": "Creation"
+  },
+  {
+    "id": "228",
+    "name": "κατασκευάστρια.n",
+    "lemma": "κατασκευάστρια",
+    "pos": "n",
+    "frame": "Creation"
+  },
+  {
+    "id": "229",
+    "name": "κατασκευή.n",
+    "lemma": "κατασκευή",
+    "pos": "n",
+    "frame": "Creation"
+  },
+  {
+    "id": "230",
+    "name": "κατασκευαστής.n",
+    "lemma": "κατασκευαστής",
+    "pos": "n",
+    "frame": "Creation"
+  },
+  {
+    "id": "231",
+    "name": "κατασκευαστικά.adv",
+    "lemma": "κατασκευαστικά",
+    "pos": "adv",
+    "frame": "Creation"
+  },
+  {
+    "id": "232",
+    "name": "κατασκευαστικός.adj",
+    "lemma": "κατασκευαστικός",
+    "pos": "adj",
+    "frame": "Creation"
+  },
+  {
+    "id": "233",
+    "name": "παράγω.v",
+    "lemma": "παράγω",
+    "pos": "v",
+    "frame": "Creation"
+  },
+  {
+    "id": "234",
+    "name": "συνθέτω.v",
+    "lemma": "συνθέτω",
+    "pos": "v",
+    "frame": "Creation"
+  },
+  {
+    "id": "235",
+    "name": "αρχίζω.v",
+    "lemma": "αρχίζω",
+    "pos": "v",
+    "frame": "Cause_to_start"
+  },
+  {
+    "id": "236",
+    "name": "δρομολογώ.v",
+    "lemma": "δρομολογώ",
+    "pos": "v",
+    "frame": "Cause_to_start"
+  },
+  {
+    "id": "237",
+    "name": "ενεργοποιώ.v",
+    "lemma": "ενεργοποιώ",
+    "pos": "v",
+    "frame": "Cause_to_start"
+  },
+  {
+    "id": "238",
+    "name": "θέτω_σε_κίνηση.v",
+    "lemma": "θέτω_σε_κίνηση",
+    "pos": "v",
+    "frame": "Cause_to_start"
+  },
+  {
+    "id": "239",
+    "name": "ξεκινώ.v",
+    "lemma": "ξεκινώ",
+    "pos": "v",
+    "frame": "Cause_to_start"
+  },
+  {
+    "id": "240",
+    "name": "αρχίζω.v",
+    "lemma": "αρχίζω",
+    "pos": "v",
+    "frame": "Activity_start"
+  },
+  {
+    "id": "241",
+    "name": "μπαίνω.v",
+    "lemma": "μπαίνω",
+    "pos": "v",
+    "frame": "Activity_start"
+  },
+  {
+    "id": "242",
+    "name": "ξεκινάω.v",
+    "lemma": "ξεκινάω",
+    "pos": "v",
+    "frame": "Activity_start"
+  },
+  {
+    "id": "243",
+    "name": "ξεκινώ.v",
+    "lemma": "ξεκινώ",
+    "pos": "v",
+    "frame": "Activity_start"
+  },
+  {
+    "id": "244",
+    "name": "παίρνω.v",
+    "lemma": "παίρνω",
+    "pos": "v",
+    "frame": "Activity_start"
+  },
+  {
+    "id": "245",
+    "name": "πιάνω.v",
+    "lemma": "πιάνω",
+    "pos": "v",
+    "frame": "Activity_start"
+  },
+  {
+    "id": "246",
+    "name": "ετοιμάζω.v",
+    "lemma": "ετοιμάζω",
+    "pos": "v",
+    "frame": "Activity_prepare"
+  },
+  {
+    "id": "247",
+    "name": "ετοιμασία.n",
+    "lemma": "ετοιμασία",
+    "pos": "n",
+    "frame": "Activity_prepare"
+  },
+  {
+    "id": "248",
+    "name": "προετοιμάζω.v",
+    "lemma": "προετοιμάζω",
+    "pos": "v",
+    "frame": "Activity_prepare"
+  },
+  {
+    "id": "249",
+    "name": "προετοιμασία.n",
+    "lemma": "προετοιμασία",
+    "pos": "n",
+    "frame": "Activity_prepare"
+  },
+  {
+    "id": "250",
+    "name": "αφανίζω.v",
+    "lemma": "αφανίζω",
+    "pos": "v",
+    "frame": "Destruction"
+  },
+  {
+    "id": "251",
+    "name": "διαλύω.v",
+    "lemma": "διαλύω",
+    "pos": "v",
+    "frame": "Destruction"
+  },
+  {
+    "id": "252",
+    "name": "καταστρέφω.v",
+    "lemma": "καταστρέφω",
+    "pos": "v",
+    "frame": "Destruction"
+  },
+  {
+    "id": "253",
+    "name": "καταστροφή.n",
+    "lemma": "καταστροφή",
+    "pos": "n",
+    "frame": "Destruction"
+  },
+  {
+    "id": "254",
+    "name": "κατεδαφίζω.v",
+    "lemma": "κατεδαφίζω",
+    "pos": "v",
+    "frame": "Destruction"
+  },
+  {
+    "id": "255",
+    "name": "αξιοποιώ.v",
+    "lemma": "αξιοποιώ",
+    "pos": "v",
+    "frame": "Using"
+  },
+  {
+    "id": "256",
+    "name": "κάνω_χρήση.n",
+    "lemma": "κάνω_χρήση",
+    "pos": "n",
+    "frame": "Using"
+  },
+  {
+    "id": "257",
+    "name": "μεταχειρίζομαι.v",
+    "lemma": "μεταχειρίζομαι",
+    "pos": "v",
+    "frame": "Using"
+  },
+  {
+    "id": "258",
+    "name": "χρήστης.n",
+    "lemma": "χρήστης",
+    "pos": "n",
+    "frame": "Using"
+  },
+  {
+    "id": "259",
+    "name": "χρήστρια.n",
+    "lemma": "χρήστρια",
+    "pos": "n",
+    "frame": "Using"
+  },
+  {
+    "id": "260",
+    "name": "χρησιμοποιώ.v",
+    "lemma": "χρησιμοποιώ",
+    "pos": "v",
+    "frame": "Using"
+  },
+  {
+    "id": "261",
+    "name": "αναγνωρίζω.v",
+    "lemma": "αναγνωρίζω",
+    "pos": "v",
+    "frame": "Associating_data"
+  },
+  {
+    "id": "262",
+    "name": "αποδίδω.v",
+    "lemma": "αποδίδω",
+    "pos": "v",
+    "frame": "Associating_data"
+  },
+  {
+    "id": "263",
+    "name": "βασίζω.v",
+    "lemma": "βασίζω",
+    "pos": "v",
+    "frame": "Associating_data"
+  },
+  {
+    "id": "264",
+    "name": "διαπιστώνω.v",
+    "lemma": "διαπιστώνω",
+    "pos": "v",
+    "frame": "Associating_data"
+  },
+  {
+    "id": "265",
+    "name": "εντοπίζω.v",
+    "lemma": "εντοπίζω",
+    "pos": "v",
+    "frame": "Associating_data"
+  },
+  {
+    "id": "266",
+    "name": "συνδέω.v",
+    "lemma": "συνδέω",
+    "pos": "v",
+    "frame": "Associating_data"
+  },
+  {
+    "id": "267",
+    "name": "συσχετίζω.v",
+    "lemma": "συσχετίζω",
+    "pos": "v",
+    "frame": "Associating_data"
+  },
+  {
+    "id": "268",
+    "name": "σχετίζω.v",
+    "lemma": "σχετίζω",
+    "pos": "v",
+    "frame": "Associating_data"
+  },
+  {
+    "id": "269",
+    "name": "έρχομαι.v",
+    "lemma": "έρχομαι",
+    "pos": "v",
+    "frame": "Motion"
+  },
+  {
+    "id": "270",
+    "name": "κινούμαι.v",
+    "lemma": "κινούμαι",
+    "pos": "v",
+    "frame": "Motion"
+  },
+  {
+    "id": "271",
+    "name": "μετακινούμαι.v",
+    "lemma": "μετακινούμαι",
+    "pos": "v",
+    "frame": "Motion"
+  },
+  {
+    "id": "272",
+    "name": "πηγαίνω.v",
+    "lemma": "πηγαίνω",
+    "pos": "v",
+    "frame": "Motion"
+  },
+  {
+    "id": "273",
+    "name": "ταξιδεύω.v",
+    "lemma": "ταξιδεύω",
+    "pos": "v",
+    "frame": "Motion"
+  },
+  {
+    "id": "274",
+    "name": "αναπτύσσομαι.v",
+    "lemma": "αναπτύσσομαι",
+    "pos": "v",
+    "frame": "Process"
+  },
+  {
+    "id": "275",
+    "name": "εξελίσσομαι.v",
+    "lemma": "εξελίσσομαι",
+    "pos": "v",
+    "frame": "Process"
+  },
+  {
+    "id": "276",
+    "name": "προχωρώ.v",
+    "lemma": "προχωρώ",
+    "pos": "v",
+    "frame": "Process"
+  },
+  {
+    "id": "277",
+    "name": "συνεχίζομαι.v",
+    "lemma": "συνεχίζομαι",
+    "pos": "v",
+    "frame": "Process"
   }
 ]
