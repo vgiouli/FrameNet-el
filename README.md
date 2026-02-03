@@ -47,7 +47,7 @@ Each LU entry contains:
 
 - Language: Greek (`el`)
 - Number of Frames: **90**
-- Number of Lexical Units: **277**
+- Number of Lexical Units: **2517**
 - Data format: JSON
 - Status: **beta / experimental**
 
