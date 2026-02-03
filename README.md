@@ -1,10 +1,10 @@
 # FrameNet-EL (Beta)
 
-**FrameNet-EL** is an initial, experimental dataset of semantic frames for the Greek language, inspired by the **Berkeley FrameNet** project.
+**FrameNet-EL** is a frame-based semantic lexical resource for Modern Greek inspired by the **Berkeley FrameNet** project.
 
 The goal of FrameNet-EL is to provide:
 - core semantic frames,
-- their Frame Elements,
+- their Frame Elements (FEs),
 - and associated Lexical Units (LUs),
 in a **clean, structured, machine-readable JSON format**.
 
@@ -72,8 +72,7 @@ Version v0.2 **does not yet include**:
 - full alignment with Berkeley FrameNet frame IDs,
 - inter-frame relations (Inheritance, Using, Subframe, etc.),
 - alignment of Frame Elements with English FrameNet FEs,
-- sense disambiguation of Lexical Units,
-- comprehensive example coverage.
+- comprehensive annotations of example sentences.
 
 These aspects are planned for future releases.
 
