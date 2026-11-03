@@ -1,0 +1,12 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"FrameNet-el sentence annotation","type":"object",
+ "required":["id","text","frame_id","lu","target","frame_elements"],
+ "properties":{
+  "id":{"type":"string"},"text":{"type":"string"},"frame_id":{"type":"string"},"lu":{"type":"string"},
+  "target":{"$ref":"#/$defs/span"},
+  "frame_elements":{"type":"array","items":{"allOf":[{"$ref":"#/$defs/span"},{"type":"object","required":["name"],"properties":{"name":{"type":"string"}}}]}},
+  "annotation_layers":{"type":"object"},"provenance":{"type":"object"},"status":{"type":"string"}
+ },
+ "$defs":{"span":{"type":"object","required":["start","end","text"],"properties":{"start":{"type":"integer","minimum":0},"end":{"type":"integer","minimum":0},"text":{"type":"string"}}}}
+}
