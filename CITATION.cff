@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use FrameNet-el, please cite the dataset release and the relevant publications listed in README.md."
+title: "FrameNet-el: Draft machine-readable lexical resource export"
+type: dataset
+version: 0.1.0-draft
+url: "https://sites.google.com/view/framenet-el/data/frame-index"
+license: CC-BY-4.0
+# Dataset creators and a permanent release identifier should be confirmed before publication.
+# See README.md for the three recommended scholarly references.
