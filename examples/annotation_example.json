@@ -1,0 +1,14 @@
+{
+  "id": "DEMO-001",
+  "status": "illustrative_only_not_corpus_data",
+  "text": "Η Μαρία εγκατέλειψε την ομάδα.",
+  "frame_id": "Abandonment",
+  "lu": "εγκαταλείπω.v",
+  "target": {"start": 8, "end": 19, "text": "εγκατέλειψε"},
+  "frame_elements": [
+    {"name": "Agent", "start": 2, "end": 7, "text": "Μαρία", "status": "illustrative_unverified"},
+    {"name": "Theme", "start": 20, "end": 29, "text": "την ομάδα", "status": "illustrative_unverified"}
+  ],
+  "annotation_layers": {"gf": [], "pt": []},
+  "provenance": {"source": "constructed_example", "license": "CC0-1.0"}
+}
