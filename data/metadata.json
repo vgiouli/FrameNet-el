@@ -1,0 +1,19 @@
+{
+  "resource": "FrameNet-el",
+  "release": "0.1.0-draft",
+  "extraction_date": "2026-11-03",
+  "source": "https://sites.google.com/view/framenet-el/data/frame-index",
+  "frames_with_lus": 108,
+  "lu_frame_assignments": 1479,
+  "distinct_lu_strings": 1342,
+  "average_lu_assignments_per_frame": 13.69,
+  "frame_definitions_extracted": 0,
+  "frame_elements_extracted": 0,
+  "annotation_status": "example_schema_only",
+  "limitations": [
+    "Frame definitions and frame elements not included in supplied CSV files",
+    "Frame elements empty arrays are placeholders, not evidence of zero FEs",
+    "Copy of Frame excluded as apparent template; confirm editorially",
+    "No annotated sentences supplied"
+  ]
+}

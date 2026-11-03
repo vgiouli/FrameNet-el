@@ -1,0 +1,8801 @@
+[
+  {
+    "id": "Abandonment",
+    "name": "Abandonment",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/abandonment",
+    "lexical_units": [
+      {
+        "name": "αφήνω.v",
+        "lemma": "αφήνω",
+        "pos": "v"
+      },
+      {
+        "name": "αφήνω_πίσω.vmwe",
+        "lemma": "αφήνω_πίσω",
+        "pos": "vmwe"
+      },
+      {
+        "name": "αφήνω_στα_κρύα_του_λουτρού.vmwe",
+        "lemma": "αφήνω_στα_κρύα_του_λουτρού",
+        "pos": "vmwe"
+      },
+      {
+        "name": "εγκαταλείπω.v",
+        "lemma": "εγκαταλείπω",
+        "pos": "v"
+      },
+      {
+        "name": "εγκατάλειψη.n",
+        "lemma": "εγκατάλειψη",
+        "pos": "n"
+      },
+      {
+        "name": "ξεχνώ.v",
+        "lemma": "ξεχνώ",
+        "pos": "v"
+      },
+      {
+        "name": "ξεχασιάρης.adj",
+        "lemma": "ξεχασιάρης",
+        "pos": "adj"
+      },
+      {
+        "name": "παραιτούμαι.v",
+        "lemma": "παραιτούμαι",
+        "pos": "v"
+      },
+      {
+        "name": "παραίτηση.n",
+        "lemma": "παραίτηση",
+        "pos": "n"
+      },
+      {
+        "name": "παρατώ.v",
+        "lemma": "παρατώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Absorb_heat",
+    "name": "Absorb_heat",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/absorb_heat",
+    "lexical_units": [
+      {
+        "name": "ζεσταίνομαι.v",
+        "lemma": "ζεσταίνομαι",
+        "pos": "v"
+      },
+      {
+        "name": "θερμαίνομαι.v",
+        "lemma": "θερμαίνομαι",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Abusing",
+    "name": "Abusing",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/abusing",
+    "lexical_units": [
+      {
+        "name": "βασανίζω.v",
+        "lemma": "βασανίζω",
+        "pos": "v"
+      },
+      {
+        "name": "κακομεταχειρίζομαι.v",
+        "lemma": "κακομεταχειρίζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "κακοποιώ.v",
+        "lemma": "κακοποιώ",
+        "pos": "v"
+      },
+      {
+        "name": "κακοποίηση.n",
+        "lemma": "κακοποίηση",
+        "pos": "n"
+      },
+      {
+        "name": "ιητικός.adj",
+        "lemma": "ιητικός",
+        "pos": "adj"
+      },
+      {
+        "name": "παρενόχληση.n",
+        "lemma": "παρενόχληση",
+        "pos": "n"
+      },
+      {
+        "name": "παρενοχλώ.v",
+        "lemma": "παρενοχλώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Accepting_or_refusing",
+    "name": "Accepting_or_refusing",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/accepting_or_refusing",
+    "lexical_units": [
+      {
+        "name": "αρνούμαι.v",
+        "lemma": "αρνούμαι",
+        "pos": "v"
+      },
+      {
+        "name": "δέχομαι.v",
+        "lemma": "δέχομαι",
+        "pos": "v"
+      },
+      {
+        "name": "απορρίπτω.v",
+        "lemma": "απορρίπτω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Accessing_a_memory",
+    "name": "Accessing_a_memory",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/accessing_a_memory",
+    "lexical_units": [
+      {
+        "name": "θυμάμαι.v",
+        "lemma": "θυμάμαι",
+        "pos": "v"
+      },
+      {
+        "name": "ξεχνάω.v",
+        "lemma": "ξεχνάω",
+        "pos": "v"
+      },
+      {
+        "name": "λησμονώ.v",
+        "lemma": "λησμονώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Accompaniment",
+    "name": "Accompaniment",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/accompaniment",
+    "lexical_units": [
+      {
+        "name": "ακολουθώ.v",
+        "lemma": "ακολουθώ",
+        "pos": "v"
+      },
+      {
+        "name": "παρέα.n",
+        "lemma": "παρέα",
+        "pos": "n"
+      },
+      {
+        "name": "συνοδεύω.v",
+        "lemma": "συνοδεύω",
+        "pos": "v"
+      },
+      {
+        "name": "συνοδεία.n",
+        "lemma": "συνοδεία",
+        "pos": "n"
+      },
+      {
+        "name": "συνοδεία.adv",
+        "lemma": "συνοδεία",
+        "pos": "adv"
+      },
+      {
+        "name": "συνοδός.n",
+        "lemma": "συνοδός",
+        "pos": "n"
+      },
+      {
+        "name": "μαζί.adv",
+        "lemma": "μαζί",
+        "pos": "adv"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Accomplishment",
+    "name": "Accomplishment",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/accomplishment",
+    "lexical_units": [
+      {
+        "name": "επίτευξη.n",
+        "lemma": "επίτευξη",
+        "pos": "n"
+      },
+      {
+        "name": "επιτυγχάνω.v",
+        "lemma": "επιτυγχάνω",
+        "pos": "v"
+      },
+      {
+        "name": "κατορθώνω.v",
+        "lemma": "κατορθώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ολοκληρώνω.v",
+        "lemma": "ολοκληρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "πετυχαίνω.v",
+        "lemma": "πετυχαίνω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Activity_finish",
+    "name": "Activity_finish",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/activity_finish",
+    "lexical_units": [
+      {
+        "name": "αποπερατώνω.v",
+        "lemma": "αποπερατώνω",
+        "pos": "v"
+      },
+      {
+        "name": "εράτωση.n",
+        "lemma": "εράτωση",
+        "pos": "n"
+      },
+      {
+        "name": "αποτελειώνω.v",
+        "lemma": "αποτελειώνω",
+        "pos": "v"
+      },
+      {
+        "name": "λήγω.v",
+        "lemma": "λήγω",
+        "pos": "v"
+      },
+      {
+        "name": "λήξη.n",
+        "lemma": "λήξη",
+        "pos": "n"
+      },
+      {
+        "name": "ολοκληρώνω.v",
+        "lemma": "ολοκληρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ολοκλήρωση.n",
+        "lemma": "ολοκλήρωση",
+        "pos": "n"
+      },
+      {
+        "name": "ολοκληρωτικός.adj",
+        "lemma": "ολοκληρωτικός",
+        "pos": "adj"
+      },
+      {
+        "name": "ολοκληρωτικά.adv",
+        "lemma": "ολοκληρωτικά",
+        "pos": "adv"
+      },
+      {
+        "name": "περατώνω.v",
+        "lemma": "περατώνω",
+        "pos": "v"
+      },
+      {
+        "name": "περάτωση.n",
+        "lemma": "περάτωση",
+        "pos": "n"
+      },
+      {
+        "name": "σταματώ.v",
+        "lemma": "σταματώ",
+        "pos": "v"
+      },
+      {
+        "name": "σταμάτημα.n",
+        "lemma": "σταμάτημα",
+        "pos": "n"
+      },
+      {
+        "name": "σταματημός.n",
+        "lemma": "σταματημός",
+        "pos": "n"
+      },
+      {
+        "name": "τελειώνω.v",
+        "lemma": "τελειώνω",
+        "pos": "v"
+      },
+      {
+        "name": "τελειωτικός.adj",
+        "lemma": "τελειωτικός",
+        "pos": "adj"
+      },
+      {
+        "name": "τελειωτικά.adv",
+        "lemma": "τελειωτικά",
+        "pos": "adv"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Activity_ongoing",
+    "name": "Activity_ongoing",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/activity_ongoing",
+    "lexical_units": [
+      {
+        "name": "συνεχίζω.v",
+        "lemma": "συνεχίζω",
+        "pos": "v"
+      },
+      {
+        "name": "βρίσκομαι_σε_εξέλιξη.v",
+        "lemma": "βρίσκομαι_σε_εξέλιξη",
+        "pos": "v"
+      },
+      {
+        "name": "διεξάγω.v",
+        "lemma": "διεξάγω",
+        "pos": "v"
+      },
+      {
+        "name": "εκτελώ.v",
+        "lemma": "εκτελώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Activity_prepare",
+    "name": "Activity_prepare",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/activity_prepare",
+    "lexical_units": [
+      {
+        "name": "προετοιμάζω.v",
+        "lemma": "προετοιμάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ετοιμάζω.v",
+        "lemma": "ετοιμάζω",
+        "pos": "v"
+      },
+      {
+        "name": "προπαρασκευάζω.v",
+        "lemma": "προπαρασκευάζω",
+        "pos": "v"
+      },
+      {
+        "name": "προετοιμασία.n",
+        "lemma": "προετοιμασία",
+        "pos": "n"
+      },
+      {
+        "name": "ετοιμασία.n",
+        "lemma": "ετοιμασία",
+        "pos": "n"
+      },
+      {
+        "name": "έτοιμος.adj",
+        "lemma": "έτοιμος",
+        "pos": "adj"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Activity_start",
+    "name": "Activity_start",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/activity_start",
+    "lexical_units": [
+      {
+        "name": "αρχίζω.v",
+        "lemma": "αρχίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ξεκινώ.v",
+        "lemma": "ξεκινώ",
+        "pos": "v"
+      },
+      {
+        "name": "ξεκίνημα.n",
+        "lemma": "ξεκίνημα",
+        "pos": "n"
+      },
+      {
+        "name": "πιάνω.v",
+        "lemma": "πιάνω",
+        "pos": "v"
+      },
+      {
+        "name": "μπαίνω.v",
+        "lemma": "μπαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "κάνω_αρχή.mwe",
+        "lemma": "κάνω_αρχή",
+        "pos": "mwe"
+      },
+      {
+        "name": "παίρνω.v",
+        "lemma": "παίρνω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Activity_stop",
+    "name": "Activity_stop",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/activity_stop",
+    "lexical_units": [
+      {
+        "name": "σταματώ.v",
+        "lemma": "σταματώ",
+        "pos": "v"
+      },
+      {
+        "name": "σταμάτημα.n",
+        "lemma": "σταμάτημα",
+        "pos": "n"
+      },
+      {
+        "name": "σταματημός.n",
+        "lemma": "σταματημός",
+        "pos": "n"
+      },
+      {
+        "name": "παύω.v",
+        "lemma": "παύω",
+        "pos": "v"
+      },
+      {
+        "name": "παύση.n",
+        "lemma": "παύση",
+        "pos": "n"
+      },
+      {
+        "name": "διακόπτω.v",
+        "lemma": "διακόπτω",
+        "pos": "v"
+      },
+      {
+        "name": "διακοπή.n",
+        "lemma": "διακοπή",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Achieving_first",
+    "name": "Achieving_first",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/achieving_first",
+    "lexical_units": [
+      {
+        "name": "ανακαλύπτω.v",
+        "lemma": "ανακαλύπτω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Adding_up",
+    "name": "Adding_up",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/adding_up",
+    "lexical_units": [
+      {
+        "name": "προσθέτω.v",
+        "lemma": "προσθέτω",
+        "pos": "v"
+      },
+      {
+        "name": "αθροίζω.v",
+        "lemma": "αθροίζω",
+        "pos": "v"
+      },
+      {
+        "name": "προσμετρώ.v",
+        "lemma": "προσμετρώ",
+        "pos": "v"
+      },
+      {
+        "name": "συνυπολογίζω.v",
+        "lemma": "συνυπολογίζω",
+        "pos": "v"
+      },
+      {
+        "name": "υπολογίζω.v",
+        "lemma": "υπολογίζω",
+        "pos": "v"
+      },
+      {
+        "name": "συμψηφίζω.v",
+        "lemma": "συμψηφίζω",
+        "pos": "v"
+      },
+      {
+        "name": "άθροισμα.n",
+        "lemma": "άθροισμα",
+        "pos": "n"
+      },
+      {
+        "name": "σύνολο.n",
+        "lemma": "σύνολο",
+        "pos": "n"
+      },
+      {
+        "name": "άθροιση.n",
+        "lemma": "άθροιση",
+        "pos": "n"
+      },
+      {
+        "name": "πρόσθεση.n",
+        "lemma": "πρόσθεση",
+        "pos": "n"
+      },
+      {
+        "name": "αθροιστικά.adv",
+        "lemma": "αθροιστικά",
+        "pos": "adv"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Aging",
+    "name": "Aging",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/aging",
+    "lexical_units": [
+      {
+        "name": "γερνώ.v",
+        "lemma": "γερνώ",
+        "pos": "v"
+      },
+      {
+        "name": "γήρανση.n",
+        "lemma": "γήρανση",
+        "pos": "n"
+      },
+      {
+        "name": "γηραντικός.adj",
+        "lemma": "γηραντικός",
+        "pos": "adj"
+      },
+      {
+        "name": "μεγαλώνω.v",
+        "lemma": "μεγαλώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ωριμάζω.v",
+        "lemma": "ωριμάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ωρίμανση.n",
+        "lemma": "ωρίμανση",
+        "pos": "n"
+      },
+      {
+        "name": "ώριμος.adj",
+        "lemma": "ώριμος",
+        "pos": "adj"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Agreement_or_disagreement",
+    "name": "Agreement_or_disagreement",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/agreement_or_disagreement",
+    "lexical_units": [
+      {
+        "name": "διαφωνώ.v",
+        "lemma": "διαφωνώ",
+        "pos": "v"
+      },
+      {
+        "name": "υποστηρίζω.v",
+        "lemma": "υποστηρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "συμφωνώ.v",
+        "lemma": "συμφωνώ",
+        "pos": "v"
+      },
+      {
+        "name": "αρνούμαι.v",
+        "lemma": "αρνούμαι",
+        "pos": "v"
+      },
+      {
+        "name": "δέχομαι.v",
+        "lemma": "δέχομαι",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Animals",
+    "name": "Animals",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/animals",
+    "lexical_units": [
+      {
+        "name": "αμφίβιο.n",
+        "lemma": "αμφίβιο",
+        "pos": "n"
+      },
+      {
+        "name": "ζώο.n",
+        "lemma": "ζώο",
+        "pos": "n"
+      },
+      {
+        "name": "θηλαστικό.n",
+        "lemma": "θηλαστικό",
+        "pos": "n"
+      },
+      {
+        "name": "πτηνό.n",
+        "lemma": "πτηνό",
+        "pos": "n"
+      },
+      {
+        "name": "κατοικίδιο.n",
+        "lemma": "κατοικίδιο",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Associating_data",
+    "name": "Associating_data",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/associating_data",
+    "lexical_units": [
+      {
+        "name": "εντοπίζω.v",
+        "lemma": "εντοπίζω",
+        "pos": "v"
+      },
+      {
+        "name": "αναγνωρίζω.v",
+        "lemma": "αναγνωρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "σχετίζω.v",
+        "lemma": "σχετίζω",
+        "pos": "v"
+      },
+      {
+        "name": "συνδέω.v",
+        "lemma": "συνδέω",
+        "pos": "v"
+      },
+      {
+        "name": "συσχετίζω.v",
+        "lemma": "συσχετίζω",
+        "pos": "v"
+      },
+      {
+        "name": "βασίζω.v",
+        "lemma": "βασίζω",
+        "pos": "v"
+      },
+      {
+        "name": "διαπιστώνω.v",
+        "lemma": "διαπιστώνω",
+        "pos": "v"
+      },
+      {
+        "name": "αποδίδω.v",
+        "lemma": "αποδίδω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Assuming_an_opinion",
+    "name": "Assuming_an_opinion",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/assuming_an_opinion",
+    "lexical_units": [
+      {
+        "name": "υιοθετώ.v",
+        "lemma": "υιοθετώ",
+        "pos": "v"
+      },
+      {
+        "name": "αποδέχομαι.v",
+        "lemma": "αποδέχομαι",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Attempt",
+    "name": "Attempt",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/attempt",
+    "lexical_units": [
+      {
+        "name": "προσπαθώ.v",
+        "lemma": "προσπαθώ",
+        "pos": "v"
+      },
+      {
+        "name": "επιχειρώ.v",
+        "lemma": "επιχειρώ",
+        "pos": "v"
+      },
+      {
+        "name": "αποπειρώμαι.v",
+        "lemma": "αποπειρώμαι",
+        "pos": "v"
+      },
+      {
+        "name": "δοκιμάζω.v",
+        "lemma": "δοκιμάζω",
+        "pos": "v"
+      },
+      {
+        "name": "κάνω_προσπάθεια.n",
+        "lemma": "κάνω_προσπάθεια",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Beat_opponent",
+    "name": "Beat_opponent",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/beat_opponent",
+    "lexical_units": [
+      {
+        "name": "νικώ.v",
+        "lemma": "νικώ",
+        "pos": "v"
+      },
+      {
+        "name": "κερδίζω.v",
+        "lemma": "κερδίζω",
+        "pos": "v"
+      },
+      {
+        "name": "επικρατώ.v",
+        "lemma": "επικρατώ",
+        "pos": "v"
+      },
+      {
+        "name": "καταβάλλω.v",
+        "lemma": "καταβάλλω",
+        "pos": "v"
+      },
+      {
+        "name": "νίκη.n",
+        "lemma": "νίκη",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Become_silent",
+    "name": "Become_silent",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/become_silent",
+    "lexical_units": [
+      {
+        "name": "σιωπή.n",
+        "lemma": "σιωπή",
+        "pos": "n"
+      },
+      {
+        "name": "σιωπώ.v",
+        "lemma": "σιωπώ",
+        "pos": "v"
+      },
+      {
+        "name": "σκάω.v",
+        "lemma": "σκάω",
+        "pos": "v"
+      },
+      {
+        "name": "σωπαίνω.v",
+        "lemma": "σωπαίνω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Biological_process",
+    "name": "Biological_process",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/biological_process",
+    "lexical_units": [
+      {
+        "name": "μεταβολισμός.n",
+        "lemma": "μεταβολισμός",
+        "pos": "n"
+      },
+      {
+        "name": "πέψη.n",
+        "lemma": "πέψη",
+        "pos": "n"
+      },
+      {
+        "name": "αναπνοή.n",
+        "lemma": "αναπνοή",
+        "pos": "n"
+      },
+      {
+        "name": "κυκλοφορία.n",
+        "lemma": "κυκλοφορία",
+        "pos": "n"
+      },
+      {
+        "name": "ανάπτυξη.n",
+        "lemma": "ανάπτυξη",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Categorising",
+    "name": "Categorising",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/categorising",
+    "lexical_units": [
+      {
+        "name": "κατατάσσω.v",
+        "lemma": "κατατάσσω",
+        "pos": "v"
+      },
+      {
+        "name": "εντάσσω.v",
+        "lemma": "εντάσσω",
+        "pos": "v"
+      },
+      {
+        "name": "θεωρώ.v",
+        "lemma": "θεωρώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Causation",
+    "name": "Causation",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/causation",
+    "lexical_units": [
+      {
+        "name": "προκαλώ.v",
+        "lemma": "προκαλώ",
+        "pos": "v"
+      },
+      {
+        "name": "επιφέρω.v",
+        "lemma": "επιφέρω",
+        "pos": "v"
+      },
+      {
+        "name": "οδηγώ.v",
+        "lemma": "οδηγώ",
+        "pos": "v"
+      },
+      {
+        "name": "φέρνω.v",
+        "lemma": "φέρνω",
+        "pos": "v"
+      },
+      {
+        "name": "προκαλώ.adj",
+        "lemma": "προκαλώ",
+        "pos": "adj"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Cause_and_effect",
+    "name": "Cause_and_effect",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/cause_and_effect",
+    "lexical_units": [
+      {
+        "name": "συνδέω.v",
+        "lemma": "συνδέω",
+        "pos": "v"
+      },
+      {
+        "name": "συσχετίζω.v",
+        "lemma": "συσχετίζω",
+        "pos": "v"
+      },
+      {
+        "name": "σχετίζω.v",
+        "lemma": "σχετίζω",
+        "pos": "v"
+      },
+      {
+        "name": "συνεπάγομαι.v",
+        "lemma": "συνεπάγομαι",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Cause_temperature_change",
+    "name": "Cause_temperature_change",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/cause_temperature_change",
+    "lexical_units": [
+      {
+        "name": "δροσίζω.v",
+        "lemma": "δροσίζω",
+        "pos": "v"
+      },
+      {
+        "name": "δροσισμός.n",
+        "lemma": "δροσισμός",
+        "pos": "n"
+      },
+      {
+        "name": "ζεσταίνω.v",
+        "lemma": "ζεσταίνω",
+        "pos": "v"
+      },
+      {
+        "name": "θερμαίνω.v",
+        "lemma": "θερμαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "παγώνω.v",
+        "lemma": "παγώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ψύχω.v",
+        "lemma": "ψύχω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Cause_to_start",
+    "name": "Cause_to_start",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/cause_to_start",
+    "lexical_units": [
+      {
+        "name": "ξεκινώ.v",
+        "lemma": "ξεκινώ",
+        "pos": "v"
+      },
+      {
+        "name": "αρχίζω.v",
+        "lemma": "αρχίζω",
+        "pos": "v"
+      },
+      {
+        "name": "δρομολογώ.v",
+        "lemma": "δρομολογώ",
+        "pos": "v"
+      },
+      {
+        "name": "ενεργοποιώ.v",
+        "lemma": "ενεργοποιώ",
+        "pos": "v"
+      },
+      {
+        "name": "θέτω_σε_κίνηση.v",
+        "lemma": "θέτω_σε_κίνηση",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Cause_to_stop",
+    "name": "Cause_to_stop",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/cause_to_stop",
+    "lexical_units": [
+      {
+        "name": "σταματώ.v",
+        "lemma": "σταματώ",
+        "pos": "v"
+      },
+      {
+        "name": "διακόπτω.v",
+        "lemma": "διακόπτω",
+        "pos": "v"
+      },
+      {
+        "name": "κόβω.v",
+        "lemma": "κόβω",
+        "pos": "v"
+      },
+      {
+        "name": "παύω.v",
+        "lemma": "παύω",
+        "pos": "v"
+      },
+      {
+        "name": "διακοπή.n",
+        "lemma": "διακοπή",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Causing_to_remember",
+    "name": "Causing_to_remember",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/causing_to_remember",
+    "lexical_units": [
+      {
+        "name": "υπενθυμίζω.v",
+        "lemma": "υπενθυμίζω",
+        "pos": "v"
+      },
+      {
+        "name": "θυμίζω.v",
+        "lemma": "θυμίζω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Change_of_intensity",
+    "name": "Change_of_intensity",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/change_of_intensity",
+    "lexical_units": [
+      {
+        "name": "αυξάνομαι.v",
+        "lemma": "αυξάνομαι",
+        "pos": "v"
+      },
+      {
+        "name": "δυναμώνω.v",
+        "lemma": "δυναμώνω",
+        "pos": "v"
+      },
+      {
+        "name": "εντείνομαι.v",
+        "lemma": "εντείνομαι",
+        "pos": "v"
+      },
+      {
+        "name": "εξασθενίζω.v",
+        "lemma": "εξασθενίζω",
+        "pos": "v"
+      },
+      {
+        "name": "εξασθενώ.v",
+        "lemma": "εξασθενώ",
+        "pos": "v"
+      },
+      {
+        "name": "επιτείνομαι.v",
+        "lemma": "επιτείνομαι",
+        "pos": "v"
+      },
+      {
+        "name": "κλιμακώνομαι.v",
+        "lemma": "κλιμακώνομαι",
+        "pos": "v"
+      },
+      {
+        "name": "καταλαγιάζω.v",
+        "lemma": "καταλαγιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "κοπάζω.v",
+        "lemma": "κοπάζω",
+        "pos": "v"
+      },
+      {
+        "name": "κατασιγάζω.v",
+        "lemma": "κατασιγάζω",
+        "pos": "v"
+      },
+      {
+        "name": "μειώνομαι.v",
+        "lemma": "μειώνομαι",
+        "pos": "v"
+      },
+      {
+        "name": "κλιμάκωση.n",
+        "lemma": "κλιμάκωση",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Change_of_state",
+    "name": "Change_of_state",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/change_of_state",
+    "lexical_units": [
+      {
+        "name": "αλλάζω.v",
+        "lemma": "αλλάζω",
+        "pos": "v"
+      },
+      {
+        "name": "μεταβάλλομαι.v",
+        "lemma": "μεταβάλλομαι",
+        "pos": "v"
+      },
+      {
+        "name": "γίνομαι.v",
+        "lemma": "γίνομαι",
+        "pos": "v"
+      },
+      {
+        "name": "εξελίσσομαι.v",
+        "lemma": "εξελίσσομαι",
+        "pos": "v"
+      },
+      {
+        "name": "μετατρέπομαι.v",
+        "lemma": "μετατρέπομαι",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Communicating",
+    "name": "Communicating",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/communicating",
+    "lexical_units": [
+      {
+        "name": "επικοινωνώ.v",
+        "lemma": "επικοινωνώ",
+        "pos": "v"
+      },
+      {
+        "name": "μιλάω.v",
+        "lemma": "μιλάω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Communicating_an_opinion",
+    "name": "Communicating_an_opinion",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/communicating_an_opinion",
+    "lexical_units": [
+      {
+        "name": "διατυμπανίζω.v",
+        "lemma": "διατυμπανίζω",
+        "pos": "v"
+      },
+      {
+        "name": "προτείνω.v",
+        "lemma": "προτείνω",
+        "pos": "v"
+      },
+      {
+        "name": "χαρακτηρίζω.v",
+        "lemma": "χαρακτηρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "υπενθυμίζω.v",
+        "lemma": "υπενθυμίζω",
+        "pos": "v"
+      },
+      {
+        "name": "συνιστώ.v",
+        "lemma": "συνιστώ",
+        "pos": "v"
+      },
+      {
+        "name": "θυμίζω.v",
+        "lemma": "θυμίζω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Communicating_a_response",
+    "name": "Communicating_a_response",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/communicating_a_response",
+    "lexical_units": [
+      {
+        "name": "απαντώ.v",
+        "lemma": "απαντώ",
+        "pos": "v"
+      },
+      {
+        "name": "αρνούμαι.v",
+        "lemma": "αρνούμαι",
+        "pos": "v"
+      },
+      {
+        "name": "δέχομαι.v",
+        "lemma": "δέχομαι",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Conflict",
+    "name": "Conflict",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/conflict",
+    "lexical_units": [
+      {
+        "name": "συγκρούομαι.v",
+        "lemma": "συγκρούομαι",
+        "pos": "v"
+      },
+      {
+        "name": "σύγκρουση.n",
+        "lemma": "σύγκρουση",
+        "pos": "n"
+      },
+      {
+        "name": "αντιπαράθεση.n",
+        "lemma": "αντιπαράθεση",
+        "pos": "n"
+      },
+      {
+        "name": "αντιπαρατίθεμαι.v",
+        "lemma": "αντιπαρατίθεμαι",
+        "pos": "v"
+      },
+      {
+        "name": "διαμάχη.n",
+        "lemma": "διαμάχη",
+        "pos": "n"
+      },
+      {
+        "name": "έρχομαι_σε_σύγκρουση.v",
+        "lemma": "έρχομαι_σε_σύγκρουση",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Conversation",
+    "name": "Conversation",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/conversation",
+    "lexical_units": [
+      {
+        "name": "μιλάω.v",
+        "lemma": "μιλάω",
+        "pos": "v"
+      },
+      {
+        "name": "κουβεντιάζω.v",
+        "lemma": "κουβεντιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "συζητώ.v",
+        "lemma": "συζητώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Creation",
+    "name": "Creation",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/creation",
+    "lexical_units": [
+      {
+        "name": "δημιουργία.n",
+        "lemma": "δημιουργία",
+        "pos": "n"
+      },
+      {
+        "name": "δημιουργός.n",
+        "lemma": "δημιουργός",
+        "pos": "n"
+      },
+      {
+        "name": "δημιουργώ.v",
+        "lemma": "δημιουργώ",
+        "pos": "v"
+      },
+      {
+        "name": "κατασκευάζω.v",
+        "lemma": "κατασκευάζω",
+        "pos": "v"
+      },
+      {
+        "name": "κατασκευαστής.n",
+        "lemma": "κατασκευαστής",
+        "pos": "n"
+      },
+      {
+        "name": "κατασκευάστρια.n",
+        "lemma": "κατασκευάστρια",
+        "pos": "n"
+      },
+      {
+        "name": "κατασκευαστικός.adj",
+        "lemma": "κατασκευαστικός",
+        "pos": "adj"
+      },
+      {
+        "name": "κατασκευαστικά.adv",
+        "lemma": "κατασκευαστικά",
+        "pos": "adv"
+      },
+      {
+        "name": "κατασκευή.n",
+        "lemma": "κατασκευή",
+        "pos": "n"
+      },
+      {
+        "name": "παράγω.v",
+        "lemma": "παράγω",
+        "pos": "v"
+      },
+      {
+        "name": "συνθέτω.v",
+        "lemma": "συνθέτω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Demanding",
+    "name": "Demanding",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/demanding",
+    "lexical_units": [
+      {
+        "name": "απαιτώ.v",
+        "lemma": "απαιτώ",
+        "pos": "v"
+      },
+      {
+        "name": "ζητώ.v",
+        "lemma": "ζητώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Desiring",
+    "name": "Desiring",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/desiring",
+    "lexical_units": [
+      {
+        "name": "εύχομαι.v",
+        "lemma": "εύχομαι",
+        "pos": "v"
+      },
+      {
+        "name": "επιθυμώ.v",
+        "lemma": "επιθυμώ",
+        "pos": "v"
+      },
+      {
+        "name": "θέλω.v",
+        "lemma": "θέλω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Destruction",
+    "name": "Destruction",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/destruction",
+    "lexical_units": [
+      {
+        "name": "καταστρέφω.v",
+        "lemma": "καταστρέφω",
+        "pos": "v"
+      },
+      {
+        "name": "διαλύω.v",
+        "lemma": "διαλύω",
+        "pos": "v"
+      },
+      {
+        "name": "κατεδαφίζω.v",
+        "lemma": "κατεδαφίζω",
+        "pos": "v"
+      },
+      {
+        "name": "αφανίζω.v",
+        "lemma": "αφανίζω",
+        "pos": "v"
+      },
+      {
+        "name": "καταστροφή.n",
+        "lemma": "καταστροφή",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Detailing_a_situation",
+    "name": "Detailing_a_situation",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/detailing_a_situation",
+    "lexical_units": [
+      {
+        "name": "εκθέτω.v",
+        "lemma": "εκθέτω",
+        "pos": "v"
+      },
+      {
+        "name": "αναλύω.v",
+        "lemma": "αναλύω",
+        "pos": "v"
+      },
+      {
+        "name": "διευκρινίζω.v",
+        "lemma": "διευκρινίζω",
+        "pos": "v"
+      },
+      {
+        "name": "συνοψίζω.v",
+        "lemma": "συνοψίζω",
+        "pos": "v"
+      },
+      {
+        "name": "χαρακτηρίζω.v",
+        "lemma": "χαρακτηρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "εξηγώ.v",
+        "lemma": "εξηγώ",
+        "pos": "v"
+      },
+      {
+        "name": "ενημερώνω.v",
+        "lemma": "ενημερώνω",
+        "pos": "v"
+      },
+      {
+        "name": "περιγράφω.v",
+        "lemma": "περιγράφω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Drawing_a_conclusion",
+    "name": "Drawing_a_conclusion",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/drawing_a_conclusion",
+    "lexical_units": [
+      {
+        "name": "βρίσκω.v",
+        "lemma": "βρίσκω",
+        "pos": "v"
+      },
+      {
+        "name": "προβλέπω.v",
+        "lemma": "προβλέπω",
+        "pos": "v"
+      },
+      {
+        "name": "δέχομαι.v",
+        "lemma": "δέχομαι",
+        "pos": "v"
+      },
+      {
+        "name": "ανιχνεύω.v",
+        "lemma": "ανιχνεύω",
+        "pos": "v"
+      },
+      {
+        "name": "υπολογίζω.v",
+        "lemma": "υπολογίζω",
+        "pos": "v"
+      },
+      {
+        "name": "καταλήγω.v",
+        "lemma": "καταλήγω",
+        "pos": "v"
+      },
+      {
+        "name": "αποφασίζω.v",
+        "lemma": "αποφασίζω",
+        "pos": "v"
+      },
+      {
+        "name": "αποδίδω.v",
+        "lemma": "αποδίδω",
+        "pos": "v"
+      },
+      {
+        "name": "προσδιορίζω.v",
+        "lemma": "προσδιορίζω",
+        "pos": "v"
+      },
+      {
+        "name": "επιλέγω.v",
+        "lemma": "επιλέγω",
+        "pos": "v"
+      },
+      {
+        "name": "αρνούμαι.v",
+        "lemma": "αρνούμαι",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Emotion_active",
+    "name": "Emotion_active",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/emotion_active",
+    "lexical_units": [
+      {
+        "name": "αγαλλιάζω.v",
+        "lemma": "αγαλλιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "αγαλλίαση.n",
+        "lemma": "αγαλλίαση",
+        "pos": "n"
+      },
+      {
+        "name": "αγανάκτηση.n",
+        "lemma": "αγανάκτηση",
+        "pos": "n"
+      },
+      {
+        "name": "αγανακτώ.v",
+        "lemma": "αγανακτώ",
+        "pos": "v"
+      },
+      {
+        "name": "αγαναχτώ.v",
+        "lemma": "αγαναχτώ",
+        "pos": "v"
+      },
+      {
+        "name": "αγωνία.n",
+        "lemma": "αγωνία",
+        "pos": "n"
+      },
+      {
+        "name": "αγωνιώ.v",
+        "lemma": "αγωνιώ",
+        "pos": "v"
+      },
+      {
+        "name": "αδημονία.n",
+        "lemma": "αδημονία",
+        "pos": "n"
+      },
+      {
+        "name": "αδημονώ.v",
+        "lemma": "αδημονώ",
+        "pos": "v"
+      },
+      {
+        "name": "αδιαφορία.n",
+        "lemma": "αδιαφορία",
+        "pos": "n"
+      },
+      {
+        "name": "αδιαφορώ.v",
+        "lemma": "αδιαφορώ",
+        "pos": "v"
+      },
+      {
+        "name": "αισιοδοξία.n",
+        "lemma": "αισιοδοξία",
+        "pos": "n"
+      },
+      {
+        "name": "αισιοδοξώ.v",
+        "lemma": "αισιοδοξώ",
+        "pos": "v"
+      },
+      {
+        "name": "αισχύνη.n",
+        "lemma": "αισχύνη",
+        "pos": "n"
+      },
+      {
+        "name": "αισχύνομαι.v",
+        "lemma": "αισχύνομαι",
+        "pos": "v"
+      },
+      {
+        "name": "αναγαλλιάζω.v",
+        "lemma": "αναγαλλιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ανατρομάζω.v",
+        "lemma": "ανατρομάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ανυπομονησία.n",
+        "lemma": "ανυπομονησία",
+        "pos": "n"
+      },
+      {
+        "name": "ανυπομονώ.v",
+        "lemma": "ανυπομονώ",
+        "pos": "v"
+      },
+      {
+        "name": "απαυδώ.v",
+        "lemma": "απαυδώ",
+        "pos": "v"
+      },
+      {
+        "name": "αρπάζομαι.v",
+        "lemma": "αρπάζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "ασφυκτιώ.v",
+        "lemma": "ασφυκτιώ",
+        "pos": "v"
+      },
+      {
+        "name": "βαρυγγωμώ.v",
+        "lemma": "βαρυγγωμώ",
+        "pos": "v"
+      },
+      {
+        "name": "βαρυγκόμια.n",
+        "lemma": "βαρυγκόμια",
+        "pos": "n"
+      },
+      {
+        "name": "βαρυγκομώ.v",
+        "lemma": "βαρυγκομώ",
+        "pos": "v"
+      },
+      {
+        "name": "βράζω.v",
+        "lemma": "βράζω",
+        "pos": "v"
+      },
+      {
+        "name": "δεινοπαθώ.v",
+        "lemma": "δεινοπαθώ",
+        "pos": "v"
+      },
+      {
+        "name": "δυσανασχέτηση.n",
+        "lemma": "δυσανασχέτηση",
+        "pos": "n"
+      },
+      {
+        "name": "δυσανασχετώ.v",
+        "lemma": "δυσανασχετώ",
+        "pos": "v"
+      },
+      {
+        "name": "δυστυχία.n",
+        "lemma": "δυστυχία",
+        "pos": "n"
+      },
+      {
+        "name": "δυστυχώ.v",
+        "lemma": "δυστυχώ",
+        "pos": "v"
+      },
+      {
+        "name": "δυσφορία.n",
+        "lemma": "δυσφορία",
+        "pos": "n"
+      },
+      {
+        "name": "δυσφορώ.v",
+        "lemma": "δυσφορώ",
+        "pos": "v"
+      },
+      {
+        "name": "εξανίσταμαι.v",
+        "lemma": "εξανίσταμαι",
+        "pos": "v"
+      },
+      {
+        "name": "εξάπτομαι.v",
+        "lemma": "εξάπτομαι",
+        "pos": "v"
+      },
+      {
+        "name": "έξαψη.n",
+        "lemma": "έξαψη",
+        "pos": "n"
+      },
+      {
+        "name": "επαίρομαι.v",
+        "lemma": "επαίρομαι",
+        "pos": "v"
+      },
+      {
+        "name": "έπαρση.n",
+        "lemma": "έπαρση",
+        "pos": "n"
+      },
+      {
+        "name": "ευαρέσκεια.n",
+        "lemma": "ευαρέσκεια",
+        "pos": "n"
+      },
+      {
+        "name": "ευαρεστούμαι.v",
+        "lemma": "ευαρεστούμαι",
+        "pos": "v"
+      },
+      {
+        "name": "ευδαιμονία.n",
+        "lemma": "ευδαιμονία",
+        "pos": "n"
+      },
+      {
+        "name": "ευδαιμονώ.v",
+        "lemma": "ευδαιμονώ",
+        "pos": "v"
+      },
+      {
+        "name": "ευελπιστώ.v",
+        "lemma": "ευελπιστώ",
+        "pos": "v"
+      },
+      {
+        "name": "ευτυχία.n",
+        "lemma": "ευτυχία",
+        "pos": "n"
+      },
+      {
+        "name": "ευτυχώ.v",
+        "lemma": "ευτυχώ",
+        "pos": "v"
+      },
+      {
+        "name": "εφησυχάζω.v",
+        "lemma": "εφησυχάζω",
+        "pos": "v"
+      },
+      {
+        "name": "εφησυχασμός.n",
+        "lemma": "εφησυχασμός",
+        "pos": "n"
+      },
+      {
+        "name": "θρήνος.n",
+        "lemma": "θρήνος",
+        "pos": "n"
+      },
+      {
+        "name": "θρηνώ.v",
+        "lemma": "θρηνώ",
+        "pos": "v"
+      },
+      {
+        "name": "κακιώνω.v",
+        "lemma": "κακιώνω",
+        "pos": "v"
+      },
+      {
+        "name": "καρδιοχτύπημα.n",
+        "lemma": "καρδιοχτύπημα",
+        "pos": "n"
+      },
+      {
+        "name": "καρδιοχτύπι.n",
+        "lemma": "καρδιοχτύπι",
+        "pos": "n"
+      },
+      {
+        "name": "καρδιοχτυπώ.v",
+        "lemma": "καρδιοχτυπώ",
+        "pos": "v"
+      },
+      {
+        "name": "κορώνω.v",
+        "lemma": "κορώνω",
+        "pos": "v"
+      },
+      {
+        "name": "κρεπάρω.v",
+        "lemma": "κρεπάρω",
+        "pos": "v"
+      },
+      {
+        "name": "λυπάμαι.v",
+        "lemma": "λυπάμαι",
+        "pos": "v"
+      },
+      {
+        "name": "λύπη.n",
+        "lemma": "λύπη",
+        "pos": "n"
+      },
+      {
+        "name": "λύσσα.n",
+        "lemma": "λύσσα",
+        "pos": "n"
+      },
+      {
+        "name": "λυσσώ.v",
+        "lemma": "λυσσώ",
+        "pos": "v"
+      },
+      {
+        "name": "μαίνομαι.v",
+        "lemma": "μαίνομαι",
+        "pos": "v"
+      },
+      {
+        "name": "μανία.n",
+        "lemma": "μανία",
+        "pos": "n"
+      },
+      {
+        "name": "μουτρώνω.v",
+        "lemma": "μουτρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "μπαϊλντίζω.v",
+        "lemma": "μπαϊλντίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ντρέπομαι.v",
+        "lemma": "ντρέπομαι",
+        "pos": "v"
+      },
+      {
+        "name": "ντροπή.n",
+        "lemma": "ντροπή",
+        "pos": "n"
+      },
+      {
+        "name": "ξεγνοιάζω.v",
+        "lemma": "ξεγνοιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ξεγνοιασιά.n",
+        "lemma": "ξεγνοιασιά",
+        "pos": "n"
+      },
+      {
+        "name": "ξεθυμώνω.v",
+        "lemma": "ξεθυμώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ξενοιάζω.v",
+        "lemma": "ξενοιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "περηφανεύομαι.v",
+        "lemma": "περηφανεύομαι",
+        "pos": "v"
+      },
+      {
+        "name": "περηφάνια.n",
+        "lemma": "περηφάνια",
+        "pos": "n"
+      },
+      {
+        "name": "πήζω.v",
+        "lemma": "πήζω",
+        "pos": "v"
+      },
+      {
+        "name": "πλαντάζω.v",
+        "lemma": "πλαντάζω",
+        "pos": "v"
+      },
+      {
+        "name": "πλήξη.n",
+        "lemma": "πλήξη",
+        "pos": "n"
+      },
+      {
+        "name": "πλήττω.v",
+        "lemma": "πλήττω",
+        "pos": "v"
+      },
+      {
+        "name": "σπαραγμός.n",
+        "lemma": "σπαραγμός",
+        "pos": "n"
+      },
+      {
+        "name": "σπαράζω.v",
+        "lemma": "σπαράζω",
+        "pos": "v"
+      },
+      {
+        "name": "συμπάσχω.v",
+        "lemma": "συμπάσχω",
+        "pos": "v"
+      },
+      {
+        "name": "συμπόνια.n",
+        "lemma": "συμπόνια",
+        "pos": "n"
+      },
+      {
+        "name": "υπερηφάνεια.n",
+        "lemma": "υπερηφάνεια",
+        "pos": "n"
+      },
+      {
+        "name": "υπερηφανεύομαι.v",
+        "lemma": "υπερηφανεύομαι",
+        "pos": "v"
+      },
+      {
+        "name": "υποφέρω.v",
+        "lemma": "υποφέρω",
+        "pos": "v"
+      },
+      {
+        "name": "φόβος.n",
+        "lemma": "φόβος",
+        "pos": "n"
+      },
+      {
+        "name": "φοβούμαι.v",
+        "lemma": "φοβούμαι",
+        "pos": "v"
+      },
+      {
+        "name": "φρενιάζω.v",
+        "lemma": "φρενιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "φρενίτιδα.n",
+        "lemma": "φρενίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "φρίκη.n",
+        "lemma": "φρίκη",
+        "pos": "n"
+      },
+      {
+        "name": "φρίττω.v",
+        "lemma": "φρίττω",
+        "pos": "v"
+      },
+      {
+        "name": "χολιάζω.v",
+        "lemma": "χολιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "χολοσκάσιμο.n",
+        "lemma": "χολοσκάσιμο",
+        "pos": "n"
+      },
+      {
+        "name": "χολοσκάω.v",
+        "lemma": "χολοσκάω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Emphasising",
+    "name": "Emphasising",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/emphasising",
+    "lexical_units": [
+      {
+        "name": "τονίζω.v",
+        "lemma": "τονίζω",
+        "pos": "v"
+      },
+      {
+        "name": "υπογραμμίζω.v",
+        "lemma": "υπογραμμίζω",
+        "pos": "v"
+      },
+      {
+        "name": "συμπληρώνω.v",
+        "lemma": "συμπληρώνω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Explaining_the_meaning_of",
+    "name": "Explaining_the_meaning_of",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/explaining_the_meaning_of",
+    "lexical_units": [
+      {
+        "name": "περιγράφω.v",
+        "lemma": "περιγράφω",
+        "pos": "v"
+      },
+      {
+        "name": "αναλύω.v",
+        "lemma": "αναλύω",
+        "pos": "v"
+      },
+      {
+        "name": "διευκρινίζω.v",
+        "lemma": "διευκρινίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ορίζω.v",
+        "lemma": "ορίζω",
+        "pos": "v"
+      },
+      {
+        "name": "εξηγώ.v",
+        "lemma": "εξηγώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Expressing_certainty_or_uncertainty",
+    "name": "Expressing_certainty_or_uncertainty",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/expressing_certainty_or_uncertainty",
+    "lexical_units": [
+      {
+        "name": "θεωρώ.v",
+        "lemma": "θεωρώ",
+        "pos": "v"
+      },
+      {
+        "name": "αμφισβητώ.v",
+        "lemma": "αμφισβητώ",
+        "pos": "v"
+      },
+      {
+        "name": "βρίσκω.v",
+        "lemma": "βρίσκω",
+        "pos": "v"
+      },
+      {
+        "name": "επιφυλακτικός.adj",
+        "lemma": "επιφυλακτικός",
+        "pos": "adj"
+      },
+      {
+        "name": "αρνούμαι.v",
+        "lemma": "αρνούμαι",
+        "pos": "v"
+      },
+      {
+        "name": "βέβαιος.adj",
+        "lemma": "βέβαιος",
+        "pos": "adj"
+      },
+      {
+        "name": "δέχομαι.v",
+        "lemma": "δέχομαι",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Expressing_emotions",
+    "name": "Expressing_emotions",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/expressing_emotions",
+    "lexical_units": [
+      {
+        "name": "κλαίω.v",
+        "lemma": "κλαίω",
+        "pos": "v"
+      },
+      {
+        "name": "δακρύζω.v",
+        "lemma": "δακρύζω",
+        "pos": "v"
+      },
+      {
+        "name": "γελάω.v",
+        "lemma": "γελάω",
+        "pos": "v"
+      },
+      {
+        "name": "ξεσπάω.v",
+        "lemma": "ξεσπάω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Expressing_judgment",
+    "name": "Expressing_judgment",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/expressing_judgment",
+    "lexical_units": [
+      {
+        "name": "επικρίνω.v",
+        "lemma": "επικρίνω",
+        "pos": "v"
+      },
+      {
+        "name": "θεωρώ.v",
+        "lemma": "θεωρώ",
+        "pos": "v"
+      },
+      {
+        "name": "αναγνωρίζω.v",
+        "lemma": "αναγνωρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "υποστηρίζω.v",
+        "lemma": "υποστηρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "υπερασπίζομαι.v",
+        "lemma": "υπερασπίζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "εγκρίνω.v",
+        "lemma": "εγκρίνω",
+        "pos": "v"
+      },
+      {
+        "name": "κρίνω.v",
+        "lemma": "κρίνω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Expressing_justification",
+    "name": "Expressing_justification",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/expressing_justification",
+    "lexical_units": [
+      {
+        "name": "εξηγώ.v",
+        "lemma": "εξηγώ",
+        "pos": "v"
+      },
+      {
+        "name": "υπερασπίζομαι.v",
+        "lemma": "υπερασπίζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "δικαιολογώ.v",
+        "lemma": "δικαιολογώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Finding_first",
+    "name": "Finding_first",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/finding_first",
+    "lexical_units": [
+      {
+        "name": "ανακαλύπτω.v",
+        "lemma": "ανακαλύπτω",
+        "pos": "v"
+      },
+      {
+        "name": "ανακάλυψη.n",
+        "lemma": "ανακάλυψη",
+        "pos": "n"
+      },
+      {
+        "name": "βρίσκω.v",
+        "lemma": "βρίσκω",
+        "pos": "v"
+      },
+      {
+        "name": "εφευρίσκω.v",
+        "lemma": "εφευρίσκω",
+        "pos": "v"
+      },
+      {
+        "name": "εφεύρεση.n",
+        "lemma": "εφεύρεση",
+        "pos": "n"
+      },
+      {
+        "name": "εφευρέτης.n",
+        "lemma": "εφευρέτης",
+        "pos": "n"
+      },
+      {
+        "name": "εφευρέτρια.n",
+        "lemma": "εφευρέτρια",
+        "pos": "n"
+      },
+      {
+        "name": "ανακαλύπτω_τον_τροχό.vmwe",
+        "lemma": "ανακαλύπτω_τον_τροχό",
+        "pos": "vmwe"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Formal_announcement",
+    "name": "Formal_announcement",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/formal_announcement",
+    "lexical_units": [
+      {
+        "name": "ανακοινώνω.v",
+        "lemma": "ανακοινώνω",
+        "pos": "v"
+      },
+      {
+        "name": "μιλάω.v",
+        "lemma": "μιλάω",
+        "pos": "v"
+      },
+      {
+        "name": "επιβεβαιώνω.v",
+        "lemma": "επιβεβαιώνω",
+        "pos": "v"
+      },
+      {
+        "name": "λέω.v",
+        "lemma": "λέω",
+        "pos": "v"
+      },
+      {
+        "name": "παρουσιάζω.v",
+        "lemma": "παρουσιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "τονίζω.v",
+        "lemma": "τονίζω",
+        "pos": "v"
+      },
+      {
+        "name": "απαιτώ.v",
+        "lemma": "απαιτώ",
+        "pos": "v"
+      },
+      {
+        "name": "υπογραμμίζω.v",
+        "lemma": "υπογραμμίζω",
+        "pos": "v"
+      },
+      {
+        "name": "δηλώνω.v",
+        "lemma": "δηλώνω",
+        "pos": "v"
+      },
+      {
+        "name": "επισημαίνω.v",
+        "lemma": "επισημαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "σημειώνω.v",
+        "lemma": "σημειώνω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Giving",
+    "name": "Giving",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/giving",
+    "lexical_units": [
+      {
+        "name": "δίνω.v",
+        "lemma": "δίνω",
+        "pos": "v"
+      },
+      {
+        "name": "δωρεά.n",
+        "lemma": "δωρεά",
+        "pos": "n"
+      },
+      {
+        "name": "δωρητής.n",
+        "lemma": "δωρητής",
+        "pos": "n"
+      },
+      {
+        "name": "δωρήτρια.n",
+        "lemma": "δωρήτρια",
+        "pos": "n"
+      },
+      {
+        "name": "παραδίδω.v",
+        "lemma": "παραδίδω",
+        "pos": "v"
+      },
+      {
+        "name": "παράδοση.n",
+        "lemma": "παράδοση",
+        "pos": "n"
+      },
+      {
+        "name": "προσφέρω.v",
+        "lemma": "προσφέρω",
+        "pos": "v"
+      },
+      {
+        "name": "προσφορά.n",
+        "lemma": "προσφορά",
+        "pos": "n"
+      },
+      {
+        "name": "χαρίζω.v",
+        "lemma": "χαρίζω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Giving_a_directive",
+    "name": "Giving_a_directive",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/giving_a_directive",
+    "lexical_units": [
+      {
+        "name": "διατάζω.v",
+        "lemma": "διατάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ορίζω.v",
+        "lemma": "ορίζω",
+        "pos": "v"
+      },
+      {
+        "name": "υποδεικνύω.v",
+        "lemma": "υποδεικνύω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Granting_or_denying_permission",
+    "name": "Granting_or_denying_permission",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/granting_or_denying_permission",
+    "lexical_units": [
+      {
+        "name": "απαγορεύω.v",
+        "lemma": "απαγορεύω",
+        "pos": "v"
+      },
+      {
+        "name": "επιτρέπω.v",
+        "lemma": "επιτρέπω",
+        "pos": "v"
+      },
+      {
+        "name": "αφήνω.v",
+        "lemma": "αφήνω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Holding_an_opinion",
+    "name": "Holding_an_opinion",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/holding_an_opinion",
+    "lexical_units": [
+      {
+        "name": "εκτιμώ.v",
+        "lemma": "εκτιμώ",
+        "pos": "v"
+      },
+      {
+        "name": "προβλέπω.v",
+        "lemma": "προβλέπω",
+        "pos": "v"
+      },
+      {
+        "name": "θεωρώ.v",
+        "lemma": "θεωρώ",
+        "pos": "v"
+      },
+      {
+        "name": "αρνούμαι.v",
+        "lemma": "αρνούμαι",
+        "pos": "v"
+      },
+      {
+        "name": "γνωρίζω.v",
+        "lemma": "γνωρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "δέχομαι.v",
+        "lemma": "δέχομαι",
+        "pos": "v"
+      },
+      {
+        "name": "ξέρω.v",
+        "lemma": "ξέρω",
+        "pos": "v"
+      },
+      {
+        "name": "πιστεύω.v",
+        "lemma": "πιστεύω",
+        "pos": "v"
+      },
+      {
+        "name": "βρίσκω.v",
+        "lemma": "βρίσκω",
+        "pos": "v"
+      },
+      {
+        "name": "αναμένω.v",
+        "lemma": "αναμένω",
+        "pos": "v"
+      },
+      {
+        "name": "υπολογίζω.v",
+        "lemma": "υπολογίζω",
+        "pos": "v"
+      },
+      {
+        "name": "περιμένω.v",
+        "lemma": "περιμένω",
+        "pos": "v"
+      },
+      {
+        "name": "υποστηρίζω.v",
+        "lemma": "υποστηρίζω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Hypothesising",
+    "name": "Hypothesising",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/hypothesising",
+    "lexical_units": [
+      {
+        "name": "νομίζω.v",
+        "lemma": "νομίζω",
+        "pos": "v"
+      },
+      {
+        "name": "πιθανολογώ.v",
+        "lemma": "πιθανολογώ",
+        "pos": "v"
+      },
+      {
+        "name": "υποθέτω.v",
+        "lemma": "υποθέτω",
+        "pos": "v"
+      },
+      {
+        "name": "πιστεύω.v",
+        "lemma": "πιστεύω",
+        "pos": "v"
+      },
+      {
+        "name": "εκτιμώ.v",
+        "lemma": "εκτιμώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Imposing_obligation",
+    "name": "Imposing_obligation",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/imposing_obligation",
+    "lexical_units": [
+      {
+        "name": "αναγκάζω.v",
+        "lemma": "αναγκάζω",
+        "pos": "v"
+      },
+      {
+        "name": "εξαναγκάζω.v",
+        "lemma": "εξαναγκάζω",
+        "pos": "v"
+      },
+      {
+        "name": "επιβάλλω.v",
+        "lemma": "επιβάλλω",
+        "pos": "v"
+      },
+      {
+        "name": "υποχρεώνω.v",
+        "lemma": "υποχρεώνω",
+        "pos": "v"
+      },
+      {
+        "name": "επιβολή.n",
+        "lemma": "επιβολή",
+        "pos": "n"
+      },
+      {
+        "name": "υποχρέωση.n",
+        "lemma": "υποχρέωση",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Influencing_one’s_reputation",
+    "name": "Influencing_one’s_reputation",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/influencing_ones_reputation",
+    "lexical_units": [
+      {
+        "name": "χαρακτηρίζω.v",
+        "lemma": "χαρακτηρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "κακοχαρακτηρίζω.v",
+        "lemma": "κακοχαρακτηρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "καλοχαρακτηρίζω.v",
+        "lemma": "καλοχαρακτηρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "δυσφημώ.v",
+        "lemma": "δυσφημώ",
+        "pos": "v"
+      },
+      {
+        "name": "δυσφημίζω.v",
+        "lemma": "δυσφημίζω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Intentionally_act",
+    "name": "Intentionally_act",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/intentionally_act",
+    "lexical_units": [
+      {
+        "name": "ενεργώ.v",
+        "lemma": "ενεργώ",
+        "pos": "v"
+      },
+      {
+        "name": "πράττω.v",
+        "lemma": "πράττω",
+        "pos": "v"
+      },
+      {
+        "name": "προσπαθώ.v",
+        "lemma": "προσπαθώ",
+        "pos": "v"
+      },
+      {
+        "name": "επιχειρώ.v",
+        "lemma": "επιχειρώ",
+        "pos": "v"
+      },
+      {
+        "name": "δρω.v",
+        "lemma": "δρω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Justifying",
+    "name": "Justifying",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/justifying",
+    "lexical_units": [
+      {
+        "name": "δικαιολογώ.v",
+        "lemma": "δικαιολογώ",
+        "pos": "v"
+      },
+      {
+        "name": "συγχωρώ.v",
+        "lemma": "συγχωρώ",
+        "pos": "v"
+      },
+      {
+        "name": "δικαιώνω.v",
+        "lemma": "δικαιώνω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Knowledge_of_a_topic",
+    "name": "Knowledge_of_a_topic",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/knowledge_of_a_topic",
+    "lexical_units": [
+      {
+        "name": "γνωρίζω.v",
+        "lemma": "γνωρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ξέρω.v",
+        "lemma": "ξέρω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Making_public",
+    "name": "Making_public",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/making_public",
+    "lexical_units": [
+      {
+        "name": "δημοσιεύω.v",
+        "lemma": "δημοσιεύω",
+        "pos": "v"
+      },
+      {
+        "name": "αποκαλύπτω.v",
+        "lemma": "αποκαλύπτω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Medical_examination",
+    "name": "Medical_examination",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/medical_examination",
+    "lexical_units": [
+      {
+        "name": "ακροάζομαι.v",
+        "lemma": "ακροάζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "εξετάζω.v",
+        "lemma": "εξετάζω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Motion",
+    "name": "Motion",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/motion",
+    "lexical_units": [
+      {
+        "name": "πηγαίνω.v",
+        "lemma": "πηγαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "κινούμαι.v",
+        "lemma": "κινούμαι",
+        "pos": "v"
+      },
+      {
+        "name": "μετακινούμαι.v",
+        "lemma": "μετακινούμαι",
+        "pos": "v"
+      },
+      {
+        "name": "έρχομαι.v",
+        "lemma": "έρχομαι",
+        "pos": "v"
+      },
+      {
+        "name": "ταξιδεύω.v",
+        "lemma": "ταξιδεύω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Motion_directional",
+    "name": "Motion_directional",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/motion_directional",
+    "lexical_units": [
+      {
+        "name": "κατευθύνομαι.v",
+        "lemma": "κατευθύνομαι",
+        "pos": "v"
+      },
+      {
+        "name": "κινούμαι.v",
+        "lemma": "κινούμαι",
+        "pos": "v"
+      },
+      {
+        "name": "ανεβαίνω.v",
+        "lemma": "ανεβαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "κατεβαίνω.v",
+        "lemma": "κατεβαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "πάω.v",
+        "lemma": "πάω",
+        "pos": "v"
+      },
+      {
+        "name": "πηγαίνω.v",
+        "lemma": "πηγαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "πλησιάζω.v",
+        "lemma": "πλησιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "προχωρώ.v",
+        "lemma": "προχωρώ",
+        "pos": "v"
+      },
+      {
+        "name": "ανάβαση.n",
+        "lemma": "ανάβαση",
+        "pos": "n"
+      },
+      {
+        "name": "κατάβαση.n",
+        "lemma": "κατάβαση",
+        "pos": "n"
+      },
+      {
+        "name": "κίνηση.n",
+        "lemma": "κίνηση",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Placing",
+    "name": "Placing",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/placing",
+    "lexical_units": [
+      {
+        "name": "βάζω.v",
+        "lemma": "βάζω",
+        "pos": "v"
+      },
+      {
+        "name": "τοποθετώ.v",
+        "lemma": "τοποθετώ",
+        "pos": "v"
+      },
+      {
+        "name": "αφήνω.v",
+        "lemma": "αφήνω",
+        "pos": "v"
+      },
+      {
+        "name": "εναποθέτω.v",
+        "lemma": "εναποθέτω",
+        "pos": "v"
+      },
+      {
+        "name": "ακουμπώ.v",
+        "lemma": "ακουμπώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Possession",
+    "name": "Possession",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/possession",
+    "lexical_units": [
+      {
+        "name": "έχω.v",
+        "lemma": "έχω",
+        "pos": "v"
+      },
+      {
+        "name": "κατέχω.v",
+        "lemma": "κατέχω",
+        "pos": "v"
+      },
+      {
+        "name": "ιδιοκτησία.n",
+        "lemma": "ιδιοκτησία",
+        "pos": "n"
+      },
+      {
+        "name": "ιδιοκτήτης.n",
+        "lemma": "ιδιοκτήτης",
+        "pos": "n"
+      },
+      {
+        "name": "ιδιοκτήτρια.n",
+        "lemma": "ιδιοκτήτρια",
+        "pos": "n"
+      },
+      {
+        "name": "ανήκω.v",
+        "lemma": "ανήκω",
+        "pos": "v"
+      },
+      {
+        "name": "κτήση.n",
+        "lemma": "κτήση",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Process",
+    "name": "Process",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/process",
+    "lexical_units": [
+      {
+        "name": "εξελίσσομαι.v",
+        "lemma": "εξελίσσομαι",
+        "pos": "v"
+      },
+      {
+        "name": "προχωρώ.v",
+        "lemma": "προχωρώ",
+        "pos": "v"
+      },
+      {
+        "name": "συνεχίζομαι.v",
+        "lemma": "συνεχίζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "αναπτύσσομαι.v",
+        "lemma": "αναπτύσσομαι",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Proving_or_disproving",
+    "name": "Proving_or_disproving",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/proving_or_disproving",
+    "lexical_units": [
+      {
+        "name": "αποδεικνύω.v",
+        "lemma": "αποδεικνύω",
+        "pos": "v"
+      },
+      {
+        "name": "διαψεύδω.v",
+        "lemma": "διαψεύδω",
+        "pos": "v"
+      },
+      {
+        "name": "φαίνομαι.v",
+        "lemma": "φαίνομαι",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Purpose",
+    "name": "Purpose",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/purpose",
+    "lexical_units": [
+      {
+        "name": "για_να.conj",
+        "lemma": "για_να",
+        "pos": "conj"
+      },
+      {
+        "name": "με_σκοπό.conj",
+        "lemma": "με_σκοπό",
+        "pos": "conj"
+      },
+      {
+        "name": "ώστε.conj",
+        "lemma": "ώστε",
+        "pos": "conj"
+      },
+      {
+        "name": "επιδιώκω.v",
+        "lemma": "επιδιώκω",
+        "pos": "v"
+      },
+      {
+        "name": "στοχεύω.v",
+        "lemma": "στοχεύω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Receiving",
+    "name": "Receiving",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/receiving",
+    "lexical_units": [
+      {
+        "name": "λαμβάνω.v",
+        "lemma": "λαμβάνω",
+        "pos": "v"
+      },
+      {
+        "name": "παίρνω.v",
+        "lemma": "παίρνω",
+        "pos": "v"
+      },
+      {
+        "name": "παραλαμβάνω.v",
+        "lemma": "παραλαμβάνω",
+        "pos": "v"
+      },
+      {
+        "name": "δέχομαι.v",
+        "lemma": "δέχομαι",
+        "pos": "v"
+      },
+      {
+        "name": "παραλαβή.n",
+        "lemma": "παραλαβή",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Remembering_to_act",
+    "name": "Remembering_to_act",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/remembering_to_act",
+    "lexical_units": [
+      {
+        "name": "θυμάμαι.v",
+        "lemma": "θυμάμαι",
+        "pos": "v"
+      },
+      {
+        "name": "ξεχνάω.v",
+        "lemma": "ξεχνάω",
+        "pos": "v"
+      },
+      {
+        "name": "λησμονώ.v",
+        "lemma": "λησμονώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Remembering_where_something_is_situated",
+    "name": "Remembering_where_something_is_situated",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/remembering_where_something_is_situated",
+    "lexical_units": [
+      {
+        "name": "θυμάμαι.v",
+        "lemma": "θυμάμαι",
+        "pos": "v"
+      },
+      {
+        "name": "ξεχνάω.v",
+        "lemma": "ξεχνάω",
+        "pos": "v"
+      },
+      {
+        "name": "λησμονώ.v",
+        "lemma": "λησμονώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Request",
+    "name": "Request",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/request",
+    "lexical_units": [
+      {
+        "name": "αίτημα.n",
+        "lemma": "αίτημα",
+        "pos": "n"
+      },
+      {
+        "name": "αίτηση.n",
+        "lemma": "αίτηση",
+        "pos": "n"
+      },
+      {
+        "name": "αιτούμαι.v",
+        "lemma": "αιτούμαι",
+        "pos": "v"
+      },
+      {
+        "name": "απαίτηση.n",
+        "lemma": "απαίτηση",
+        "pos": "n"
+      },
+      {
+        "name": "απαιτητικός.adj",
+        "lemma": "απαιτητικός",
+        "pos": "adj"
+      },
+      {
+        "name": "απαιτητικά.adv",
+        "lemma": "απαιτητικά",
+        "pos": "adv"
+      },
+      {
+        "name": "απαιτώ.v",
+        "lemma": "απαιτώ",
+        "pos": "v"
+      },
+      {
+        "name": "ζητώ.v",
+        "lemma": "ζητώ",
+        "pos": "v"
+      },
+      {
+        "name": "ζήτηση.n",
+        "lemma": "ζήτηση",
+        "pos": "n"
+      },
+      {
+        "name": "παρακαλώ.v",
+        "lemma": "παρακαλώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Requesting",
+    "name": "Requesting",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/requesting",
+    "lexical_units": [
+      {
+        "name": "ζητώ.v",
+        "lemma": "ζητώ",
+        "pos": "v"
+      },
+      {
+        "name": "καλώ.v",
+        "lemma": "καλώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Scrutinising",
+    "name": "Scrutinising",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/scrutinising",
+    "lexical_units": [
+      {
+        "name": "εξετάζω.v",
+        "lemma": "εξετάζω",
+        "pos": "v"
+      },
+      {
+        "name": "μελετώ.v",
+        "lemma": "μελετώ",
+        "pos": "v"
+      },
+      {
+        "name": "αναλύω.v",
+        "lemma": "αναλύω",
+        "pos": "v"
+      },
+      {
+        "name": "ιχνηλατώ.v",
+        "lemma": "ιχνηλατώ",
+        "pos": "v"
+      },
+      {
+        "name": "ιχνηλάτηση.n",
+        "lemma": "ιχνηλάτηση",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Social_interaction",
+    "name": "Social_interaction",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/social_interaction",
+    "lexical_units": [
+      {
+        "name": "αλληλεπίδραση.n",
+        "lemma": "αλληλεπίδραση",
+        "pos": "n"
+      },
+      {
+        "name": "αλληλεπιδρώ.v",
+        "lemma": "αλληλεπιδρώ",
+        "pos": "v"
+      },
+      {
+        "name": "επικοινωνία.n",
+        "lemma": "επικοινωνία",
+        "pos": "n"
+      },
+      {
+        "name": "επικοινωνώ.v",
+        "lemma": "επικοινωνώ",
+        "pos": "v"
+      },
+      {
+        "name": "συζητώ.v",
+        "lemma": "συζητώ",
+        "pos": "v"
+      },
+      {
+        "name": "συζήτηση.n",
+        "lemma": "συζήτηση",
+        "pos": "n"
+      },
+      {
+        "name": "συναναστρέφομαι.v",
+        "lemma": "συναναστρέφομαι",
+        "pos": "v"
+      },
+      {
+        "name": "συναναστροφή.n",
+        "lemma": "συναναστροφή",
+        "pos": "n"
+      },
+      {
+        "name": "συνεργάζομαι.v",
+        "lemma": "συνεργάζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "συνεργασία.n",
+        "lemma": "συνεργασία",
+        "pos": "n"
+      },
+      {
+        "name": "συνεργάτης.n",
+        "lemma": "συνεργάτης",
+        "pos": "n"
+      },
+      {
+        "name": "συνεργάτιδα.n",
+        "lemma": "συνεργάτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "συνεργατικός.adj",
+        "lemma": "συνεργατικός",
+        "pos": "adj"
+      },
+      {
+        "name": "συνεργατικά.adv",
+        "lemma": "συνεργατικά",
+        "pos": "adv"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Sorting_out",
+    "name": "Sorting_out",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/sorting_out",
+    "lexical_units": [
+      {
+        "name": "ξεχωρίζω.v",
+        "lemma": "ξεχωρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "παρατηρώ.v",
+        "lemma": "παρατηρώ",
+        "pos": "v"
+      },
+      {
+        "name": "ανιχνεύω.v",
+        "lemma": "ανιχνεύω",
+        "pos": "v"
+      },
+      {
+        "name": "αναγνωρίζω.v",
+        "lemma": "αναγνωρίζω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Statement",
+    "name": "Statement",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/statement",
+    "lexical_units": [
+      {
+        "name": "σημειώνω.v",
+        "lemma": "σημειώνω",
+        "pos": "v"
+      },
+      {
+        "name": "αρνούμαι.v",
+        "lemma": "αρνούμαι",
+        "pos": "v"
+      },
+      {
+        "name": "τονίζω.v",
+        "lemma": "τονίζω",
+        "pos": "v"
+      },
+      {
+        "name": "επισημαίνω.v",
+        "lemma": "επισημαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "δέχομαι.v",
+        "lemma": "δέχομαι",
+        "pos": "v"
+      },
+      {
+        "name": "διαμηνύω.v",
+        "lemma": "διαμηνύω",
+        "pos": "v"
+      },
+      {
+        "name": "συμπληρώνω.v",
+        "lemma": "συμπληρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "υπογραμμίζω.v",
+        "lemma": "υπογραμμίζω",
+        "pos": "v"
+      },
+      {
+        "name": "αναφέρω.v",
+        "lemma": "αναφέρω",
+        "pos": "v"
+      },
+      {
+        "name": "ενημερώνω.v",
+        "lemma": "ενημερώνω",
+        "pos": "v"
+      },
+      {
+        "name": "εκφράζω.v",
+        "lemma": "εκφράζω",
+        "pos": "v"
+      },
+      {
+        "name": "προσθέτω.v",
+        "lemma": "προσθέτω",
+        "pos": "v"
+      },
+      {
+        "name": "μιλάω.v",
+        "lemma": "μιλάω",
+        "pos": "v"
+      },
+      {
+        "name": "λέω.v",
+        "lemma": "λέω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Taking",
+    "name": "Taking",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/taking",
+    "lexical_units": [
+      {
+        "name": "αρπαγή.n",
+        "lemma": "αρπαγή",
+        "pos": "n"
+      },
+      {
+        "name": "αρπάζω.v",
+        "lemma": "αρπάζω",
+        "pos": "v"
+      },
+      {
+        "name": "αφαιρώ.v",
+        "lemma": "αφαιρώ",
+        "pos": "v"
+      },
+      {
+        "name": "κατάσχεση.n",
+        "lemma": "κατάσχεση",
+        "pos": "n"
+      },
+      {
+        "name": "λαμβάνω.v",
+        "lemma": "λαμβάνω",
+        "pos": "v"
+      },
+      {
+        "name": "λήψη.n",
+        "lemma": "λήψη",
+        "pos": "n"
+      },
+      {
+        "name": "παίρνω.v",
+        "lemma": "παίρνω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Taking_into_account",
+    "name": "Taking_into_account",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/taking_into_account",
+    "lexical_units": [
+      {
+        "name": "συμπεριλαμβάνω.v",
+        "lemma": "συμπεριλαμβάνω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Threatening",
+    "name": "Threatening",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/threatening",
+    "lexical_units": [
+      {
+        "name": "προειδοποιώ.v",
+        "lemma": "προειδοποιώ",
+        "pos": "v"
+      },
+      {
+        "name": "απειλώ.v",
+        "lemma": "απειλώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Transaction",
+    "name": "Transaction",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/transaction",
+    "lexical_units": [
+      {
+        "name": "αγοράζω.v",
+        "lemma": "αγοράζω",
+        "pos": "v"
+      },
+      {
+        "name": "αγοραστής.v",
+        "lemma": "αγοραστής",
+        "pos": "v"
+      },
+      {
+        "name": "αγοράστρια.v",
+        "lemma": "αγοράστρια",
+        "pos": "v"
+      },
+      {
+        "name": "ανταλλάσσω.v",
+        "lemma": "ανταλλάσσω",
+        "pos": "v"
+      },
+      {
+        "name": "εξαγορά.n",
+        "lemma": "εξαγορά",
+        "pos": "n"
+      },
+      {
+        "name": "εξαγοράζω.v",
+        "lemma": "εξαγοράζω",
+        "pos": "v"
+      },
+      {
+        "name": "πουλώ.v",
+        "lemma": "πουλώ",
+        "pos": "v"
+      },
+      {
+        "name": "πώληση.n",
+        "lemma": "πώληση",
+        "pos": "n"
+      },
+      {
+        "name": "πωλητής.n",
+        "lemma": "πωλητής",
+        "pos": "n"
+      },
+      {
+        "name": "πωλήτρια.n",
+        "lemma": "πωλήτρια",
+        "pos": "n"
+      },
+      {
+        "name": "συναλλάσσομαι.v",
+        "lemma": "συναλλάσσομαι",
+        "pos": "v"
+      },
+      {
+        "name": "συναλλαγή.n",
+        "lemma": "συναλλαγή",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Transferring_knowledge",
+    "name": "Transferring_knowledge",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/transferring_knowledge",
+    "lexical_units": [
+      {
+        "name": "μαθαίνω.v",
+        "lemma": "μαθαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "διδάσκω.v",
+        "lemma": "διδάσκω",
+        "pos": "v"
+      },
+      {
+        "name": "εξηγώ.v",
+        "lemma": "εξηγώ",
+        "pos": "v"
+      },
+      {
+        "name": "μελετώ.v",
+        "lemma": "μελετώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Understanding",
+    "name": "Understanding",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/understanding",
+    "lexical_units": [
+      {
+        "name": "διαπιστώνω.v",
+        "lemma": "διαπιστώνω",
+        "pos": "v"
+      },
+      {
+        "name": "καταλαβαίνω.v",
+        "lemma": "καταλαβαίνω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Urging",
+    "name": "Urging",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/urging",
+    "lexical_units": [
+      {
+        "name": "παρακινώ.v",
+        "lemma": "παρακινώ",
+        "pos": "v"
+      },
+      {
+        "name": "προτρέπω.v",
+        "lemma": "προτρέπω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Using",
+    "name": "Using",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/using",
+    "lexical_units": [
+      {
+        "name": "χρησιμοποιώ.v",
+        "lemma": "χρησιμοποιώ",
+        "pos": "v"
+      },
+      {
+        "name": "αξιοποιώ.v",
+        "lemma": "αξιοποιώ",
+        "pos": "v"
+      },
+      {
+        "name": "κάνω_χρήση.n",
+        "lemma": "κάνω_χρήση",
+        "pos": "n"
+      },
+      {
+        "name": "μεταχειρίζομαι.v",
+        "lemma": "μεταχειρίζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "χρήστης.n",
+        "lemma": "χρήστης",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Visual_description",
+    "name": "Visual_description",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/visual_description",
+    "lexical_units": [
+      {
+        "name": "περιγράφω.v",
+        "lemma": "περιγράφω",
+        "pos": "v"
+      },
+      {
+        "name": "μεταδίδω.v",
+        "lemma": "μεταδίδω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Warning",
+    "name": "Warning",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/warning",
+    "lexical_units": [
+      {
+        "name": "προειδοποιώ.v",
+        "lemma": "προειδοποιώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Change_of_colour",
+    "name": "Change_of_colour",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/change_of_colour",
+    "lexical_units": [
+      {
+        "name": "μαυρίζω.v",
+        "lemma": "μαυρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "κοκκινίζω.v",
+        "lemma": "κοκκινίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ασπρίζω.v",
+        "lemma": "ασπρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "πρασινίζω.v",
+        "lemma": "πρασινίζω",
+        "pos": "v"
+      },
+      {
+        "name": "κιτρινίζω.v",
+        "lemma": "κιτρινίζω",
+        "pos": "v"
+      },
+      {
+        "name": "μπλαβιάζω.v",
+        "lemma": "μπλαβιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "μελανιάζω.v",
+        "lemma": "μελανιάζω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Cause_emotion",
+    "name": "Cause_emotion",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/cause_emotion",
+    "lexical_units": [
+      {
+        "name": "αγγίζω.v",
+        "lemma": "αγγίζω",
+        "pos": "v"
+      },
+      {
+        "name": "αγριεύω.v",
+        "lemma": "αγριεύω",
+        "pos": "v"
+      },
+      {
+        "name": "αγχώνω.v",
+        "lemma": "αγχώνω",
+        "pos": "v"
+      },
+      {
+        "name": "αηδιάζω.v",
+        "lemma": "αηδιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "αιφνιδιάζω.v",
+        "lemma": "αιφνιδιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "αιχμαλωτίζω.v",
+        "lemma": "αιχμαλωτίζω",
+        "pos": "v"
+      },
+      {
+        "name": "αλαφιάζω.v",
+        "lemma": "αλαφιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ανάβω.v",
+        "lemma": "ανάβω",
+        "pos": "v"
+      },
+      {
+        "name": "ανακατεύω.v",
+        "lemma": "ανακατεύω",
+        "pos": "v"
+      },
+      {
+        "name": "ανακατώνω.v",
+        "lemma": "ανακατώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ανακουφίζω.v",
+        "lemma": "ανακουφίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ανακούφιση.n",
+        "lemma": "ανακούφιση",
+        "pos": "n"
+      },
+      {
+        "name": "αναστατώνω.v",
+        "lemma": "αναστατώνω",
+        "pos": "v"
+      },
+      {
+        "name": "αναστάτωση.n",
+        "lemma": "αναστάτωση",
+        "pos": "n"
+      },
+      {
+        "name": "αναταράζω.v",
+        "lemma": "αναταράζω",
+        "pos": "v"
+      },
+      {
+        "name": "αναταράσσω.v",
+        "lemma": "αναταράσσω",
+        "pos": "v"
+      },
+      {
+        "name": "ανατριχιάζω.v",
+        "lemma": "ανατριχιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ανεβάζω.v",
+        "lemma": "ανεβάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ανησυχώ.v",
+        "lemma": "ανησυχώ",
+        "pos": "v"
+      },
+      {
+        "name": "απελπίζω.v",
+        "lemma": "απελπίζω",
+        "pos": "v"
+      },
+      {
+        "name": "απογοήτευση.n",
+        "lemma": "απογοήτευση",
+        "pos": "n"
+      },
+      {
+        "name": "απογοητεύω.v",
+        "lemma": "απογοητεύω",
+        "pos": "v"
+      },
+      {
+        "name": "αποκαρδιώνω.v",
+        "lemma": "αποκαρδιώνω",
+        "pos": "v"
+      },
+      {
+        "name": "αποσβολώνω.v",
+        "lemma": "αποσβολώνω",
+        "pos": "v"
+      },
+      {
+        "name": "βαραίνω.v",
+        "lemma": "βαραίνω",
+        "pos": "v"
+      },
+      {
+        "name": "βασανίζω.v",
+        "lemma": "βασανίζω",
+        "pos": "v"
+      },
+      {
+        "name": "βουρλίζω.v",
+        "lemma": "βουρλίζω",
+        "pos": "v"
+      },
+      {
+        "name": "γαληνεύω.v",
+        "lemma": "γαληνεύω",
+        "pos": "v"
+      },
+      {
+        "name": "γλυκαίνω.v",
+        "lemma": "γλυκαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "γοητεία.n",
+        "lemma": "γοητεία",
+        "pos": "n"
+      },
+      {
+        "name": "γοητεύω.v",
+        "lemma": "γοητεύω",
+        "pos": "v"
+      },
+      {
+        "name": "δαιμονίζω.v",
+        "lemma": "δαιμονίζω",
+        "pos": "v"
+      },
+      {
+        "name": "δηλητηριάζω.v",
+        "lemma": "δηλητηριάζω",
+        "pos": "v"
+      },
+      {
+        "name": "διαλύω.v",
+        "lemma": "διαλύω",
+        "pos": "v"
+      },
+      {
+        "name": "διασκεδάζω.v",
+        "lemma": "διασκεδάζω",
+        "pos": "v"
+      },
+      {
+        "name": "διεγείρω.v",
+        "lemma": "διεγείρω",
+        "pos": "v"
+      },
+      {
+        "name": "διέγερση.n",
+        "lemma": "διέγερση",
+        "pos": "n"
+      },
+      {
+        "name": "δονώ.v",
+        "lemma": "δονώ",
+        "pos": "v"
+      },
+      {
+        "name": "δυσαρεστώ.v",
+        "lemma": "δυσαρεστώ",
+        "pos": "v"
+      },
+      {
+        "name": "εγκαρδιώνω.v",
+        "lemma": "εγκαρδιώνω",
+        "pos": "v"
+      },
+      {
+        "name": "εκνευρίζω.v",
+        "lemma": "εκνευρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "εκνευρισμός.n",
+        "lemma": "εκνευρισμός",
+        "pos": "n"
+      },
+      {
+        "name": "έκπληξη.n",
+        "lemma": "έκπληξη",
+        "pos": "n"
+      },
+      {
+        "name": "εκπλήσσω.v",
+        "lemma": "εκπλήσσω",
+        "pos": "v"
+      },
+      {
+        "name": "εκπλήττω.v",
+        "lemma": "εκπλήττω",
+        "pos": "v"
+      },
+      {
+        "name": "εκτονώνω.v",
+        "lemma": "εκτονώνω",
+        "pos": "v"
+      },
+      {
+        "name": "εκφοβίζω.v",
+        "lemma": "εκφοβίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ελκύω.v",
+        "lemma": "ελκύω",
+        "pos": "v"
+      },
+      {
+        "name": "εμψυχώνω.v",
+        "lemma": "εμψυχώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ενθαρρύνω.v",
+        "lemma": "ενθαρρύνω",
+        "pos": "v"
+      },
+      {
+        "name": "ενθουσιάζω.v",
+        "lemma": "ενθουσιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ενοχλώ.v",
+        "lemma": "ενοχλώ",
+        "pos": "v"
+      },
+      {
+        "name": "εντυπωσιάζω.v",
+        "lemma": "εντυπωσιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "εξαγριώνω.v",
+        "lemma": "εξαγριώνω",
+        "pos": "v"
+      },
+      {
+        "name": "εξάπτω.v",
+        "lemma": "εξάπτω",
+        "pos": "v"
+      },
+      {
+        "name": "εξοργίζω.v",
+        "lemma": "εξοργίζω",
+        "pos": "v"
+      },
+      {
+        "name": "εξουθενώνω.v",
+        "lemma": "εξουθενώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ερεθίζω.v",
+        "lemma": "ερεθίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ευφραίνω.v",
+        "lemma": "ευφραίνω",
+        "pos": "v"
+      },
+      {
+        "name": "ευχαριστώ.v",
+        "lemma": "ευχαριστώ",
+        "pos": "v"
+      },
+      {
+        "name": "ζαλίζω.v",
+        "lemma": "ζαλίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ζουρλαίνω.v",
+        "lemma": "ζουρλαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "ημερεύω.v",
+        "lemma": "ημερεύω",
+        "pos": "v"
+      },
+      {
+        "name": "ηρεμώ.v",
+        "lemma": "ηρεμώ",
+        "pos": "v"
+      },
+      {
+        "name": "ησυχάζω.v",
+        "lemma": "ησυχάζω",
+        "pos": "v"
+      },
+      {
+        "name": "θαμπώνω.v",
+        "lemma": "θαμπώνω",
+        "pos": "v"
+      },
+      {
+        "name": "θέλγω.v",
+        "lemma": "θέλγω",
+        "pos": "v"
+      },
+      {
+        "name": "θίγω.v",
+        "lemma": "θίγω",
+        "pos": "v"
+      },
+      {
+        "name": "θλίβω.v",
+        "lemma": "θλίβω",
+        "pos": "v"
+      },
+      {
+        "name": "θορυβώ.v",
+        "lemma": "θορυβώ",
+        "pos": "v"
+      },
+      {
+        "name": "θυμώνω.v",
+        "lemma": "θυμώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ικανοποιώ.v",
+        "lemma": "ικανοποιώ",
+        "pos": "v"
+      },
+      {
+        "name": "καθησυχάζω.v",
+        "lemma": "καθησυχάζω",
+        "pos": "v"
+      },
+      {
+        "name": "καθησυχασμός.n",
+        "lemma": "καθησυχασμός",
+        "pos": "n"
+      },
+      {
+        "name": "καίω.v",
+        "lemma": "καίω",
+        "pos": "v"
+      },
+      {
+        "name": "κακοκαρδίζω.v",
+        "lemma": "κακοκαρδίζω",
+        "pos": "v"
+      },
+      {
+        "name": "καλοκαρδίζω.v",
+        "lemma": "καλοκαρδίζω",
+        "pos": "v"
+      },
+      {
+        "name": "καμαρώνω.v",
+        "lemma": "καμαρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "καταβασανίζω.v",
+        "lemma": "καταβασανίζω",
+        "pos": "v"
+      },
+      {
+        "name": "καταγοητεύω.v",
+        "lemma": "καταγοητεύω",
+        "pos": "v"
+      },
+      {
+        "name": "καταδελεάζω.v",
+        "lemma": "καταδελεάζω",
+        "pos": "v"
+      },
+      {
+        "name": "καταθέλγω.v",
+        "lemma": "καταθέλγω",
+        "pos": "v"
+      },
+      {
+        "name": "καταθλίβω.v",
+        "lemma": "καταθλίβω",
+        "pos": "v"
+      },
+      {
+        "name": "καταθορυβώ.v",
+        "lemma": "καταθορυβώ",
+        "pos": "v"
+      },
+      {
+        "name": "καταλυπώ.v",
+        "lemma": "καταλυπώ",
+        "pos": "v"
+      },
+      {
+        "name": "καταμαγεύω.v",
+        "lemma": "καταμαγεύω",
+        "pos": "v"
+      },
+      {
+        "name": "καταντροπιάζω.v",
+        "lemma": "καταντροπιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "καταπικραίνω.v",
+        "lemma": "καταπικραίνω",
+        "pos": "v"
+      },
+      {
+        "name": "καταπλήσσω.v",
+        "lemma": "καταπλήσσω",
+        "pos": "v"
+      },
+      {
+        "name": "καταπραΰνω.v",
+        "lemma": "καταπραΰνω",
+        "pos": "v"
+      },
+      {
+        "name": "καταπτοώ.v",
+        "lemma": "καταπτοώ",
+        "pos": "v"
+      },
+      {
+        "name": "καταρρακώνω.v",
+        "lemma": "καταρρακώνω",
+        "pos": "v"
+      },
+      {
+        "name": "κατασαγηνεύω.v",
+        "lemma": "κατασαγηνεύω",
+        "pos": "v"
+      },
+      {
+        "name": "καταστενοχωρώ.v",
+        "lemma": "καταστενοχωρώ",
+        "pos": "v"
+      },
+      {
+        "name": "κατασυγκινώ.v",
+        "lemma": "κατασυγκινώ",
+        "pos": "v"
+      },
+      {
+        "name": "κατασυγχίζω.v",
+        "lemma": "κατασυγχίζω",
+        "pos": "v"
+      },
+      {
+        "name": "καταταράζω.v",
+        "lemma": "καταταράζω",
+        "pos": "v"
+      },
+      {
+        "name": "κατατρομάζω.v",
+        "lemma": "κατατρομάζω",
+        "pos": "v"
+      },
+      {
+        "name": "κατατρώω.v",
+        "lemma": "κατατρώω",
+        "pos": "v"
+      },
+      {
+        "name": "κατενθουσιάζω.v",
+        "lemma": "κατενθουσιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "κατεξευτελίζω.v",
+        "lemma": "κατεξευτελίζω",
+        "pos": "v"
+      },
+      {
+        "name": "κατευνάζω.v",
+        "lemma": "κατευνάζω",
+        "pos": "v"
+      },
+      {
+        "name": "κατευφραίνω.v",
+        "lemma": "κατευφραίνω",
+        "pos": "v"
+      },
+      {
+        "name": "κατευχαριστώ.v",
+        "lemma": "κατευχαριστώ",
+        "pos": "v"
+      },
+      {
+        "name": "κουράζω.v",
+        "lemma": "κουράζω",
+        "pos": "v"
+      },
+      {
+        "name": "κουφαίνω.v",
+        "lemma": "κουφαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "κρυώνω.v",
+        "lemma": "κρυώνω",
+        "pos": "v"
+      },
+      {
+        "name": "λαχταρίζω.v",
+        "lemma": "λαχταρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "λαχταρώ.v",
+        "lemma": "λαχταρώ",
+        "pos": "v"
+      },
+      {
+        "name": "λυπώ.v",
+        "lemma": "λυπώ",
+        "pos": "v"
+      },
+      {
+        "name": "λυτρώνω.v",
+        "lemma": "λυτρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "λωλαίνω.v",
+        "lemma": "λωλαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "μαγεύω.v",
+        "lemma": "μαγεύω",
+        "pos": "v"
+      },
+      {
+        "name": "μαλακώνω.v",
+        "lemma": "μαλακώνω",
+        "pos": "v"
+      },
+      {
+        "name": "μανιάζω.v",
+        "lemma": "μανιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "μαραζώνω.v",
+        "lemma": "μαραζώνω",
+        "pos": "v"
+      },
+      {
+        "name": "μαυρίζω.v",
+        "lemma": "μαυρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "μελαγχολώ.v",
+        "lemma": "μελαγχολώ",
+        "pos": "v"
+      },
+      {
+        "name": "μερακλώνω.v",
+        "lemma": "μερακλώνω",
+        "pos": "v"
+      },
+      {
+        "name": "μερώνω.v",
+        "lemma": "μερώνω",
+        "pos": "v"
+      },
+      {
+        "name": "μουρλαίνω.v",
+        "lemma": "μουρλαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "νευριάζω.v",
+        "lemma": "νευριάζω",
+        "pos": "v"
+      },
+      {
+        "name": "νταλκαδιάζω.v",
+        "lemma": "νταλκαδιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ντροπιάζω.v",
+        "lemma": "ντροπιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ξαναεκνευρίζω.v",
+        "lemma": "ξαναεκνευρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ξαναεκπλήσσω.v",
+        "lemma": "ξαναεκπλήσσω",
+        "pos": "v"
+      },
+      {
+        "name": "ξαναεμψυχώνω.v",
+        "lemma": "ξαναεμψυχώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ξαναενθαρρύνω.v",
+        "lemma": "ξαναενθαρρύνω",
+        "pos": "v"
+      },
+      {
+        "name": "ξαναενθουσιάζω.v",
+        "lemma": "ξαναενθουσιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ξαναεντυπωσιάζω.v",
+        "lemma": "ξαναεντυπωσιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ξαναεξοργίζω.v",
+        "lemma": "ξαναεξοργίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ξαναεξουθενώνω.v",
+        "lemma": "ξαναεξουθενώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ξαφνιάζω.v",
+        "lemma": "ξαφνιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ξελιγώνω.v",
+        "lemma": "ξελιγώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ξενίζω.v",
+        "lemma": "ξενίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ξετρελαίνω.v",
+        "lemma": "ξετρελαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "οιστρηλατώ.v",
+        "lemma": "οιστρηλατώ",
+        "pos": "v"
+      },
+      {
+        "name": "οργίζω.v",
+        "lemma": "οργίζω",
+        "pos": "v"
+      },
+      {
+        "name": "παθιάζω.v",
+        "lemma": "παθιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "παλαβώνω.v",
+        "lemma": "παλαβώνω",
+        "pos": "v"
+      },
+      {
+        "name": "πανικοβάλλω.v",
+        "lemma": "πανικοβάλλω",
+        "pos": "v"
+      },
+      {
+        "name": "παραζαλίζω.v",
+        "lemma": "παραζαλίζω",
+        "pos": "v"
+      },
+      {
+        "name": "παρακουράζω.v",
+        "lemma": "παρακουράζω",
+        "pos": "v"
+      },
+      {
+        "name": "παραλύω.v",
+        "lemma": "παραλύω",
+        "pos": "v"
+      },
+      {
+        "name": "παραξενεύω.v",
+        "lemma": "παραξενεύω",
+        "pos": "v"
+      },
+      {
+        "name": "παρηγοριά.n",
+        "lemma": "παρηγοριά",
+        "pos": "n"
+      },
+      {
+        "name": "παρηγορώ.v",
+        "lemma": "παρηγορώ",
+        "pos": "v"
+      },
+      {
+        "name": "πειράζω.v",
+        "lemma": "πειράζω",
+        "pos": "v"
+      },
+      {
+        "name": "πεισματώνω.v",
+        "lemma": "πεισματώνω",
+        "pos": "v"
+      },
+      {
+        "name": "πεισμώνω.v",
+        "lemma": "πεισμώνω",
+        "pos": "v"
+      },
+      {
+        "name": "πικάρω.v",
+        "lemma": "πικάρω",
+        "pos": "v"
+      },
+      {
+        "name": "πικραίνω.v",
+        "lemma": "πικραίνω",
+        "pos": "v"
+      },
+      {
+        "name": "πικροκαρδίζω.v",
+        "lemma": "πικροκαρδίζω",
+        "pos": "v"
+      },
+      {
+        "name": "πληγώνω.v",
+        "lemma": "πληγώνω",
+        "pos": "v"
+      },
+      {
+        "name": "πνίγω.v",
+        "lemma": "πνίγω",
+        "pos": "v"
+      },
+      {
+        "name": "πονάω.v",
+        "lemma": "πονάω",
+        "pos": "v"
+      },
+      {
+        "name": "πραΰνω.v",
+        "lemma": "πραΰνω",
+        "pos": "v"
+      },
+      {
+        "name": "πρήζω.v",
+        "lemma": "πρήζω",
+        "pos": "v"
+      },
+      {
+        "name": "προκαλώ.v",
+        "lemma": "προκαλώ",
+        "pos": "v"
+      },
+      {
+        "name": "πτοώ.v",
+        "lemma": "πτοώ",
+        "pos": "v"
+      },
+      {
+        "name": "σαγηνεύω.v",
+        "lemma": "σαγηνεύω",
+        "pos": "v"
+      },
+      {
+        "name": "σαστίζω.v",
+        "lemma": "σαστίζω",
+        "pos": "v"
+      },
+      {
+        "name": "σεκλετίζω.v",
+        "lemma": "σεκλετίζω",
+        "pos": "v"
+      },
+      {
+        "name": "σκάω.v",
+        "lemma": "σκάω",
+        "pos": "v"
+      },
+      {
+        "name": "σκιάζω.v",
+        "lemma": "σκιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "σκλαβώνω.v",
+        "lemma": "σκλαβώνω",
+        "pos": "v"
+      },
+      {
+        "name": "σκοτίζω.v",
+        "lemma": "σκοτίζω",
+        "pos": "v"
+      },
+      {
+        "name": "σκυλιάζω.v",
+        "lemma": "σκυλιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "σοκ.n",
+        "lemma": "σοκ",
+        "pos": "n"
+      },
+      {
+        "name": "σοκάρω.v",
+        "lemma": "σοκάρω",
+        "pos": "v"
+      },
+      {
+        "name": "σπαράζω.v",
+        "lemma": "σπαράζω",
+        "pos": "v"
+      },
+      {
+        "name": "στενοχωρώ.v",
+        "lemma": "στενοχωρώ",
+        "pos": "v"
+      },
+      {
+        "name": "συγκίνηση.n",
+        "lemma": "συγκίνηση",
+        "pos": "n"
+      },
+      {
+        "name": "συγκινώ.v",
+        "lemma": "συγκινώ",
+        "pos": "v"
+      },
+      {
+        "name": "συγκλονίζω.v",
+        "lemma": "συγκλονίζω",
+        "pos": "v"
+      },
+      {
+        "name": "συγκλονισμός.n",
+        "lemma": "συγκλονισμός",
+        "pos": "n"
+      },
+      {
+        "name": "συγχύζω.v",
+        "lemma": "συγχύζω",
+        "pos": "v"
+      },
+      {
+        "name": "συναρπάζω.v",
+        "lemma": "συναρπάζω",
+        "pos": "v"
+      },
+      {
+        "name": "συνεπαίρνω.v",
+        "lemma": "συνεπαίρνω",
+        "pos": "v"
+      },
+      {
+        "name": "συνταράζω.v",
+        "lemma": "συνταράζω",
+        "pos": "v"
+      },
+      {
+        "name": "συντρίβω.v",
+        "lemma": "συντρίβω",
+        "pos": "v"
+      },
+      {
+        "name": "σφάζω.v",
+        "lemma": "σφάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ταλαιπωρώ.v",
+        "lemma": "ταλαιπωρώ",
+        "pos": "v"
+      },
+      {
+        "name": "ταράζω.v",
+        "lemma": "ταράζω",
+        "pos": "v"
+      },
+      {
+        "name": "ταρακουνάω.v",
+        "lemma": "ταρακουνάω",
+        "pos": "v"
+      },
+      {
+        "name": "τέρπω.v",
+        "lemma": "τέρπω",
+        "pos": "v"
+      },
+      {
+        "name": "τονώνω.v",
+        "lemma": "τονώνω",
+        "pos": "v"
+      },
+      {
+        "name": "τρελαίνω.v",
+        "lemma": "τρελαίνω",
+        "pos": "v"
+      },
+      {
+        "name": "τρομάζω.v",
+        "lemma": "τρομάζω",
+        "pos": "v"
+      },
+      {
+        "name": "τρομοκρατώ.v",
+        "lemma": "τρομοκρατώ",
+        "pos": "v"
+      },
+      {
+        "name": "τσακίζω.v",
+        "lemma": "τσακίζω",
+        "pos": "v"
+      },
+      {
+        "name": "τσαντίζω.v",
+        "lemma": "τσαντίζω",
+        "pos": "v"
+      },
+      {
+        "name": "τσατίζω.v",
+        "lemma": "τσατίζω",
+        "pos": "v"
+      },
+      {
+        "name": "τυραννάω.v",
+        "lemma": "τυραννάω",
+        "pos": "v"
+      },
+      {
+        "name": "φαρμακώνω.v",
+        "lemma": "φαρμακώνω",
+        "pos": "v"
+      },
+      {
+        "name": "φλέγω.v",
+        "lemma": "φλέγω",
+        "pos": "v"
+      },
+      {
+        "name": "φοβερίζω.v",
+        "lemma": "φοβερίζω",
+        "pos": "v"
+      },
+      {
+        "name": "φοβίζω.v",
+        "lemma": "φοβίζω",
+        "pos": "v"
+      },
+      {
+        "name": "φορτίζω.v",
+        "lemma": "φορτίζω",
+        "pos": "v"
+      },
+      {
+        "name": "φουντώνω.v",
+        "lemma": "φουντώνω",
+        "pos": "v"
+      },
+      {
+        "name": "φουρκίζω.v",
+        "lemma": "φουρκίζω",
+        "pos": "v"
+      },
+      {
+        "name": "φουσκώνω.v",
+        "lemma": "φουσκώνω",
+        "pos": "v"
+      },
+      {
+        "name": "φρικάρω.v",
+        "lemma": "φρικάρω",
+        "pos": "v"
+      },
+      {
+        "name": "χαλαρώνω.v",
+        "lemma": "χαλαρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "χαροποιώ.v",
+        "lemma": "χαροποιώ",
+        "pos": "v"
+      },
+      {
+        "name": "χολώνω.v",
+        "lemma": "χολώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ψυχαγωγώ.v",
+        "lemma": "ψυχαγωγώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Body_part",
+    "name": "Body_part",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/body_part",
+    "lexical_units": [
+      {
+        "name": "αγκώνας.n",
+        "lemma": "αγκώνας",
+        "pos": "n"
+      },
+      {
+        "name": "άκρο.n",
+        "lemma": "άκρο",
+        "pos": "n"
+      },
+      {
+        "name": "ακροδάκτυλο.n",
+        "lemma": "ακροδάκτυλο",
+        "pos": "n"
+      },
+      {
+        "name": "ακρορρίνιο.n",
+        "lemma": "ακρορρίνιο",
+        "pos": "n"
+      },
+      {
+        "name": "άλως.n",
+        "lemma": "άλως",
+        "pos": "n"
+      },
+      {
+        "name": "αντιβράχιο.n",
+        "lemma": "αντιβράχιο",
+        "pos": "n"
+      },
+      {
+        "name": "αντίτραγος.n",
+        "lemma": "αντίτραγος",
+        "pos": "n"
+      },
+      {
+        "name": "αντίχειρας.n",
+        "lemma": "αντίχειρας",
+        "pos": "n"
+      },
+      {
+        "name": "αστράγαλος.n",
+        "lemma": "αστράγαλος",
+        "pos": "n"
+      },
+      {
+        "name": "αυτί.n",
+        "lemma": "αυτί",
+        "pos": "n"
+      },
+      {
+        "name": "αυχένας.n",
+        "lemma": "αυχένας",
+        "pos": "n"
+      },
+      {
+        "name": "αφαλός.n",
+        "lemma": "αφαλός",
+        "pos": "n"
+      },
+      {
+        "name": "βλέφαρο.n",
+        "lemma": "βλέφαρο",
+        "pos": "n"
+      },
+      {
+        "name": "βουβώνας.n",
+        "lemma": "βουβώνας",
+        "pos": "n"
+      },
+      {
+        "name": "βουβωνική χώρα.nmwe",
+        "lemma": "βουβωνική χώρα",
+        "pos": "nmwe"
+      },
+      {
+        "name": "βραχίονας.n",
+        "lemma": "βραχίονας",
+        "pos": "n"
+      },
+      {
+        "name": "γάμπα.n",
+        "lemma": "γάμπα",
+        "pos": "n"
+      },
+      {
+        "name": "γαμψώνυχο.n",
+        "lemma": "γαμψώνυχο",
+        "pos": "n"
+      },
+      {
+        "name": "γένι.n",
+        "lemma": "γένι",
+        "pos": "n"
+      },
+      {
+        "name": "γλουτός.n",
+        "lemma": "γλουτός",
+        "pos": "n"
+      },
+      {
+        "name": "γλώσσα.n",
+        "lemma": "γλώσσα",
+        "pos": "n"
+      },
+      {
+        "name": "γνάθος.n",
+        "lemma": "γνάθος",
+        "pos": "n"
+      },
+      {
+        "name": "γόνατο.n",
+        "lemma": "γόνατο",
+        "pos": "n"
+      },
+      {
+        "name": "γούνα.n",
+        "lemma": "γούνα",
+        "pos": "n"
+      },
+      {
+        "name": "δάκτυλο.n",
+        "lemma": "δάκτυλο",
+        "pos": "n"
+      },
+      {
+        "name": "δάχτυλο.n",
+        "lemma": "δάχτυλο",
+        "pos": "n"
+      },
+      {
+        "name": "δείκτης.n",
+        "lemma": "δείκτης",
+        "pos": "n"
+      },
+      {
+        "name": "δέρμα.n",
+        "lemma": "δέρμα",
+        "pos": "n"
+      },
+      {
+        "name": "δόντι.n",
+        "lemma": "δόντι",
+        "pos": "n"
+      },
+      {
+        "name": "επιγάστριο.n",
+        "lemma": "επιγάστριο",
+        "pos": "n"
+      },
+      {
+        "name": "ηβική χώρα.nmwe",
+        "lemma": "ηβική χώρα",
+        "pos": "nmwe"
+      },
+      {
+        "name": "θηλή.n",
+        "lemma": "θηλή",
+        "pos": "n"
+      },
+      {
+        "name": "θώρακας.n",
+        "lemma": "θώρακας",
+        "pos": "n"
+      },
+      {
+        "name": "ισχίο.n",
+        "lemma": "ισχίο",
+        "pos": "n"
+      },
+      {
+        "name": "καπούλι.n",
+        "lemma": "καπούλι",
+        "pos": "n"
+      },
+      {
+        "name": "κεραία.n",
+        "lemma": "κεραία",
+        "pos": "n"
+      },
+      {
+        "name": "κέρατο.n",
+        "lemma": "κέρατο",
+        "pos": "n"
+      },
+      {
+        "name": "κεφαλή.n",
+        "lemma": "κεφαλή",
+        "pos": "n"
+      },
+      {
+        "name": "κεφάλι.n",
+        "lemma": "κεφάλι",
+        "pos": "n"
+      },
+      {
+        "name": "κοιλιά.n",
+        "lemma": "κοιλιά",
+        "pos": "n"
+      },
+      {
+        "name": "κοπτήρας.n",
+        "lemma": "κοπτήρας",
+        "pos": "n"
+      },
+      {
+        "name": "κόρη.n",
+        "lemma": "κόρη",
+        "pos": "n"
+      },
+      {
+        "name": "κορμός.n",
+        "lemma": "κορμός",
+        "pos": "n"
+      },
+      {
+        "name": "κορυφή.n",
+        "lemma": "κορυφή",
+        "pos": "n"
+      },
+      {
+        "name": "κότσι.n",
+        "lemma": "κότσι",
+        "pos": "n"
+      },
+      {
+        "name": "κουντεπιέ.n",
+        "lemma": "κουντεπιέ",
+        "pos": "n"
+      },
+      {
+        "name": "κρόταφος.n",
+        "lemma": "κρόταφος",
+        "pos": "n"
+      },
+      {
+        "name": "κυνόδοντας.n",
+        "lemma": "κυνόδοντας",
+        "pos": "n"
+      },
+      {
+        "name": "λαιμός.n",
+        "lemma": "λαιμός",
+        "pos": "n"
+      },
+      {
+        "name": "λειρί.n",
+        "lemma": "λειρί",
+        "pos": "n"
+      },
+      {
+        "name": "λοβός.n",
+        "lemma": "λοβός",
+        "pos": "n"
+      },
+      {
+        "name": "λοφίο.n",
+        "lemma": "λοφίο",
+        "pos": "n"
+      },
+      {
+        "name": "μάγουλο.n",
+        "lemma": "μάγουλο",
+        "pos": "n"
+      },
+      {
+        "name": "μαστός.n",
+        "lemma": "μαστός",
+        "pos": "n"
+      },
+      {
+        "name": "μασχάλη.n",
+        "lemma": "μασχάλη",
+        "pos": "n"
+      },
+      {
+        "name": "μάτι.n",
+        "lemma": "μάτι",
+        "pos": "n"
+      },
+      {
+        "name": "μέλος.n",
+        "lemma": "μέλος",
+        "pos": "n"
+      },
+      {
+        "name": "μέση.n",
+        "lemma": "μέση",
+        "pos": "n"
+      },
+      {
+        "name": "μεσογάστριο.n",
+        "lemma": "μεσογάστριο",
+        "pos": "n"
+      },
+      {
+        "name": "μεσολόβιο.n",
+        "lemma": "μεσολόβιο",
+        "pos": "n"
+      },
+      {
+        "name": "μεσόφρυο.n",
+        "lemma": "μεσόφρυο",
+        "pos": "n"
+      },
+      {
+        "name": "μέτωπο.n",
+        "lemma": "μέτωπο",
+        "pos": "n"
+      },
+      {
+        "name": "μηρός.n",
+        "lemma": "μηρός",
+        "pos": "n"
+      },
+      {
+        "name": "μουσούδα.n",
+        "lemma": "μουσούδα",
+        "pos": "n"
+      },
+      {
+        "name": "μουστάκι.n",
+        "lemma": "μουστάκι",
+        "pos": "n"
+      },
+      {
+        "name": "μύτη.n",
+        "lemma": "μύτη",
+        "pos": "n"
+      },
+      {
+        "name": "νύχι.n",
+        "lemma": "νύχι",
+        "pos": "n"
+      },
+      {
+        "name": "ομφαλός.n",
+        "lemma": "ομφαλός",
+        "pos": "n"
+      },
+      {
+        "name": "οπλή.n",
+        "lemma": "οπλή",
+        "pos": "n"
+      },
+      {
+        "name": "οσφυϊκή χώρα.nmwe",
+        "lemma": "οσφυϊκή χώρα",
+        "pos": "nmwe"
+      },
+      {
+        "name": "οσφύς.n",
+        "lemma": "οσφύς",
+        "pos": "n"
+      },
+      {
+        "name": "ούλο.n",
+        "lemma": "ούλο",
+        "pos": "n"
+      },
+      {
+        "name": "ουρά.n",
+        "lemma": "ουρά",
+        "pos": "n"
+      },
+      {
+        "name": "ουραίο πτερύγιο.n",
+        "lemma": "ουραίο πτερύγιο",
+        "pos": "n"
+      },
+      {
+        "name": "παλάμη.n",
+        "lemma": "παλάμη",
+        "pos": "n"
+      },
+      {
+        "name": "παρανυχίδα.n",
+        "lemma": "παρανυχίδα",
+        "pos": "n"
+      },
+      {
+        "name": "πατούσα.n",
+        "lemma": "πατούσα",
+        "pos": "n"
+      },
+      {
+        "name": "πέλμα.n",
+        "lemma": "πέλμα",
+        "pos": "n"
+      },
+      {
+        "name": "πηγούνι.n",
+        "lemma": "πηγούνι",
+        "pos": "n"
+      },
+      {
+        "name": "πήχης.n",
+        "lemma": "πήχης",
+        "pos": "n"
+      },
+      {
+        "name": "πλάτη.n",
+        "lemma": "πλάτη",
+        "pos": "n"
+      },
+      {
+        "name": "πλοκάμι.n",
+        "lemma": "πλοκάμι",
+        "pos": "n"
+      },
+      {
+        "name": "πνεύμονας.n",
+        "lemma": "πνεύμονας",
+        "pos": "n"
+      },
+      {
+        "name": "πόδι.n",
+        "lemma": "πόδι",
+        "pos": "n"
+      },
+      {
+        "name": "προγούλι.n",
+        "lemma": "προγούλι",
+        "pos": "n"
+      },
+      {
+        "name": "προστήθιο.n",
+        "lemma": "προστήθιο",
+        "pos": "n"
+      },
+      {
+        "name": "πρόσωπο.n",
+        "lemma": "πρόσωπο",
+        "pos": "n"
+      },
+      {
+        "name": "πρωκτική χώρα.nmwe",
+        "lemma": "πρωκτική χώρα",
+        "pos": "nmwe"
+      },
+      {
+        "name": "πρωκτός.n",
+        "lemma": "πρωκτός",
+        "pos": "n"
+      },
+      {
+        "name": "πτερύγιο.n",
+        "lemma": "πτερύγιο",
+        "pos": "n"
+      },
+      {
+        "name": "πτερύγιο.nmwe",
+        "lemma": "πτερύγιο",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ράμφος.n",
+        "lemma": "ράμφος",
+        "pos": "n"
+      },
+      {
+        "name": "ρινική ράχη.nmwe",
+        "lemma": "ρινική ράχη",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ρινικό πτερύγιο.nmwe",
+        "lemma": "ρινικό πτερύγιο",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ρουθούνι.n",
+        "lemma": "ρουθούνι",
+        "pos": "n"
+      },
+      {
+        "name": "ρύγχος.n",
+        "lemma": "ρύγχος",
+        "pos": "n"
+      },
+      {
+        "name": "σάρκα.n",
+        "lemma": "σάρκα",
+        "pos": "n"
+      },
+      {
+        "name": "σιαγόνα.n",
+        "lemma": "σιαγόνα",
+        "pos": "n"
+      },
+      {
+        "name": "στήθος.n",
+        "lemma": "στήθος",
+        "pos": "n"
+      },
+      {
+        "name": "στόμα.n",
+        "lemma": "στόμα",
+        "pos": "n"
+      },
+      {
+        "name": "σώμα.n",
+        "lemma": "σώμα",
+        "pos": "n"
+      },
+      {
+        "name": "ταρσός.n",
+        "lemma": "ταρσός",
+        "pos": "n"
+      },
+      {
+        "name": "τράγος.n",
+        "lemma": "τράγος",
+        "pos": "n"
+      },
+      {
+        "name": "τράχηλος.n",
+        "lemma": "τράχηλος",
+        "pos": "n"
+      },
+      {
+        "name": "τρίχα.n",
+        "lemma": "τρίχα",
+        "pos": "n"
+      },
+      {
+        "name": "υπογάστριο.n",
+        "lemma": "υπογάστριο",
+        "pos": "n"
+      },
+      {
+        "name": "φρύδι.n",
+        "lemma": "φρύδι",
+        "pos": "n"
+      },
+      {
+        "name": "φτέρνα.n",
+        "lemma": "φτέρνα",
+        "pos": "n"
+      },
+      {
+        "name": "φτερούγα.n",
+        "lemma": "φτερούγα",
+        "pos": "n"
+      },
+      {
+        "name": "χαίτη.n",
+        "lemma": "χαίτη",
+        "pos": "n"
+      },
+      {
+        "name": "χείλος.n",
+        "lemma": "χείλος",
+        "pos": "n"
+      },
+      {
+        "name": "χέρι.n",
+        "lemma": "χέρι",
+        "pos": "n"
+      },
+      {
+        "name": "ώμος.n",
+        "lemma": "ώμος",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Internal_organ",
+    "name": "Internal_organ",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/internal_organ",
+    "lexical_units": [
+      {
+        "name": "εγκέφαλος.n",
+        "lemma": "εγκέφαλος",
+        "pos": "n"
+      },
+      {
+        "name": "εγκεφαλίδα.n",
+        "lemma": "εγκεφαλίδα",
+        "pos": "n"
+      },
+      {
+        "name": "καρδιά.n",
+        "lemma": "καρδιά",
+        "pos": "n"
+      },
+      {
+        "name": "πνεύμονας.n",
+        "lemma": "πνεύμονας",
+        "pos": "n"
+      },
+      {
+        "name": "ήπαρ.n",
+        "lemma": "ήπαρ",
+        "pos": "n"
+      },
+      {
+        "name": "συκώτι.n",
+        "lemma": "συκώτι",
+        "pos": "n"
+      },
+      {
+        "name": "νεφρός.n",
+        "lemma": "νεφρός",
+        "pos": "n"
+      },
+      {
+        "name": "στομάχι.n",
+        "lemma": "στομάχι",
+        "pos": "n"
+      },
+      {
+        "name": "έντερο.n",
+        "lemma": "έντερο",
+        "pos": "n"
+      },
+      {
+        "name": "λεπτό έντερο.nmwe",
+        "lemma": "λεπτό έντερο",
+        "pos": "nmwe"
+      },
+      {
+        "name": "παχύ έντερο.nmwe",
+        "lemma": "παχύ έντερο",
+        "pos": "nmwe"
+      },
+      {
+        "name": "δωδεκαδάκτυλο.n",
+        "lemma": "δωδεκαδάκτυλο",
+        "pos": "n"
+      },
+      {
+        "name": "νήστιδα.n",
+        "lemma": "νήστιδα",
+        "pos": "n"
+      },
+      {
+        "name": "ειλεός.n",
+        "lemma": "ειλεός",
+        "pos": "n"
+      },
+      {
+        "name": "τυφλό.n",
+        "lemma": "τυφλό",
+        "pos": "n"
+      },
+      {
+        "name": "κόλον.n",
+        "lemma": "κόλον",
+        "pos": "n"
+      },
+      {
+        "name": "ορθό.n",
+        "lemma": "ορθό",
+        "pos": "n"
+      },
+      {
+        "name": "σκωληκοειδής απόφυση.nmwe",
+        "lemma": "σκωληκοειδής απόφυση",
+        "pos": "nmwe"
+      },
+      {
+        "name": "οισοφάγος.n",
+        "lemma": "οισοφάγος",
+        "pos": "n"
+      },
+      {
+        "name": "φάρυγγας.n",
+        "lemma": "φάρυγγας",
+        "pos": "n"
+      },
+      {
+        "name": "λάρυγγας.n",
+        "lemma": "λάρυγγας",
+        "pos": "n"
+      },
+      {
+        "name": "τραχεία.n",
+        "lemma": "τραχεία",
+        "pos": "n"
+      },
+      {
+        "name": "βρόγχος.n",
+        "lemma": "βρόγχος",
+        "pos": "n"
+      },
+      {
+        "name": "πάγκρεας.n",
+        "lemma": "πάγκρεας",
+        "pos": "n"
+      },
+      {
+        "name": "σπλήνας.n",
+        "lemma": "σπλήνας",
+        "pos": "n"
+      },
+      {
+        "name": "χοληδόχος κύστη.nmwe",
+        "lemma": "χοληδόχος κύστη",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ουροδόχος κύστη.nmwe",
+        "lemma": "ουροδόχος κύστη",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ουρητήρας.n",
+        "lemma": "ουρητήρας",
+        "pos": "n"
+      },
+      {
+        "name": "ουρήθρα.n",
+        "lemma": "ουρήθρα",
+        "pos": "n"
+      },
+      {
+        "name": "θυρεοειδής.n",
+        "lemma": "θυρεοειδής",
+        "pos": "n"
+      },
+      {
+        "name": "παραθυρεοειδής.n",
+        "lemma": "παραθυρεοειδής",
+        "pos": "n"
+      },
+      {
+        "name": "θύμος.n",
+        "lemma": "θύμος",
+        "pos": "n"
+      },
+      {
+        "name": "επινεφρίδιο.n",
+        "lemma": "επινεφρίδιο",
+        "pos": "n"
+      },
+      {
+        "name": "υπόφυση.n",
+        "lemma": "υπόφυση",
+        "pos": "n"
+      },
+      {
+        "name": "επίφυση.n",
+        "lemma": "επίφυση",
+        "pos": "n"
+      },
+      {
+        "name": "υποθάλαμος.n",
+        "lemma": "υποθάλαμος",
+        "pos": "n"
+      },
+      {
+        "name": "μήτρα.n",
+        "lemma": "μήτρα",
+        "pos": "n"
+      },
+      {
+        "name": "τράχηλος μήτρας.nmwe",
+        "lemma": "τράχηλος μήτρας",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ωοθήκη.n",
+        "lemma": "ωοθήκη",
+        "pos": "n"
+      },
+      {
+        "name": "σάλπιγγα.n",
+        "lemma": "σάλπιγγα",
+        "pos": "n"
+      },
+      {
+        "name": "κόλπος.n",
+        "lemma": "κόλπος",
+        "pos": "n"
+      },
+      {
+        "name": "όρχις.n",
+        "lemma": "όρχις",
+        "pos": "n"
+      },
+      {
+        "name": "επιδιδυμίδα.n",
+        "lemma": "επιδιδυμίδα",
+        "pos": "n"
+      },
+      {
+        "name": "προστάτης.n",
+        "lemma": "προστάτης",
+        "pos": "n"
+      },
+      {
+        "name": "σπερματοδόχος κύστη.nmwe",
+        "lemma": "σπερματοδόχος κύστη",
+        "pos": "nmwe"
+      },
+      {
+        "name": "σπερματικός πόρος.nmwe",
+        "lemma": "σπερματικός πόρος",
+        "pos": "nmwe"
+      },
+      {
+        "name": "πλακούντας.n",
+        "lemma": "πλακούντας",
+        "pos": "n"
+      },
+      {
+        "name": "μαστός.n",
+        "lemma": "μαστός",
+        "pos": "n"
+      },
+      {
+        "name": "αμυγδαλή.n",
+        "lemma": "αμυγδαλή",
+        "pos": "n"
+      },
+      {
+        "name": "λεμφαδένας.n",
+        "lemma": "λεμφαδένας",
+        "pos": "n"
+      },
+      {
+        "name": "μυελός των οστών.nmwe",
+        "lemma": "μυελός των οστών",
+        "pos": "nmwe"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Medical_condition",
+    "name": "Medical_condition",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/medical_condition",
+    "lexical_units": [
+      {
+        "name": "AIDS.n",
+        "lemma": "AIDS",
+        "pos": "n"
+      },
+      {
+        "name": "COVID-19.n",
+        "lemma": "COVID-19",
+        "pos": "n"
+      },
+      {
+        "name": "αγχώδης διαταραχή.nmwe",
+        "lemma": "αγχώδης διαταραχή",
+        "pos": "nmwe"
+      },
+      {
+        "name": "αδιαθεσία.n",
+        "lemma": "αδιαθεσία",
+        "pos": "n"
+      },
+      {
+        "name": "αθηροσκλήρωση.n",
+        "lemma": "αθηροσκλήρωση",
+        "pos": "n"
+      },
+      {
+        "name": "αιμορραγικό εγκεφαλικό επεισόδιο.nmwe",
+        "lemma": "αιμορραγικό εγκεφαλικό επεισόδιο",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ακμή.n",
+        "lemma": "ακμή",
+        "pos": "n"
+      },
+      {
+        "name": "ακρομεγαλία.n",
+        "lemma": "ακρομεγαλία",
+        "pos": "n"
+      },
+      {
+        "name": "αλλεργία.n",
+        "lemma": "αλλεργία",
+        "pos": "n"
+      },
+      {
+        "name": "αλλεργική ρινίτιδα.nmwe",
+        "lemma": "αλλεργική ρινίτιδα",
+        "pos": "nmwe"
+      },
+      {
+        "name": "αλωπεκία.n",
+        "lemma": "αλωπεκία",
+        "pos": "n"
+      },
+      {
+        "name": "αμνησία.n",
+        "lemma": "αμνησία",
+        "pos": "n"
+      },
+      {
+        "name": "αμυγδαλίτιδα.n",
+        "lemma": "αμυγδαλίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "αναιμία.n",
+        "lemma": "αναιμία",
+        "pos": "n"
+      },
+      {
+        "name": "αναπνευστική ανεπάρκεια.nmwe",
+        "lemma": "αναπνευστική ανεπάρκεια",
+        "pos": "nmwe"
+      },
+      {
+        "name": "αναπτύσσω.v",
+        "lemma": "αναπτύσσω",
+        "pos": "v"
+      },
+      {
+        "name": "αναφυλαξία.n",
+        "lemma": "αναφυλαξία",
+        "pos": "n"
+      },
+      {
+        "name": "ανεμοβλογιά.n",
+        "lemma": "ανεμοβλογιά",
+        "pos": "n"
+      },
+      {
+        "name": "άνοια.n",
+        "lemma": "άνοια",
+        "pos": "n"
+      },
+      {
+        "name": "ανορεξία.n",
+        "lemma": "ανορεξία",
+        "pos": "n"
+      },
+      {
+        "name": "απόστημα.n",
+        "lemma": "απόστημα",
+        "pos": "n"
+      },
+      {
+        "name": "αρθρίτιδα.n",
+        "lemma": "αρθρίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "αρρυθμία.n",
+        "lemma": "αρρυθμία",
+        "pos": "n"
+      },
+      {
+        "name": "αρρώστια.n",
+        "lemma": "αρρώστια",
+        "pos": "n"
+      },
+      {
+        "name": "αρτηριακή υπέρταση.nmwe",
+        "lemma": "αρτηριακή υπέρταση",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ασθένεια.n",
+        "lemma": "ασθένεια",
+        "pos": "n"
+      },
+      {
+        "name": "ασθενώ.v",
+        "lemma": "ασθενώ",
+        "pos": "v"
+      },
+      {
+        "name": "άσθμα.n",
+        "lemma": "άσθμα",
+        "pos": "n"
+      },
+      {
+        "name": "αστιγματισμός.n",
+        "lemma": "αστιγματισμός",
+        "pos": "n"
+      },
+      {
+        "name": "ασφυξία.n",
+        "lemma": "ασφυξία",
+        "pos": "n"
+      },
+      {
+        "name": "ατοπική δερματίτιδα.nmwe",
+        "lemma": "ατοπική δερματίτιδα",
+        "pos": "nmwe"
+      },
+      {
+        "name": "αϋπνία.n",
+        "lemma": "αϋπνία",
+        "pos": "n"
+      },
+      {
+        "name": "βακτηριακή μηνιγγίτιδα.nmwe",
+        "lemma": "βακτηριακή μηνιγγίτιδα",
+        "pos": "nmwe"
+      },
+      {
+        "name": "βρογχίτιδα.n",
+        "lemma": "βρογχίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "γαστρεντερίτιδα.n",
+        "lemma": "γαστρεντερίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "γαστρίτιδα.n",
+        "lemma": "γαστρίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "γαστροοισοφαγική παλινδρόμηση.nmwe",
+        "lemma": "γαστροοισοφαγική παλινδρόμηση",
+        "pos": "nmwe"
+      },
+      {
+        "name": "γενικευμένη αγχώδης διαταραχή.nmwe",
+        "lemma": "γενικευμένη αγχώδης διαταραχή",
+        "pos": "nmwe"
+      },
+      {
+        "name": "γλαύκωμα.n",
+        "lemma": "γλαύκωμα",
+        "pos": "n"
+      },
+      {
+        "name": "γονόρροια.n",
+        "lemma": "γονόρροια",
+        "pos": "n"
+      },
+      {
+        "name": "γρίπη.n",
+        "lemma": "γρίπη",
+        "pos": "n"
+      },
+      {
+        "name": "δερματίτιδα.n",
+        "lemma": "δερματίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "διαβήτης.n",
+        "lemma": "διαβήτης",
+        "pos": "n"
+      },
+      {
+        "name": "διαβητική αμφιβληστροειδοπάθεια.nmwe",
+        "lemma": "διαβητική αμφιβληστροειδοπάθεια",
+        "pos": "nmwe"
+      },
+      {
+        "name": "διαβητική νευροπάθεια.nmwe",
+        "lemma": "διαβητική νευροπάθεια",
+        "pos": "nmwe"
+      },
+      {
+        "name": "διάρροια.n",
+        "lemma": "διάρροια",
+        "pos": "n"
+      },
+      {
+        "name": "διαταραχή μετατραυματικού στρες.nmwe",
+        "lemma": "διαταραχή μετατραυματικού στρες",
+        "pos": "nmwe"
+      },
+      {
+        "name": "διαταραχή πανικού.nmwe",
+        "lemma": "διαταραχή πανικού",
+        "pos": "nmwe"
+      },
+      {
+        "name": "διαταραχή.n",
+        "lemma": "διαταραχή",
+        "pos": "n"
+      },
+      {
+        "name": "διατροφική διαταραχή.nmwe",
+        "lemma": "διατροφική διαταραχή",
+        "pos": "nmwe"
+      },
+      {
+        "name": "διπολική διαταραχή.nmwe",
+        "lemma": "διπολική διαταραχή",
+        "pos": "nmwe"
+      },
+      {
+        "name": "διφθερίτιδα.n",
+        "lemma": "διφθερίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "δρεπανοκυτταρική αναιμία.nmwe",
+        "lemma": "δρεπανοκυτταρική αναιμία",
+        "pos": "nmwe"
+      },
+      {
+        "name": "δυσλιπιδαιμία.n",
+        "lemma": "δυσλιπιδαιμία",
+        "pos": "n"
+      },
+      {
+        "name": "δυσμηνόρροια.n",
+        "lemma": "δυσμηνόρροια",
+        "pos": "n"
+      },
+      {
+        "name": "εγκεφαλικό επεισόδιο.nmwe",
+        "lemma": "εγκεφαλικό επεισόδιο",
+        "pos": "nmwe"
+      },
+      {
+        "name": "εγκεφαλίτιδα.n",
+        "lemma": "εγκεφαλίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "έκζεμα.n",
+        "lemma": "έκζεμα",
+        "pos": "n"
+      },
+      {
+        "name": "εκκολπωμάτωση.n",
+        "lemma": "εκκολπωμάτωση",
+        "pos": "n"
+      },
+      {
+        "name": "έλκος.n",
+        "lemma": "έλκος",
+        "pos": "n"
+      },
+      {
+        "name": "ελκώδης κολίτιδα.nmwe",
+        "lemma": "ελκώδης κολίτιδα",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ελονοσία.n",
+        "lemma": "ελονοσία",
+        "pos": "n"
+      },
+      {
+        "name": "εμφανίζω.v",
+        "lemma": "εμφανίζω",
+        "pos": "v"
+      },
+      {
+        "name": "έμφραγμα του μυοκαρδίου.nmwe",
+        "lemma": "έμφραγμα του μυοκαρδίου",
+        "pos": "nmwe"
+      },
+      {
+        "name": "έμφραγμα.n",
+        "lemma": "έμφραγμα",
+        "pos": "n"
+      },
+      {
+        "name": "ενδομητρίωση.n",
+        "lemma": "ενδομητρίωση",
+        "pos": "n"
+      },
+      {
+        "name": "επιληψία.n",
+        "lemma": "επιληψία",
+        "pos": "n"
+      },
+      {
+        "name": "επιπεφυκίτιδα.n",
+        "lemma": "επιπεφυκίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "έρπης ζωστήρας.nmwe",
+        "lemma": "έρπης ζωστήρας",
+        "pos": "nmwe"
+      },
+      {
+        "name": "έρπης.n",
+        "lemma": "έρπης",
+        "pos": "n"
+      },
+      {
+        "name": "ερυθρά.n",
+        "lemma": "ερυθρά",
+        "pos": "n"
+      },
+      {
+        "name": "ημικρανία.n",
+        "lemma": "ημικρανία",
+        "pos": "n"
+      },
+      {
+        "name": "ηπατίτιδα.n",
+        "lemma": "ηπατίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "θρόμβωση.n",
+        "lemma": "θρόμβωση",
+        "pos": "n"
+      },
+      {
+        "name": "ιγμορίτιδα.n",
+        "lemma": "ιγμορίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "ιδεοψυχαναγκαστική διαταραχή.nmwe",
+        "lemma": "ιδεοψυχαναγκαστική διαταραχή",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ίκτερος.n",
+        "lemma": "ίκτερος",
+        "pos": "n"
+      },
+      {
+        "name": "ιλαρά.n",
+        "lemma": "ιλαρά",
+        "pos": "n"
+      },
+      {
+        "name": "ισχαιμικό εγκεφαλικό επεισόδιο.nmwe",
+        "lemma": "ισχαιμικό εγκεφαλικό επεισόδιο",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ισχιαλγία.n",
+        "lemma": "ισχιαλγία",
+        "pos": "n"
+      },
+      {
+        "name": "κακή θρέψη.nmwe",
+        "lemma": "κακή θρέψη",
+        "pos": "nmwe"
+      },
+      {
+        "name": "καντιντίαση.n",
+        "lemma": "καντιντίαση",
+        "pos": "n"
+      },
+      {
+        "name": "καρδιακή ανεπάρκεια.nmwe",
+        "lemma": "καρδιακή ανεπάρκεια",
+        "pos": "nmwe"
+      },
+      {
+        "name": "καρδιομυοπάθεια.n",
+        "lemma": "καρδιομυοπάθεια",
+        "pos": "n"
+      },
+      {
+        "name": "καρκίνος.n",
+        "lemma": "καρκίνος",
+        "pos": "n"
+      },
+      {
+        "name": "κατάθλιψη μετά τον τοκετό.nmwe",
+        "lemma": "κατάθλιψη μετά τον τοκετό",
+        "pos": "nmwe"
+      },
+      {
+        "name": "κατάθλιψη.n",
+        "lemma": "κατάθλιψη",
+        "pos": "n"
+      },
+      {
+        "name": "καταπληξία.n",
+        "lemma": "καταπληξία",
+        "pos": "n"
+      },
+      {
+        "name": "καταρράκτης.n",
+        "lemma": "καταρράκτης",
+        "pos": "n"
+      },
+      {
+        "name": "κατάσταση.n",
+        "lemma": "κατάσταση",
+        "pos": "n"
+      },
+      {
+        "name": "κήλη.n",
+        "lemma": "κήλη",
+        "pos": "n"
+      },
+      {
+        "name": "κίρρωση.n",
+        "lemma": "κίρρωση",
+        "pos": "n"
+      },
+      {
+        "name": "κνίδωση.n",
+        "lemma": "κνίδωση",
+        "pos": "n"
+      },
+      {
+        "name": "κοκκύτης.n",
+        "lemma": "κοκκύτης",
+        "pos": "n"
+      },
+      {
+        "name": "κολίτιδα.n",
+        "lemma": "κολίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "κολπική μαρμαρυγή.nmwe",
+        "lemma": "κολπική μαρμαρυγή",
+        "pos": "nmwe"
+      },
+      {
+        "name": "κρυολόγημα.n",
+        "lemma": "κρυολόγημα",
+        "pos": "n"
+      },
+      {
+        "name": "κρυπτοσποριδίωση.n",
+        "lemma": "κρυπτοσποριδίωση",
+        "pos": "n"
+      },
+      {
+        "name": "κυστίτιδα.n",
+        "lemma": "κυστίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "λαρυγγίτιδα.n",
+        "lemma": "λαρυγγίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "λέπρα.n",
+        "lemma": "λέπρα",
+        "pos": "n"
+      },
+      {
+        "name": "λεύκη.n",
+        "lemma": "λεύκη",
+        "pos": "n"
+      },
+      {
+        "name": "λευχαιμία.n",
+        "lemma": "λευχαιμία",
+        "pos": "n"
+      },
+      {
+        "name": "λοίμωξη από HIV.nmwe",
+        "lemma": "λοίμωξη από HIV",
+        "pos": "nmwe"
+      },
+      {
+        "name": "λοίμωξη από HPV.nmwe",
+        "lemma": "λοίμωξη από HPV",
+        "pos": "nmwe"
+      },
+      {
+        "name": "λοίμωξη.n",
+        "lemma": "λοίμωξη",
+        "pos": "n"
+      },
+      {
+        "name": "μαγουλάδες.n",
+        "lemma": "μαγουλάδες",
+        "pos": "n"
+      },
+      {
+        "name": "μεσογειακή αναιμία.nmwe",
+        "lemma": "μεσογειακή αναιμία",
+        "pos": "nmwe"
+      },
+      {
+        "name": "μεταβολικό σύνδρομο.nmwe",
+        "lemma": "μεταβολικό σύνδρομο",
+        "pos": "nmwe"
+      },
+      {
+        "name": "μηνιγγίτιδα.n",
+        "lemma": "μηνιγγίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "μηνορραγία.n",
+        "lemma": "μηνορραγία",
+        "pos": "n"
+      },
+      {
+        "name": "μόλυνση.n",
+        "lemma": "μόλυνση",
+        "pos": "n"
+      },
+      {
+        "name": "μυκητίαση.n",
+        "lemma": "μυκητίαση",
+        "pos": "n"
+      },
+      {
+        "name": "μυωπία.n",
+        "lemma": "μυωπία",
+        "pos": "n"
+      },
+      {
+        "name": "νεόπλασμα.n",
+        "lemma": "νεόπλασμα",
+        "pos": "n"
+      },
+      {
+        "name": "νευρική ανορεξία.nmwe",
+        "lemma": "νευρική ανορεξία",
+        "pos": "nmwe"
+      },
+      {
+        "name": "νευροπάθεια.n",
+        "lemma": "νευροπάθεια",
+        "pos": "n"
+      },
+      {
+        "name": "νεφρική ανεπάρκεια.nmwe",
+        "lemma": "νεφρική ανεπάρκεια",
+        "pos": "nmwe"
+      },
+      {
+        "name": "νεφρολιθίαση.n",
+        "lemma": "νεφρολιθίαση",
+        "pos": "n"
+      },
+      {
+        "name": "νόσος Αλτσχάιμερ.nmwe",
+        "lemma": "νόσος Αλτσχάιμερ",
+        "pos": "nmwe"
+      },
+      {
+        "name": "νόσος Πάρκινσον.nmwe",
+        "lemma": "νόσος Πάρκινσον",
+        "pos": "nmwe"
+      },
+      {
+        "name": "νόσος του Crohn.nmwe",
+        "lemma": "νόσος του Crohn",
+        "pos": "nmwe"
+      },
+      {
+        "name": "νόσος του Χάνσεν.nmwe",
+        "lemma": "νόσος του Χάνσεν",
+        "pos": "nmwe"
+      },
+      {
+        "name": "νόσος.n",
+        "lemma": "νόσος",
+        "pos": "n"
+      },
+      {
+        "name": "νοσώ.v",
+        "lemma": "νοσώ",
+        "pos": "v"
+      },
+      {
+        "name": "όγκος.n",
+        "lemma": "όγκος",
+        "pos": "n"
+      },
+      {
+        "name": "ονυχομυκητίαση.n",
+        "lemma": "ονυχομυκητίαση",
+        "pos": "n"
+      },
+      {
+        "name": "οστεοαρθρίτιδα.n",
+        "lemma": "οστεοαρθρίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "οστεομυελίτιδα.n",
+        "lemma": "οστεομυελίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "οστεοπόρωση μετά την εμμηνόπαυση.nmwe",
+        "lemma": "οστεοπόρωση μετά την εμμηνόπαυση",
+        "pos": "nmwe"
+      },
+      {
+        "name": "οστεοπόρωση.n",
+        "lemma": "οστεοπόρωση",
+        "pos": "n"
+      },
+      {
+        "name": "ουρική αρθρίτιδα.nmwe",
+        "lemma": "ουρική αρθρίτιδα",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ουρολοίμωξη.n",
+        "lemma": "ουρολοίμωξη",
+        "pos": "n"
+      },
+      {
+        "name": "παγκρεατίτιδα.n",
+        "lemma": "παγκρεατίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "πάθηση.n",
+        "lemma": "πάθηση",
+        "pos": "n"
+      },
+      {
+        "name": "πανούκλα.n",
+        "lemma": "πανούκλα",
+        "pos": "n"
+      },
+      {
+        "name": "πανώλη.n",
+        "lemma": "πανώλη",
+        "pos": "n"
+      },
+      {
+        "name": "παρωτίτιδα.n",
+        "lemma": "παρωτίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "πάσχουσα.n",
+        "lemma": "πάσχουσα",
+        "pos": "n"
+      },
+      {
+        "name": "πάσχω.v",
+        "lemma": "πάσχω",
+        "pos": "v"
+      },
+      {
+        "name": "πάσχων.n",
+        "lemma": "πάσχων",
+        "pos": "n"
+      },
+      {
+        "name": "παχυσαρκία.n",
+        "lemma": "παχυσαρκία",
+        "pos": "n"
+      },
+      {
+        "name": "πεπτικό έλκος.nmwe",
+        "lemma": "πεπτικό έλκος",
+        "pos": "nmwe"
+      },
+      {
+        "name": "πληγή.n",
+        "lemma": "πληγή",
+        "pos": "n"
+      },
+      {
+        "name": "πνευμονία.n",
+        "lemma": "πνευμονία",
+        "pos": "n"
+      },
+      {
+        "name": "πνευμονική εμβολή.nmwe",
+        "lemma": "πνευμονική εμβολή",
+        "pos": "nmwe"
+      },
+      {
+        "name": "πνευμονική ίνωση.nmwe",
+        "lemma": "πνευμονική ίνωση",
+        "pos": "nmwe"
+      },
+      {
+        "name": "πολιομυελίτιδα.n",
+        "lemma": "πολιομυελίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "πολυνευροπάθεια.n",
+        "lemma": "πολυνευροπάθεια",
+        "pos": "n"
+      },
+      {
+        "name": "πυελονεφρίτιδα.n",
+        "lemma": "πυελονεφρίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "πυρέσσω.v",
+        "lemma": "πυρέσσω",
+        "pos": "v"
+      },
+      {
+        "name": "ρευματοειδής αρθρίτιδα.nmwe",
+        "lemma": "ρευματοειδής αρθρίτιδα",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ροδόχρους ακμή.nmwe",
+        "lemma": "ροδόχρους ακμή",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ροδόχρους νόσος.nmwe",
+        "lemma": "ροδόχρους νόσος",
+        "pos": "nmwe"
+      },
+      {
+        "name": "σακχαρώδης διαβήτης τύπου 1.nmwe",
+        "lemma": "σακχαρώδης διαβήτης τύπου 1",
+        "pos": "nmwe"
+      },
+      {
+        "name": "σακχαρώδης διαβήτης τύπου 2.nmwe",
+        "lemma": "σακχαρώδης διαβήτης τύπου 2",
+        "pos": "nmwe"
+      },
+      {
+        "name": "σακχαρώδης διαβήτης.nmwe",
+        "lemma": "σακχαρώδης διαβήτης",
+        "pos": "nmwe"
+      },
+      {
+        "name": "σηψαιμία.n",
+        "lemma": "σηψαιμία",
+        "pos": "n"
+      },
+      {
+        "name": "σήψη.n",
+        "lemma": "σήψη",
+        "pos": "n"
+      },
+      {
+        "name": "σιδηροπενική αναιμία.nmwe",
+        "lemma": "σιδηροπενική αναιμία",
+        "pos": "nmwe"
+      },
+      {
+        "name": "σκλήρυνση κατά πλάκας.nmwe",
+        "lemma": "σκλήρυνση κατά πλάκας",
+        "pos": "nmwe"
+      },
+      {
+        "name": "σκωληκοειδίτιδα.n",
+        "lemma": "σκωληκοειδίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "σοκ.n",
+        "lemma": "σοκ",
+        "pos": "n"
+      },
+      {
+        "name": "στένωση.n",
+        "lemma": "στένωση",
+        "pos": "n"
+      },
+      {
+        "name": "στεφανιαία νόσος.nmwe",
+        "lemma": "στεφανιαία νόσος",
+        "pos": "nmwe"
+      },
+      {
+        "name": "στρες.n",
+        "lemma": "στρες",
+        "pos": "n"
+      },
+      {
+        "name": "στρογγυλίωση.n",
+        "lemma": "στρογγυλίωση",
+        "pos": "n"
+      },
+      {
+        "name": "σύνδρομο επίκτητης ανοσοανεπάρκειας.nmwe",
+        "lemma": "σύνδρομο επίκτητης ανοσοανεπάρκειας",
+        "pos": "nmwe"
+      },
+      {
+        "name": "σύνδρομο ευερέθιστου εντέρου.nmwe",
+        "lemma": "σύνδρομο ευερέθιστου εντέρου",
+        "pos": "nmwe"
+      },
+      {
+        "name": "σύνδρομο πολυκυστικών ωοθηκών.nmwe",
+        "lemma": "σύνδρομο πολυκυστικών ωοθηκών",
+        "pos": "nmwe"
+      },
+      {
+        "name": "σύνδρομο.n",
+        "lemma": "σύνδρομο",
+        "pos": "n"
+      },
+      {
+        "name": "σύφιλη.n",
+        "lemma": "σύφιλη",
+        "pos": "n"
+      },
+      {
+        "name": "σχιζοφρένεια.n",
+        "lemma": "σχιζοφρένεια",
+        "pos": "n"
+      },
+      {
+        "name": "τέτανος.n",
+        "lemma": "τέτανος",
+        "pos": "n"
+      },
+      {
+        "name": "τοξοπλάσμωση.n",
+        "lemma": "τοξοπλάσμωση",
+        "pos": "n"
+      },
+      {
+        "name": "τραύμα.n",
+        "lemma": "τραύμα",
+        "pos": "n"
+      },
+      {
+        "name": "τροφική αλλεργία.nmwe",
+        "lemma": "τροφική αλλεργία",
+        "pos": "nmwe"
+      },
+      {
+        "name": "υγεία.n",
+        "lemma": "υγεία",
+        "pos": "n"
+      },
+      {
+        "name": "υπερθυρεοειδισμός.n",
+        "lemma": "υπερθυρεοειδισμός",
+        "pos": "n"
+      },
+      {
+        "name": "υπέρταση.n",
+        "lemma": "υπέρταση",
+        "pos": "n"
+      },
+      {
+        "name": "υπερχοληστερολαιμία.n",
+        "lemma": "υπερχοληστερολαιμία",
+        "pos": "n"
+      },
+      {
+        "name": "υπνική άπνοια.nmwe",
+        "lemma": "υπνική άπνοια",
+        "pos": "nmwe"
+      },
+      {
+        "name": "υπογλυκαιμία.n",
+        "lemma": "υπογλυκαιμία",
+        "pos": "n"
+      },
+      {
+        "name": "υπογονιμότητα.n",
+        "lemma": "υπογονιμότητα",
+        "pos": "n"
+      },
+      {
+        "name": "υποθρεψία.n",
+        "lemma": "υποθρεψία",
+        "pos": "n"
+      },
+      {
+        "name": "υποθυρεοειδισμός.n",
+        "lemma": "υποθυρεοειδισμός",
+        "pos": "n"
+      },
+      {
+        "name": "υποσιτισμός.n",
+        "lemma": "υποσιτισμός",
+        "pos": "n"
+      },
+      {
+        "name": "φαρυγγίτιδα.n",
+        "lemma": "φαρυγγίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "φλεβική ανεπάρκεια.nmwe",
+        "lemma": "φλεβική ανεπάρκεια",
+        "pos": "nmwe"
+      },
+      {
+        "name": "φοβία.n",
+        "lemma": "φοβία",
+        "pos": "n"
+      },
+      {
+        "name": "φυματίωση.n",
+        "lemma": "φυματίωση",
+        "pos": "n"
+      },
+      {
+        "name": "χλαμυδιακή λοίμωξη.nmwe",
+        "lemma": "χλαμυδιακή λοίμωξη",
+        "pos": "nmwe"
+      },
+      {
+        "name": "χολαγγειίτιδα.n",
+        "lemma": "χολαγγειίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "χολέρα.n",
+        "lemma": "χολέρα",
+        "pos": "n"
+      },
+      {
+        "name": "χολοκυστίτιδα.n",
+        "lemma": "χολοκυστίτιδα",
+        "pos": "n"
+      },
+      {
+        "name": "χρόνια αποφρακτική πνευμονοπάθεια.nmwe",
+        "lemma": "χρόνια αποφρακτική πνευμονοπάθεια",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ψυχογενής βουλιμία.nmwe",
+        "lemma": "ψυχογενής βουλιμία",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ψυχολογική πίεση.nmwe",
+        "lemma": "ψυχολογική πίεση",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ψωρίαση.n",
+        "lemma": "ψωρίαση",
+        "pos": "n"
+      },
+      {
+        "name": "ωτίτιδα.n",
+        "lemma": "ωτίτιδα",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Cause_harm",
+    "name": "Cause_harm",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/cause_harm",
+    "lexical_units": [
+      {
+        "name": "βαράω.v",
+        "lemma": "βαράω",
+        "pos": "v"
+      },
+      {
+        "name": "βαρώ.v",
+        "lemma": "βαρώ",
+        "pos": "v"
+      },
+      {
+        "name": "βλάπτω.v",
+        "lemma": "βλάπτω",
+        "pos": "v"
+      },
+      {
+        "name": "γρονθοκοπάω.v",
+        "lemma": "γρονθοκοπάω",
+        "pos": "v"
+      },
+      {
+        "name": "δαγκώνω.v",
+        "lemma": "δαγκώνω",
+        "pos": "v"
+      },
+      {
+        "name": "διαμελίζω.v",
+        "lemma": "διαμελίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ζεματάω.v",
+        "lemma": "ζεματάω",
+        "pos": "v"
+      },
+      {
+        "name": "ζεματώ.v",
+        "lemma": "ζεματώ",
+        "pos": "v"
+      },
+      {
+        "name": "κακομεταχειρίζομαι.v",
+        "lemma": "κακομεταχειρίζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "καρφώνω.v",
+        "lemma": "καρφώνω",
+        "pos": "v"
+      },
+      {
+        "name": "κατακρεουργώ.v",
+        "lemma": "κατακρεουργώ",
+        "pos": "v"
+      },
+      {
+        "name": "καταμαχαιρώνω.v",
+        "lemma": "καταμαχαιρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "κατατρυπώ.v",
+        "lemma": "κατατρυπώ",
+        "pos": "v"
+      },
+      {
+        "name": "κλωτσάω.v",
+        "lemma": "κλωτσάω",
+        "pos": "v"
+      },
+      {
+        "name": "λακτίζω.v",
+        "lemma": "λακτίζω",
+        "pos": "v"
+      },
+      {
+        "name": "μαστιγώνω.v",
+        "lemma": "μαστιγώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ματώνω.v",
+        "lemma": "ματώνω",
+        "pos": "v"
+      },
+      {
+        "name": "μαχαιρώνω.v",
+        "lemma": "μαχαιρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "μολύνω.v",
+        "lemma": "μολύνω",
+        "pos": "v"
+      },
+      {
+        "name": "μωλωπίζω.v",
+        "lemma": "μωλωπίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ναρκώνω.v",
+        "lemma": "ναρκώνω",
+        "pos": "v"
+      },
+      {
+        "name": "ξεκοιλιάζω.v",
+        "lemma": "ξεκοιλιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "ξεσκίζω.v",
+        "lemma": "ξεσκίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ξυλοκοπώ.v",
+        "lemma": "ξυλοκοπώ",
+        "pos": "v"
+      },
+      {
+        "name": "ξυλοφορτώνω.v",
+        "lemma": "ξυλοφορτώνω",
+        "pos": "v"
+      },
+      {
+        "name": "παλουκώνω.v",
+        "lemma": "παλουκώνω",
+        "pos": "v"
+      },
+      {
+        "name": "παραμορφώνω.v",
+        "lemma": "παραμορφώνω",
+        "pos": "v"
+      },
+      {
+        "name": "πετροβολώ.v",
+        "lemma": "πετροβολώ",
+        "pos": "v"
+      },
+      {
+        "name": "πετσοκόβω.v",
+        "lemma": "πετσοκόβω",
+        "pos": "v"
+      },
+      {
+        "name": "πληγώνω.v",
+        "lemma": "πληγώνω",
+        "pos": "v"
+      },
+      {
+        "name": "πλήττω.v",
+        "lemma": "πλήττω",
+        "pos": "v"
+      },
+      {
+        "name": "πνίγω.v",
+        "lemma": "πνίγω",
+        "pos": "v"
+      },
+      {
+        "name": "ποδοπατώ.v",
+        "lemma": "ποδοπατώ",
+        "pos": "v"
+      },
+      {
+        "name": "προκαλώ ασφυξία.v",
+        "lemma": "προκαλώ ασφυξία",
+        "pos": "v"
+      },
+      {
+        "name": "προκαλώ έγκαυμα.v",
+        "lemma": "προκαλώ έγκαυμα",
+        "pos": "v"
+      },
+      {
+        "name": "πυροβολώ.v",
+        "lemma": "πυροβολώ",
+        "pos": "v"
+      },
+      {
+        "name": "ραβδίζω.v",
+        "lemma": "ραβδίζω",
+        "pos": "v"
+      },
+      {
+        "name": "ραπίζω.v",
+        "lemma": "ραπίζω",
+        "pos": "v"
+      },
+      {
+        "name": "σακατεύω.v",
+        "lemma": "σακατεύω",
+        "pos": "v"
+      },
+      {
+        "name": "σπάζω.v",
+        "lemma": "σπάζω",
+        "pos": "v"
+      },
+      {
+        "name": "σπάω.v",
+        "lemma": "σπάω",
+        "pos": "v"
+      },
+      {
+        "name": "στραγγαλίζω.v",
+        "lemma": "στραγγαλίζω",
+        "pos": "v"
+      },
+      {
+        "name": "στρίβω.v",
+        "lemma": "στρίβω",
+        "pos": "v"
+      },
+      {
+        "name": "συνθλίβω.v",
+        "lemma": "συνθλίβω",
+        "pos": "v"
+      },
+      {
+        "name": "συντρίβω.v",
+        "lemma": "συντρίβω",
+        "pos": "v"
+      },
+      {
+        "name": "σφαλιαρίζω.v",
+        "lemma": "σφαλιαρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "τραυματίζω.v",
+        "lemma": "τραυματίζω",
+        "pos": "v"
+      },
+      {
+        "name": "τρυπάω.v",
+        "lemma": "τρυπάω",
+        "pos": "v"
+      },
+      {
+        "name": "τρυπώ.v",
+        "lemma": "τρυπώ",
+        "pos": "v"
+      },
+      {
+        "name": "τσιμπώ.v",
+        "lemma": "τσιμπώ",
+        "pos": "v"
+      },
+      {
+        "name": "χαράζω.v",
+        "lemma": "χαράζω",
+        "pos": "v"
+      },
+      {
+        "name": "χαρακώνω.v",
+        "lemma": "χαρακώνω",
+        "pos": "v"
+      },
+      {
+        "name": "χαστουκίζω.v",
+        "lemma": "χαστουκίζω",
+        "pos": "v"
+      },
+      {
+        "name": "χτυπάω.v",
+        "lemma": "χτυπάω",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Killing",
+    "name": "Killing",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/killing",
+    "lexical_units": [
+      {
+        "name": "ανθρωποκτονία από αμέλεια.nmwe",
+        "lemma": "ανθρωποκτονία από αμέλεια",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ανθρωποκτονία από πρόθεση.nmwe",
+        "lemma": "ανθρωποκτονία από πρόθεση",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ανθρωποκτονία.n",
+        "lemma": "ανθρωποκτονία",
+        "pos": "n"
+      },
+      {
+        "name": "αποκεφαλίζω.v",
+        "lemma": "αποκεφαλίζω",
+        "pos": "v"
+      },
+      {
+        "name": "αποκεφαλισμός.n",
+        "lemma": "αποκεφαλισμός",
+        "pos": "n"
+      },
+      {
+        "name": "αφανίζω.v",
+        "lemma": "αφανίζω",
+        "pos": "v"
+      },
+      {
+        "name": "αφανισμός.n",
+        "lemma": "αφανισμός",
+        "pos": "n"
+      },
+      {
+        "name": "γενοκτονία.n",
+        "lemma": "γενοκτονία",
+        "pos": "n"
+      },
+      {
+        "name": "γυναικοκτονία.n",
+        "lemma": "γυναικοκτονία",
+        "pos": "n"
+      },
+      {
+        "name": "γυναικοκτόνος.n",
+        "lemma": "γυναικοκτόνος",
+        "pos": "n"
+      },
+      {
+        "name": "δηλητηριάζω.v",
+        "lemma": "δηλητηριάζω",
+        "pos": "v"
+      },
+      {
+        "name": "δηλητηρίαση.n",
+        "lemma": "δηλητηρίαση",
+        "pos": "n"
+      },
+      {
+        "name": "δολοφονία.n",
+        "lemma": "δολοφονία",
+        "pos": "n"
+      },
+      {
+        "name": "δολοφόνος.n",
+        "lemma": "δολοφόνος",
+        "pos": "n"
+      },
+      {
+        "name": "δολοφονώ.v",
+        "lemma": "δολοφονώ",
+        "pos": "v"
+      },
+      {
+        "name": "εκτέλεση.n",
+        "lemma": "εκτέλεση",
+        "pos": "n"
+      },
+      {
+        "name": "εκτελεστής.n",
+        "lemma": "εκτελεστής",
+        "pos": "n"
+      },
+      {
+        "name": "εκτελέστρια.n",
+        "lemma": "εκτελέστρια",
+        "pos": "n"
+      },
+      {
+        "name": "εκτελώ.v",
+        "lemma": "εκτελώ",
+        "pos": "v"
+      },
+      {
+        "name": "εξολοθρευτής.n",
+        "lemma": "εξολοθρευτής",
+        "pos": "n"
+      },
+      {
+        "name": "εξολοθρεύτρια.n",
+        "lemma": "εξολοθρεύτρια",
+        "pos": "n"
+      },
+      {
+        "name": "εξολοθρεύω.v",
+        "lemma": "εξολοθρεύω",
+        "pos": "v"
+      },
+      {
+        "name": "εξοντώνω.v",
+        "lemma": "εξοντώνω",
+        "pos": "v"
+      },
+      {
+        "name": "εξόντωση.n",
+        "lemma": "εξόντωση",
+        "pos": "n"
+      },
+      {
+        "name": "θανατώνω.v",
+        "lemma": "θανατώνω",
+        "pos": "v"
+      },
+      {
+        "name": "θανάτωση.n",
+        "lemma": "θανάτωση",
+        "pos": "n"
+      },
+      {
+        "name": "κατακρεουργώ.v",
+        "lemma": "κατακρεουργώ",
+        "pos": "v"
+      },
+      {
+        "name": "μαζική δολοφονία.nmwe",
+        "lemma": "μαζική δολοφονία",
+        "pos": "nmwe"
+      },
+      {
+        "name": "μαζική εξόντωση.nmwe",
+        "lemma": "μαζική εξόντωση",
+        "pos": "nmwe"
+      },
+      {
+        "name": "πνιγμός.n",
+        "lemma": "πνιγμός",
+        "pos": "n"
+      },
+      {
+        "name": "πνίγω.v",
+        "lemma": "πνίγω",
+        "pos": "v"
+      },
+      {
+        "name": "σκοτώνω.v",
+        "lemma": "σκοτώνω",
+        "pos": "v"
+      },
+      {
+        "name": "στραγγαλίζω.v",
+        "lemma": "στραγγαλίζω",
+        "pos": "v"
+      },
+      {
+        "name": "στραγγαλισμός.n",
+        "lemma": "στραγγαλισμός",
+        "pos": "n"
+      },
+      {
+        "name": "σφαγέας.n",
+        "lemma": "σφαγέας",
+        "pos": "n"
+      },
+      {
+        "name": "σφαγή.n",
+        "lemma": "σφαγή",
+        "pos": "n"
+      },
+      {
+        "name": "σφαγιάζω.v",
+        "lemma": "σφαγιάζω",
+        "pos": "v"
+      },
+      {
+        "name": "σφάζω.v",
+        "lemma": "σφάζω",
+        "pos": "v"
+      },
+      {
+        "name": "φονεύω.v",
+        "lemma": "φονεύω",
+        "pos": "v"
+      },
+      {
+        "name": "φονιάς.n",
+        "lemma": "φονιάς",
+        "pos": "n"
+      },
+      {
+        "name": "φόνισσα.n",
+        "lemma": "φόνισσα",
+        "pos": "n"
+      },
+      {
+        "name": "φόνος.n",
+        "lemma": "φόνος",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Emotion_directed",
+    "name": "Emotion_directed",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/emotion_directed",
+    "lexical_units": [
+      {
+        "name": "αγάπη.n",
+        "lemma": "αγάπη",
+        "pos": "n"
+      },
+      {
+        "name": "αγαπώ.v",
+        "lemma": "αγαπώ",
+        "pos": "v"
+      },
+      {
+        "name": "αντιπάθεια.n",
+        "lemma": "αντιπάθεια",
+        "pos": "n"
+      },
+      {
+        "name": "αντιπαθώ.v",
+        "lemma": "αντιπαθώ",
+        "pos": "v"
+      },
+      {
+        "name": "απεχθάνομαι.v",
+        "lemma": "απεχθάνομαι",
+        "pos": "v"
+      },
+      {
+        "name": "απέχθεια.n",
+        "lemma": "απέχθεια",
+        "pos": "n"
+      },
+      {
+        "name": "αποθαυμάζω.v",
+        "lemma": "αποθαυμάζω",
+        "pos": "v"
+      },
+      {
+        "name": "απολαμβάνω.v",
+        "lemma": "απολαμβάνω",
+        "pos": "v"
+      },
+      {
+        "name": "απόλαυση.n",
+        "lemma": "απόλαυση",
+        "pos": "n"
+      },
+      {
+        "name": "αποστρέφομαι.v",
+        "lemma": "αποστρέφομαι",
+        "pos": "v"
+      },
+      {
+        "name": "αποστροφή.n",
+        "lemma": "αποστροφή",
+        "pos": "n"
+      },
+      {
+        "name": "αρέσκομαι.v",
+        "lemma": "αρέσκομαι",
+        "pos": "v"
+      },
+      {
+        "name": "αυτοθαυμάζομαι.v",
+        "lemma": "αυτοθαυμάζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "βαρεμάρα.n",
+        "lemma": "βαρεμάρα",
+        "pos": "n"
+      },
+      {
+        "name": "βαριέμαι.v",
+        "lemma": "βαριέμαι",
+        "pos": "v"
+      },
+      {
+        "name": "γουστάρω.v",
+        "lemma": "γουστάρω",
+        "pos": "v"
+      },
+      {
+        "name": "εκτίμηση.n",
+        "lemma": "εκτίμηση",
+        "pos": "n"
+      },
+      {
+        "name": "εκτιμώ.v",
+        "lemma": "εκτιμώ",
+        "pos": "v"
+      },
+      {
+        "name": "εμπιστεύομαι.v",
+        "lemma": "εμπιστεύομαι",
+        "pos": "v"
+      },
+      {
+        "name": "εμπιστοσύνη.n",
+        "lemma": "εμπιστοσύνη",
+        "pos": "n"
+      },
+      {
+        "name": "έρωτας.n",
+        "lemma": "έρωτας",
+        "pos": "n"
+      },
+      {
+        "name": "ερωτεύομαι.v",
+        "lemma": "ερωτεύομαι",
+        "pos": "v"
+      },
+      {
+        "name": "ευγνωμονώ.v",
+        "lemma": "ευγνωμονώ",
+        "pos": "v"
+      },
+      {
+        "name": "ευγνωμοσύνη.n",
+        "lemma": "ευγνωμοσύνη",
+        "pos": "n"
+      },
+      {
+        "name": "ευσπλαχνία.n",
+        "lemma": "ευσπλαχνία",
+        "pos": "n"
+      },
+      {
+        "name": "ευσπλαχνίζομαι.v",
+        "lemma": "ευσπλαχνίζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "ευχαριστία.n",
+        "lemma": "ευχαριστία",
+        "pos": "n"
+      },
+      {
+        "name": "ευχαριστώ.v",
+        "lemma": "ευχαριστώ",
+        "pos": "v"
+      },
+      {
+        "name": "έχθρα.n",
+        "lemma": "έχθρα",
+        "pos": "n"
+      },
+      {
+        "name": "εχθρεύομαι.v",
+        "lemma": "εχθρεύομαι",
+        "pos": "v"
+      },
+      {
+        "name": "ζήλεια.n",
+        "lemma": "ζήλεια",
+        "pos": "n"
+      },
+      {
+        "name": "ζηλεύω.v",
+        "lemma": "ζηλεύω",
+        "pos": "v"
+      },
+      {
+        "name": "ηδονή.n",
+        "lemma": "ηδονή",
+        "pos": "n"
+      },
+      {
+        "name": "ηδονίζομαι.v",
+        "lemma": "ηδονίζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "θαυμάζω.v",
+        "lemma": "θαυμάζω",
+        "pos": "v"
+      },
+      {
+        "name": "θαυμασμός.n",
+        "lemma": "θαυμασμός",
+        "pos": "n"
+      },
+      {
+        "name": "κακία.n",
+        "lemma": "κακία",
+        "pos": "n"
+      },
+      {
+        "name": "κακίζω.v",
+        "lemma": "κακίζω",
+        "pos": "v"
+      },
+      {
+        "name": "καλοβλέπω.v",
+        "lemma": "καλοβλέπω",
+        "pos": "v"
+      },
+      {
+        "name": "καλοδέχομαι.v",
+        "lemma": "καλοδέχομαι",
+        "pos": "v"
+      },
+      {
+        "name": "καμάρι.n",
+        "lemma": "καμάρι",
+        "pos": "n"
+      },
+      {
+        "name": "καμαρώνω.v",
+        "lemma": "καμαρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "καταντρέπομαι.v",
+        "lemma": "καταντρέπομαι",
+        "pos": "v"
+      },
+      {
+        "name": "καταφρονώ.v",
+        "lemma": "καταφρονώ",
+        "pos": "v"
+      },
+      {
+        "name": "καταχαίρομαι.v",
+        "lemma": "καταχαίρομαι",
+        "pos": "v"
+      },
+      {
+        "name": "κρυφοκαμαρώνω.v",
+        "lemma": "κρυφοκαμαρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "λατρεία.n",
+        "lemma": "λατρεία",
+        "pos": "n"
+      },
+      {
+        "name": "λατρεύω.v",
+        "lemma": "λατρεύω",
+        "pos": "v"
+      },
+      {
+        "name": "λυπάμαι.v",
+        "lemma": "λυπάμαι",
+        "pos": "v"
+      },
+      {
+        "name": "λύπη.n",
+        "lemma": "λύπη",
+        "pos": "n"
+      },
+      {
+        "name": "μίσος.n",
+        "lemma": "μίσος",
+        "pos": "n"
+      },
+      {
+        "name": "μισώ.v",
+        "lemma": "μισώ",
+        "pos": "v"
+      },
+      {
+        "name": "μπουχτίζω.v",
+        "lemma": "μπουχτίζω",
+        "pos": "v"
+      },
+      {
+        "name": "νοιάζομαι.v",
+        "lemma": "νοιάζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "νοσταλγία.n",
+        "lemma": "νοσταλγία",
+        "pos": "n"
+      },
+      {
+        "name": "νοσταλγώ.v",
+        "lemma": "νοσταλγώ",
+        "pos": "v"
+      },
+      {
+        "name": "ντρέπομαι.v",
+        "lemma": "ντρέπομαι",
+        "pos": "v"
+      },
+      {
+        "name": "ντροπή.n",
+        "lemma": "ντροπή",
+        "pos": "n"
+      },
+      {
+        "name": "οικτίρω.v",
+        "lemma": "οικτίρω",
+        "pos": "v"
+      },
+      {
+        "name": "πανηγυρίζω.v",
+        "lemma": "πανηγυρίζω",
+        "pos": "v"
+      },
+      {
+        "name": "πενθώ.v",
+        "lemma": "πενθώ",
+        "pos": "v"
+      },
+      {
+        "name": "περιφρόνηση.n",
+        "lemma": "περιφρόνηση",
+        "pos": "n"
+      },
+      {
+        "name": "περιφρονώ.v",
+        "lemma": "περιφρονώ",
+        "pos": "v"
+      },
+      {
+        "name": "πόθος.n",
+        "lemma": "πόθος",
+        "pos": "n"
+      },
+      {
+        "name": "ποθώ.v",
+        "lemma": "ποθώ",
+        "pos": "v"
+      },
+      {
+        "name": "πολυαγαπώ.v",
+        "lemma": "πολυαγαπώ",
+        "pos": "v"
+      },
+      {
+        "name": "πονάω.v",
+        "lemma": "πονάω",
+        "pos": "v"
+      },
+      {
+        "name": "πόνος.n",
+        "lemma": "πόνος",
+        "pos": "n"
+      },
+      {
+        "name": "σεβασμός.n",
+        "lemma": "σεβασμός",
+        "pos": "n"
+      },
+      {
+        "name": "σέβομαι.v",
+        "lemma": "σέβομαι",
+        "pos": "v"
+      },
+      {
+        "name": "σιχαίνομαι.v",
+        "lemma": "σιχαίνομαι",
+        "pos": "v"
+      },
+      {
+        "name": "σπλαχνίζομαι.v",
+        "lemma": "σπλαχνίζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "συμμερίζομαι.v",
+        "lemma": "συμμερίζομαι",
+        "pos": "v"
+      },
+      {
+        "name": "συμπάθεια.n",
+        "lemma": "συμπάθεια",
+        "pos": "n"
+      },
+      {
+        "name": "συμπαθώ.v",
+        "lemma": "συμπαθώ",
+        "pos": "v"
+      },
+      {
+        "name": "συμπόνια.n",
+        "lemma": "συμπόνια",
+        "pos": "n"
+      },
+      {
+        "name": "συμπονώ.v",
+        "lemma": "συμπονώ",
+        "pos": "v"
+      },
+      {
+        "name": "τρέμω.v",
+        "lemma": "τρέμω",
+        "pos": "v"
+      },
+      {
+        "name": "υπεραγαπώ.v",
+        "lemma": "υπεραγαπώ",
+        "pos": "v"
+      },
+      {
+        "name": "φθόνος.n",
+        "lemma": "φθόνος",
+        "pos": "n"
+      },
+      {
+        "name": "φθονώ.v",
+        "lemma": "φθονώ",
+        "pos": "v"
+      },
+      {
+        "name": "φοβάμαι.v",
+        "lemma": "φοβάμαι",
+        "pos": "v"
+      },
+      {
+        "name": "φόβος.n",
+        "lemma": "φόβος",
+        "pos": "n"
+      },
+      {
+        "name": "χαίρομαι.v",
+        "lemma": "χαίρομαι",
+        "pos": "v"
+      },
+      {
+        "name": "ψυχοπονώ.v",
+        "lemma": "ψυχοπονώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Commerce_buy",
+    "name": "Commerce_buy",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/commerce_buy",
+    "lexical_units": [
+      {
+        "name": "αγοράζω.v",
+        "lemma": "αγοράζω",
+        "pos": "v"
+      },
+      {
+        "name": "ψωνίζω.v",
+        "lemma": "ψωνίζω",
+        "pos": "v"
+      },
+      {
+        "name": "αγορά.n",
+        "lemma": "αγορά",
+        "pos": "n"
+      },
+      {
+        "name": "αγοραστής.n",
+        "lemma": "αγοραστής",
+        "pos": "n"
+      },
+      {
+        "name": "αγοράστρια.n",
+        "lemma": "αγοράστρια",
+        "pos": "n"
+      },
+      {
+        "name": "ψώνια.n",
+        "lemma": "ψώνια",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Commerce_sell",
+    "name": "Commerce_sell",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/commerce_sell",
+    "lexical_units": [
+      {
+        "name": "δημοπρασία.n",
+        "lemma": "δημοπρασία",
+        "pos": "n"
+      },
+      {
+        "name": "δημοπρατώ.v",
+        "lemma": "δημοπρατώ",
+        "pos": "v"
+      },
+      {
+        "name": "εκποίηση.n",
+        "lemma": "εκποίηση",
+        "pos": "n"
+      },
+      {
+        "name": "εκποιώ.v",
+        "lemma": "εκποιώ",
+        "pos": "v"
+      },
+      {
+        "name": "εμπορεύομαι.v",
+        "lemma": "εμπορεύομαι",
+        "pos": "v"
+      },
+      {
+        "name": "εμπορία.n",
+        "lemma": "εμπορία",
+        "pos": "n"
+      },
+      {
+        "name": "έμπορος.n",
+        "lemma": "έμπορος",
+        "pos": "n"
+      },
+      {
+        "name": "λιανεμπόριο.n",
+        "lemma": "λιανεμπόριο",
+        "pos": "n"
+      },
+      {
+        "name": "λιανέμπορος.n",
+        "lemma": "λιανέμπορος",
+        "pos": "n"
+      },
+      {
+        "name": "λιανική πώληση.nmwe",
+        "lemma": "λιανική πώληση",
+        "pos": "nmwe"
+      },
+      {
+        "name": "λιανοπωλητής.n",
+        "lemma": "λιανοπωλητής",
+        "pos": "n"
+      },
+      {
+        "name": "μεταπώληση.n",
+        "lemma": "μεταπώληση",
+        "pos": "n"
+      },
+      {
+        "name": "μεταπωλώ.v",
+        "lemma": "μεταπωλώ",
+        "pos": "v"
+      },
+      {
+        "name": "μοσχοπουλώ.v",
+        "lemma": "μοσχοπουλώ",
+        "pos": "v"
+      },
+      {
+        "name": "ξεπουλάω.v",
+        "lemma": "ξεπουλάω",
+        "pos": "v"
+      },
+      {
+        "name": "ξεπούλημα.n",
+        "lemma": "ξεπούλημα",
+        "pos": "n"
+      },
+      {
+        "name": "πουλάω.v",
+        "lemma": "πουλάω",
+        "pos": "v"
+      },
+      {
+        "name": "πούλημα.n",
+        "lemma": "πούλημα",
+        "pos": "n"
+      },
+      {
+        "name": "πώληση.n",
+        "lemma": "πώληση",
+        "pos": "n"
+      },
+      {
+        "name": "πωλητής.n",
+        "lemma": "πωλητής",
+        "pos": "n"
+      },
+      {
+        "name": "πωλήτρια.n",
+        "lemma": "πωλήτρια",
+        "pos": "n"
+      },
+      {
+        "name": "πωλώ.v",
+        "lemma": "πωλώ",
+        "pos": "v"
+      },
+      {
+        "name": "χονδρεμπόριο.n",
+        "lemma": "χονδρεμπόριο",
+        "pos": "n"
+      },
+      {
+        "name": "χονδρέμπορος.n",
+        "lemma": "χονδρέμπορος",
+        "pos": "n"
+      },
+      {
+        "name": "χονδρική πώληση.nmwe",
+        "lemma": "χονδρική πώληση",
+        "pos": "nmwe"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Commerce_pay",
+    "name": "Commerce_pay",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/commerce_pay",
+    "lexical_units": [
+      {
+        "name": "αποπληρωμή.n",
+        "lemma": "αποπληρωμή",
+        "pos": "n"
+      },
+      {
+        "name": "αποπληρώνω.v",
+        "lemma": "αποπληρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "εκταμίευση.n",
+        "lemma": "εκταμίευση",
+        "pos": "n"
+      },
+      {
+        "name": "εκταμιεύω.v",
+        "lemma": "εκταμιεύω",
+        "pos": "v"
+      },
+      {
+        "name": "εξόφληση.n",
+        "lemma": "εξόφληση",
+        "pos": "n"
+      },
+      {
+        "name": "εξοφλώ.v",
+        "lemma": "εξοφλώ",
+        "pos": "v"
+      },
+      {
+        "name": "εφάπαξ καταβολή.nmwe",
+        "lemma": "εφάπαξ καταβολή",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ηλεκτρονική πληρωμή.nmwe",
+        "lemma": "ηλεκτρονική πληρωμή",
+        "pos": "nmwe"
+      },
+      {
+        "name": "κακοπληρωτής.n",
+        "lemma": "κακοπληρωτής",
+        "pos": "n"
+      },
+      {
+        "name": "καλοπληρωτής.n",
+        "lemma": "καλοπληρωτής",
+        "pos": "n"
+      },
+      {
+        "name": "καταβάλλω.v",
+        "lemma": "καταβάλλω",
+        "pos": "v"
+      },
+      {
+        "name": "καταβολή.n",
+        "lemma": "καταβολή",
+        "pos": "n"
+      },
+      {
+        "name": "μερική εξόφληση.nmwe",
+        "lemma": "μερική εξόφληση",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ξεπληρώνω.v",
+        "lemma": "ξεπληρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "πληρωμή σε δόσεις.nmwe",
+        "lemma": "πληρωμή σε δόσεις",
+        "pos": "nmwe"
+      },
+      {
+        "name": "πληρωμή.n",
+        "lemma": "πληρωμή",
+        "pos": "n"
+      },
+      {
+        "name": "πληρώνω.v",
+        "lemma": "πληρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "προεξόφληση.n",
+        "lemma": "προεξόφληση",
+        "pos": "n"
+      },
+      {
+        "name": "προεξοφλώ.v",
+        "lemma": "προεξοφλώ",
+        "pos": "v"
+      },
+      {
+        "name": "προκαταβολή.n",
+        "lemma": "προκαταβολή",
+        "pos": "n"
+      },
+      {
+        "name": "προπληρωμή.n",
+        "lemma": "προπληρωμή",
+        "pos": "n"
+      },
+      {
+        "name": "προπληρώνω.v",
+        "lemma": "προπληρώνω",
+        "pos": "v"
+      },
+      {
+        "name": "τμηματική καταβολή.nmwe",
+        "lemma": "τμηματική καταβολή",
+        "pos": "nmwe"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Lending",
+    "name": "Lending",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/lending",
+    "lexical_units": [
+      {
+        "name": "δανείζω.v",
+        "lemma": "δανείζω",
+        "pos": "v"
+      },
+      {
+        "name": "δανειοδότης.n",
+        "lemma": "δανειοδότης",
+        "pos": "n"
+      },
+      {
+        "name": "δανειοδότηση.n",
+        "lemma": "δανειοδότηση",
+        "pos": "n"
+      },
+      {
+        "name": "δανειοδότρια.n",
+        "lemma": "δανειοδότρια",
+        "pos": "n"
+      },
+      {
+        "name": "δανειοδοτώ.v",
+        "lemma": "δανειοδοτώ",
+        "pos": "v"
+      },
+      {
+        "name": "δανεισμός.n",
+        "lemma": "δανεισμός",
+        "pos": "n"
+      },
+      {
+        "name": "δανειστής.n",
+        "lemma": "δανειστής",
+        "pos": "n"
+      },
+      {
+        "name": "δανείστρια.n",
+        "lemma": "δανείστρια",
+        "pos": "n"
+      },
+      {
+        "name": "δανειολήπτης.n",
+        "lemma": "δανειολήπτης",
+        "pos": "n"
+      },
+      {
+        "name": "δανειολήπτρια.n",
+        "lemma": "δανειολήπτρια",
+        "pos": "n"
+      },
+      {
+        "name": "παρέχω δάνειο.vmwe",
+        "lemma": "παρέχω δάνειο",
+        "pos": "vmwe"
+      },
+      {
+        "name": "παροχή δανείου.nmwe",
+        "lemma": "παροχή δανείου",
+        "pos": "nmwe"
+      },
+      {
+        "name": "χορήγηση δανείου.nmwe",
+        "lemma": "χορήγηση δανείου",
+        "pos": "nmwe"
+      },
+      {
+        "name": "χορηγώ δάνειο.vmwe",
+        "lemma": "χορηγώ δάνειο",
+        "pos": "vmwe"
+      },
+      {
+        "name": "δανεικά κι αγύριστα.nmwe",
+        "lemma": "δανεικά κι αγύριστα",
+        "pos": "nmwe"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Funding",
+    "name": "Funding",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/funding",
+    "lexical_units": [
+      {
+        "name": "επενδύω.v",
+        "lemma": "επενδύω",
+        "pos": "v"
+      },
+      {
+        "name": "επένδυση.n",
+        "lemma": "επένδυση",
+        "pos": "n"
+      },
+      {
+        "name": "επενδυτής.n",
+        "lemma": "επενδυτής",
+        "pos": "n"
+      },
+      {
+        "name": "επιδότηση.n",
+        "lemma": "επιδότηση",
+        "pos": "n"
+      },
+      {
+        "name": "επιδοτώ.v",
+        "lemma": "επιδοτώ",
+        "pos": "v"
+      },
+      {
+        "name": "επιχορήγηση.n",
+        "lemma": "επιχορήγηση",
+        "pos": "n"
+      },
+      {
+        "name": "επιχορηγώ.v",
+        "lemma": "επιχορηγώ",
+        "pos": "v"
+      },
+      {
+        "name": "μη επιστρεπτέα ενίσχυση.nmwe",
+        "lemma": "μη επιστρεπτέα ενίσχυση",
+        "pos": "nmwe"
+      },
+      {
+        "name": "σπονσοράρω.v",
+        "lemma": "σπονσοράρω",
+        "pos": "v"
+      },
+      {
+        "name": "σπόνσορας.n",
+        "lemma": "σπόνσορας",
+        "pos": "n"
+      },
+      {
+        "name": "συγχρηματοδότηση.n",
+        "lemma": "συγχρηματοδότηση",
+        "pos": "n"
+      },
+      {
+        "name": "συγχρηματοδοτώ.v",
+        "lemma": "συγχρηματοδοτώ",
+        "pos": "v"
+      },
+      {
+        "name": "συνεισφέρω.v",
+        "lemma": "συνεισφέρω",
+        "pos": "v"
+      },
+      {
+        "name": "υποχρηματοδότηση.n",
+        "lemma": "υποχρηματοδότηση",
+        "pos": "n"
+      },
+      {
+        "name": "υποχρηματοδοτώ.v",
+        "lemma": "υποχρηματοδοτώ",
+        "pos": "v"
+      },
+      {
+        "name": "χορηγία.n",
+        "lemma": "χορηγία",
+        "pos": "n"
+      },
+      {
+        "name": "χορηγός.n",
+        "lemma": "χορηγός",
+        "pos": "n"
+      },
+      {
+        "name": "χορηγώ.v",
+        "lemma": "χορηγώ",
+        "pos": "v"
+      },
+      {
+        "name": "χρηματοδότηση.n",
+        "lemma": "χρηματοδότηση",
+        "pos": "n"
+      },
+      {
+        "name": "χρηματοδοτικό σχήμα.nmwe",
+        "lemma": "χρηματοδοτικό σχήμα",
+        "pos": "nmwe"
+      },
+      {
+        "name": "χρηματοδότρια.n",
+        "lemma": "χρηματοδότρια",
+        "pos": "n"
+      },
+      {
+        "name": "χρηματοδοτώ.v",
+        "lemma": "χρηματοδοτώ",
+        "pos": "v"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Law",
+    "name": "Law",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/law",
+    "lexical_units": [
+      {
+        "name": "δίκαιο.n",
+        "lemma": "δίκαιο",
+        "pos": "n"
+      },
+      {
+        "name": "νόμος.n",
+        "lemma": "νόμος",
+        "pos": "n"
+      },
+      {
+        "name": "νομοθεσία.n",
+        "lemma": "νομοθεσία",
+        "pos": "n"
+      },
+      {
+        "name": "νομοθέτημα.n",
+        "lemma": "νομοθέτημα",
+        "pos": "n"
+      },
+      {
+        "name": "κανονισμός.n",
+        "lemma": "κανονισμός",
+        "pos": "n"
+      },
+      {
+        "name": "κανόνας δικαίου.nmwe",
+        "lemma": "κανόνας δικαίου",
+        "pos": "nmwe"
+      },
+      {
+        "name": "έννομη τάξη.nmwe",
+        "lemma": "έννομη τάξη",
+        "pos": "nmwe"
+      },
+      {
+        "name": "νομικό πλαίσιο.nmwe",
+        "lemma": "νομικό πλαίσιο",
+        "pos": "nmwe"
+      },
+      {
+        "name": "νομοθετικό πλαίσιο.nmwe",
+        "lemma": "νομοθετικό πλαίσιο",
+        "pos": "nmwe"
+      },
+      {
+        "name": "άγραφος νόμος.nmwe",
+        "lemma": "άγραφος νόμος",
+        "pos": "nmwe"
+      },
+      {
+        "name": "κανονιστική πράξη.nmwe",
+        "lemma": "κανονιστική πράξη",
+        "pos": "nmwe"
+      },
+      {
+        "name": "κανονιστική διοικητική πράξη.nmwe",
+        "lemma": "κανονιστική διοικητική πράξη",
+        "pos": "nmwe"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Jurisdiction",
+    "name": "Jurisdiction",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/jurisdiction",
+    "lexical_units": [
+      {
+        "name": "αρμοδιότητα.n",
+        "lemma": "αρμοδιότητα",
+        "pos": "n"
+      },
+      {
+        "name": "αρμοδίως.adv",
+        "lemma": "αρμοδίως",
+        "pos": "adv"
+      },
+      {
+        "name": "αστική δικαιοδοσία.nmwe",
+        "lemma": "αστική δικαιοδοσία",
+        "pos": "nmwe"
+      },
+      {
+        "name": "διεθνής δικαιοδοσία.nmwe",
+        "lemma": "διεθνής δικαιοδοσία",
+        "pos": "nmwe"
+      },
+      {
+        "name": "δικαιοδοσία.n",
+        "lemma": "δικαιοδοσία",
+        "pos": "n"
+      },
+      {
+        "name": "δικαστική δικαιοδοσία.nmwe",
+        "lemma": "δικαστική δικαιοδοσία",
+        "pos": "nmwe"
+      },
+      {
+        "name": "διοικητική δικαιοδοσία.nmwe",
+        "lemma": "διοικητική δικαιοδοσία",
+        "pos": "nmwe"
+      },
+      {
+        "name": "καθ' ύλην αρμόδιος.nmwe",
+        "lemma": "καθ' ύλην αρμόδιος",
+        "pos": "nmwe"
+      },
+      {
+        "name": "κατά τόπον αρμοδιότητα.nmwe",
+        "lemma": "κατά τόπον αρμοδιότητα",
+        "pos": "nmwe"
+      },
+      {
+        "name": "ποινική δικαιοδοσία.nmwe",
+        "lemma": "ποινική δικαιοδοσία",
+        "pos": "nmwe"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Jury",
+    "name": "Jury",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/jury",
+    "lexical_units": [
+      {
+        "name": "ένορκος.n",
+        "lemma": "ένορκος",
+        "pos": "n"
+      },
+      {
+        "name": "σώμα ενόρκων.nmwe",
+        "lemma": "σώμα ενόρκων",
+        "pos": "nmwe"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Reward",
+    "name": "Reward",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/reward",
+    "lexical_units": [
+      {
+        "name": "ανταμείβω.v",
+        "lemma": "ανταμείβω",
+        "pos": "v"
+      },
+      {
+        "name": "επιβραβεύω.v",
+        "lemma": "επιβραβεύω",
+        "pos": "v"
+      },
+      {
+        "name": "βραβεύω.v",
+        "lemma": "βραβεύω",
+        "pos": "v"
+      },
+      {
+        "name": "παρασημοφορώ.v",
+        "lemma": "παρασημοφορώ",
+        "pos": "v"
+      },
+      {
+        "name": "ανταμοιβή.n",
+        "lemma": "ανταμοιβή",
+        "pos": "n"
+      },
+      {
+        "name": "επιβράβευση.n",
+        "lemma": "επιβράβευση",
+        "pos": "n"
+      },
+      {
+        "name": "βράβευση.n",
+        "lemma": "βράβευση",
+        "pos": "n"
+      },
+      {
+        "name": "βραβείο.n",
+        "lemma": "βραβείο",
+        "pos": "n"
+      },
+      {
+        "name": "έπαθλο.n",
+        "lemma": "έπαθλο",
+        "pos": "n"
+      },
+      {
+        "name": "παράσημο.n",
+        "lemma": "παράσημο",
+        "pos": "n"
+      },
+      {
+        "name": "μετάλλιο.n",
+        "lemma": "μετάλλιο",
+        "pos": "n"
+      },
+      {
+        "name": "τρόπαιο.n",
+        "lemma": "τρόπαιο",
+        "pos": "n"
+      },
+      {
+        "name": "κύπελλο.n",
+        "lemma": "κύπελλο",
+        "pos": "n"
+      },
+      {
+        "name": "πριμ.n",
+        "lemma": "πριμ",
+        "pos": "n"
+      },
+      {
+        "name": "μπόνους.n",
+        "lemma": "μπόνους",
+        "pos": "n"
+      },
+      {
+        "name": "νόμπελ.n",
+        "lemma": "νόμπελ",
+        "pos": "n"
+      },
+      {
+        "name": "νομπελίστας.n",
+        "lemma": "νομπελίστας",
+        "pos": "n"
+      },
+      {
+        "name": "νομπελίστα.n",
+        "lemma": "νομπελίστα",
+        "pos": "n"
+      },
+      {
+        "name": "νικητής.n",
+        "lemma": "νικητής",
+        "pos": "n"
+      },
+      {
+        "name": "νικήτρια.n",
+        "lemma": "νικήτρια",
+        "pos": "n"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  },
+  {
+    "id": "Punishment",
+    "name": "Punishment",
+    "definition": null,
+    "definition_status": "not_extracted",
+    "source_url": "https://sites.google.com/view/framenet-el/data/frame-index/punishment",
+    "lexical_units": [
+      {
+        "name": "τιμωρώ.v",
+        "lemma": "τιμωρώ",
+        "pos": "v"
+      },
+      {
+        "name": "κολάζω.v",
+        "lemma": "κολάζω",
+        "pos": "v"
+      },
+      {
+        "name": "τιμωρία.n",
+        "lemma": "τιμωρία",
+        "pos": "n"
+      },
+      {
+        "name": "ποινή.n",
+        "lemma": "ποινή",
+        "pos": "n"
+      },
+      {
+        "name": "κολασμός.n",
+        "lemma": "κολασμός",
+        "pos": "n"
+      },
+      {
+        "name": "επιβάλλω ποινή.vmwe",
+        "lemma": "επιβάλλω ποινή",
+        "pos": "vmwe"
+      },
+      {
+        "name": "επιβολή ποινής.nmwe",
+        "lemma": "επιβολή ποινής",
+        "pos": "nmwe"
+      }
+    ],
+    "frame_elements": [],
+    "frame_elements_status": "not_extracted",
+    "relations": [],
+    "relations_status": "not_extracted"
+  }
+]
