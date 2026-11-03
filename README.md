@@ -4,7 +4,7 @@ FrameNet-el is a frame-semantic lexical resource for Modern Greek. This reposito
 
 **Source:** https://sites.google.com/view/framenet-el/data/frame-index  
 **Extraction snapshot:** 2026-11-03  
-**Release tag proposed:** `v0.1.0-draft` (not yet officially assigned)
+
 
 ## Contents and coverage
 
