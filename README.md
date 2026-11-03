@@ -78,9 +78,12 @@ These aspects are planned for future releases.
 
 ## Contributors
 
-Voula Giouli, Aristotle University of Thessaloniki and Institute for Language & Speech Processing, ATHENA RC, Greece
+Voula Giouli, Aristotle University of Thessaloniki, Greece
+
 Vera Pitsilidou, National & Kapodistrian University of Athens, Greece
+
 Hephestion Christopoulos, Aristotle University of Thessaloniki, Greece
+
 
 ---
 
