@@ -1,4 +1,4 @@
-# FrameNet-el — lexical and frame-semantic data (draft release)
+# FrameNet-el — lexical and frame-semantic data (version 1.0)
 
 FrameNet-el is a developing frame-semantic lexical resource for Modern Greek. This repository is a **draft machine-readable export** from its public Google Sites frame index, not yet a complete FrameNet-style release.
 
