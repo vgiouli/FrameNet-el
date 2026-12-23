@@ -10,7 +10,7 @@ FrameNet-el is a frame-semantic lexical resource for Modern Greek. This reposito
 
 | Metric | Count | Meaning |
 |---|---:|---|
-| Frames with extracted LUs | 108 | Excludes `Copy of Frame`, an apparent template requiring editorial confirmation |
+| Frames with extracted LUs | 108 | 
 | LU–frame assignments | 1,479 | One lexical unit string linked to one frame |
 | Distinct LU strings | 1,342 | Not the number of distinct senses |
 | Mean assignments/frame | 13.69 | 1,479 / 108 |
