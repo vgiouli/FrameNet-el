@@ -36,7 +36,7 @@ The count of LU entries includes separate published records for homographic form
 | --- | --- | ---: |
 | `v` | Verb | 895 |
 | `n` | Noun | 708 |
-| `a` / `adj` | Adjective | 120 (108 + 12) |
+| `a` | Adjective | 120|
 | `nid` | Nominal idiom | 115 |
 | `lvc` | Light verb construction | 38 |
 | `vid` | Verbal idiom | 36 |
