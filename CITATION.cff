@@ -1,9 +1,13 @@
 cff-version: 1.2.0
-message: "If you use FrameNet-el, please cite the dataset release and the relevant publications listed in README.md."
-title: "FrameNet-el: Draft machine-readable lexical resource export"
+message: "If you use FrameNet-el, please cite this dataset snapshot and the relevant publications listed in README.md."
+title: "FrameNet-el: Frame-semantic lexical resource for Modern Greek"
 type: dataset
-version: 0.1.0-draft
-url: "https://sites.google.com/view/framenet-el/data/frame-index"
+authors:
+  - name: "FrameNet-el project"
+version: "0.2.0-draft"
+date-released: 2026-12-24
+url: "https://sites.google.com/view/framenet-el/home"
 license: CC-BY-4.0
-# Dataset creators and a permanent release identifier should be confirmed before publication.
-# See README.md for the three recommended scholarly references.
+# Project-level attribution and proposed version/date are provisional.
+# Confirm the official creator list and release metadata before publishing a tag.
+# No DOI is asserted.

@@ -1,109 +1,117 @@
-# FrameNet-el — lexical and frame-semantic data (version 0.2)
+# FrameNet-el
 
-FrameNet-el is a frame-semantic lexical resource for Modern Greek. This repository is a **draft machine-readable export** from its public Google Sites frame index, not yet a complete FrameNet-style release.
+FrameNet-el is a developing frame-semantic lexical resource for Modern Greek, inspired by Berkeley FrameNet and developed within the Global FrameNet initiative. It describes lexical units and the semantic frames they evoke, together with frame definitions, frame elements (semantic roles), frame relations and illustrative examples.
 
-**Source:** https://sites.google.com/view/framenet-el/data/frame-index  
-**Extraction snapshot:** 2026-11-03  
+The machine-readable data in this repository are an export of the publicly available FrameNet-el resource.
 
+- **Resource website:** [FrameNet-el](https://sites.google.com/view/framenet-el/home)
+- **Frame index:** [Frame Index](https://sites.google.com/view/framenet-el/data/frame-index)
+- **Lexical unit index:** [LU Index](https://sites.google.com/view/framenet-el/data/lu-index)
+- **Data snapshot:** 24 December 2026
+- **Proposed release tag:** `v0.2.0-draft` (subject to maintainer confirmation)
+- **License:** CC BY 4.0, subject to third-party rights and attribution
 
-## Contents and coverage
+## Coverage
 
-| Metric | Count | Meaning |
-|---|---:|---|
-| Frames with extracted LUs | 108 | 
-| LU–frame assignments | 1,479 | One lexical unit string linked to one frame |
-| Distinct LU strings | 1,342 | Not the number of distinct senses |
-| Mean assignments/frame | 13.69 | 1,479 / 108 |
-| Frame definitions | Not yet extracted | `null` denotes missing extraction, not absent definition |
-| Frame elements | Not yet extracted | Empty arrays denote pending extraction, **not zero FEs** |
-| Annotated corpus examples | Not supplied | Example in `examples/` is constructed and not part of the dataset |
+| Metric | Count |
+| --- | ---: |
+| Semantic frames | 155 |
+| Frame definitions | 155 |
+| Listed lexical unit (LU) entries | 1,933 |
+| Distinct normalised LU–frame pairs | 1,908 |
+| Distinct normalised lexical forms (lemma–type) | 1,731 |
+| Mean LU entries per frame | 12.47 |
+| Frame elements (FEs) | 1,400 |
+| Core FEs | 512 |
+| Non-core FEs (including 3 explicitly extra-thematic FEs) | 888 |
+| FEs with a published definition | 1,282 |
+| FEs without a supplied definition | 118 |
+| Explicitly marked candidate LU entries | 5 |
 
-**Important:** A lemma can evoke multiple frames. Do not deduplicate LU–frame assignments based on the LU string. LU IDs and sense IDs are not yet assigned.
+The count of LU entries includes separate published records for homographic forms in the same frame (e.g. distinct genders or senses). It is not a count of independently verified sense identifiers. Distinct-pair and form counts additionally treat spaces and underscores as equivalent, apply Unicode NFC and case folding, and treat `a` and `adj` as equivalent. Source forms and tags remain unchanged. Candidate entries are included in the counts and identified by a status field.
 
-## Files
+### Lexical units by part of speech and MWE type
 
-```text
-frameNet-el-release/
-├── README.md
-├── CITATION.cff
-├── LICENSE
-├── LICENSE-NOTICE.md
-├── data/
-│   ├── metadata.json
-│   ├── frames.json
-│   ├── lexical_units.json
-│   ├── frame_elements.json
-│   ├── annotations.jsonl
-│   ├── frame_status.csv
-│   └── lus_source.csv
-├── examples/
-│   └── annotation_example.json
-├── schemas/
-│   └── annotation.schema.json
-├── scripts/
-│   ├── enrich_from_site.py
-│   └── validate.py
-└── docs/
-    └── ANNOTATION_GUIDELINES.md
-```
+| Tag | Description | Entries |
+| --- | --- | ---: |
+| `v` | Verb | 895 |
+| `n` | Noun | 708 |
+| `a` / `adj` | Adjective | 120 (108 + 12) |
+| `nid` | Nominal idiom | 115 |
+| `lvc` | Light verb construction | 38 |
+| `vid` | Verbal idiom | 36 |
+| `adv` | Adverb | 18 |
+| `conjid` | Conjunction idiom | 2 |
+| `conj` | Conjunction | 1 |
+| **Total** | | **1,933** |
+
+The 191 explicitly categorised multiword entries (NID, LVC, VID and CONJID) constitute 9.88% of all listed entries. These labels reflect the resource's published inventory; the NID, LVC and VID terminology follows PARSEME conventions. No legacy `vmwe` or `nmwe` tags remain in the snapshot.
+
+## Repository data
+
+| File | Contents |
+| --- | --- |
+| [`data/frames.json`](data/frames.json) | All 155 frame entries, including definitions, nested LUs and FEs, published BFN references, relations, example strings, notes and source version text |
+| [`data/lexical_units.json`](data/lexical_units.json) | Flat lexical inventory (1,933 records) |
+| [`data/frame_elements.json`](data/frame_elements.json) | Flat FE inventory (1,400 records), including source text and core-type labels |
+| [`data/lus_source.csv`](data/lus_source.csv) | Tabular LU inventory in UTF-8 |
+| [`data/frame_elements.csv`](data/frame_elements.csv) | Tabular FE inventory in UTF-8 |
+| [`data/frame_status.csv`](data/frame_status.csv) | Per-frame extraction and coverage statistics |
+| [`data/metadata.json`](data/metadata.json) | Snapshot date, source, release metadata, coverage and limitations |
+| [`data/editorial_audit.csv`](data/editorial_audit.csv) | Remaining repeated forms and review items |
+| [`docs/lu-index.html`](docs/lu-index.html) | Standalone, searchable lexical unit index |
+| [`scripts/validate.py`](scripts/validate.py) | Consistency and optional annotation-span validation |
+| [`examples/annotation_example.json`](examples/annotation_example.json) | A constructed, illustrative example; not a corpus gold annotation |
+| [`RELEASE_NOTES_2026-12-24.md`](RELEASE_NOTES_2026-12-24.md) | Release notes for this snapshot |
+
+The previous annotation schema, guidelines and any existing `data/annotations.jsonl` should be retained separately. This data update does not replace the annotated corpus.
 
 ### Data model
 
-- `frames.json`: `id`, `name`, `definition`, `source_url`, `lexical_units`, `frame_elements`, `relations`, extraction-status fields.
-- `lexical_units.json`: one record per LU–frame assignment, with `frame_id`, `lu`, `lemma`, `pos`, `source_url`.
-- `frame_elements.json`: reserved for **reviewed** FE records with `frame_id`, `name`, `core_type`, `definition`. Initially empty because the supplied exports contain no FE data.
-- `annotations.jsonl`: one JSON object per sentence/frame-target annotation. Initially empty.
-- `data/frame_element_candidates.json` (generated later): raw FE section text for human review; not authoritative FE records.
+- **Frames:** `id`, `name`, `published_name`, `definition`, `source_url`, nested `lexical_units` and `frame_elements`, `bfn_reference`, `relations`, `examples`, `notes` and extraction status fields. IDs continue to use frame names from the earlier export. The current published spelling `Judgement_direct_address` is exposed in `published_name`; the machine-readable ID is `Judgment_direct_address`, consistent with the updated LU index and BFN spelling.
+- **LUs:** `frame_id`, `lu`, `lemma`, `pos`, `source_url`, `status`, `source_lu`, `occurrence_in_frame` and `occurrences_of_form_in_frame`. Occurrence numbers disambiguate rows within this snapshot, not senses or genders; they are not permanent LU IDs.
+- **FEs:** `frame_id`, `name`, `core_type`, `definition`, `published_name`, `published_core_type`, `core_type_detail`, `constraint_text`, `definition_status`, `source_text`, `source_url`. Explicit *requires/excludes* notation is separated from the FE label and preserved in the source field. For aggregate statistics, explicitly extra-thematic FEs are counted in the non-core total while their more specific classification is retained. A null FE definition means that the published page supplies no definition.
+- **Frame relations and BFN alignment:** Published relation descriptions and reference strings are preserved. They are **not** asserted to be validated typed graph edges or independently established interlingual equivalences. Missing or template references are represented as absent.
+- **Examples:** Published example strings, including informal FE markup when present, are retained as illustrative source material. They are neither a new offset-annotated corpus nor independent gold annotations. Page provenance is retained; individual example rights and provenance should be reviewed before redistribution.
 
-## Re-extracting frame definitions and frame elements
+## Use and validation
 
-The supplied CSV files contain LU assignments, but **not frame definitions or FE inventories**. The extraction script below attempts to retrieve those sections from the public pages; it has not been verified against the live site in this environment. Run it in Google Colab or on a computer with internet access:
+The JSON files are UTF-8. For example, to retrieve the lexical units and semantic roles of a frame:
 
-```bash
-pip install requests beautifulsoup4
-python scripts/enrich_from_site.py --root . --limit 5
+```python
+import json
+
+with open("data/frames.json", encoding="utf-8") as f:
+    frames = {frame["id"]: frame for frame in json.load(f)}
+
+frame = frames["Behind_the_scenes"]
+print(frame["definition"])
+print([lu["name"] for lu in frame["lexical_units"]])
+print([(fe["name"], fe["core_type"]) for fe in frame["frame_elements"]])
 ```
 
-Inspect `data/enrichment_qa.json` and `data/frame_element_candidates.json`. Review each definition and FE name/type/description against its source page. Then run without `--limit` to attempt all pages. **Do not interpret raw FE text candidates as validated FEs.** Google Sites page structure may require adjustments to the parser.
-
-## Sentence annotation format
-
-The canonical draft representation is **UTF-8 JSON Lines**, one record per target-frame instance, with:
-
-- sentence text, stable annotation ID, frame ID, LU;
-- target span and FE spans using **0-based, end-exclusive Unicode character offsets**;
-- optional GF (grammatical function), PT (phrase type), null-instantiation and provenance layers.
-
-See `docs/ANNOTATION_GUIDELINES.md` and `examples/annotation_example.json`. A sentence containing two frame targets can appear as two annotation records, linked by a shared sentence ID in future releases. Span-based JSON is convenient for Greek text and round-trip conversion. A future converter can provide Berkeley FrameNet XML and/or WebAnno TSV; compatibility is not claimed yet.
-
-## Validation
+From the repository root:
 
 ```bash
 python scripts/validate.py .
 ```
 
-## Publication checklist
+The validator checks cross-file references, counts, LU occurrence numbering, FE inventory consistency, and CSV–JSON consistency. If `data/annotations.jsonl` exists, it also checks frame, LU and FE references and 0-based, end-exclusive Unicode character spans. Existing annotations are never changed by the script. Legacy annotation references may require separate editorial migration. The old enrichment script is not required for this export and should not be run over the new data unless reviewed first.
 
-- [ ] Verify all 108 frame pages and confirm whether `Copy of Frame` is a template.
-- [ ] Extract and manually verify definitions and FEs (including Core/Peripheral/Extra-thematic status).
-- [ ] Add relation types, target frame IDs, and version fields if available.
-- [ ] Check LU/POS normalization and sense identity policy.
-- [ ] Add authentic, licensed and reviewed annotated sentences.
-- [x] Specify CC BY 4.0 as the intended resource license.
-- [ ] Confirm rights in third-party material and complete citation metadata.
-- [ ] Tag a release only after editorial QA.
+## Status and limitations
 
-## Rights and citation
+This is a machine-readable snapshot of editorially developing public pages, not an independently adjudicated complete FrameNet release. Five explicitly marked LU candidates are retained and labelled. The resource lists 1,400 FEs, 118 of which do not yet have a published definition. Some repeated forms need editorial review; some intentionally encode different senses or gender. No persistent sense IDs, verified valency patterns, typed inter-frame graph or newly validated sentence annotations are claimed in this release.
 
-**License: Creative Commons Attribution 4.0 International (CC BY 4.0).** See [`LICENSE`](LICENSE), [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md), and https://creativecommons.org/licenses/by/4.0/. Attribution is required. Confirm ownership and reuse rights for definitions, annotations and imported FrameNet-derived content before public distribution; the stated license cannot override third-party rights.
+## License and attribution
 
+FrameNet-el is made available under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license to the extent that the resource's rights holder can grant those rights. See the [license deed](https://creativecommons.org/licenses/by/4.0/) and [legal code](https://creativecommons.org/licenses/by/4.0/legalcode). Retain the repository's `LICENSE` and `LICENSE-NOTICE.md`. A redistribution should credit FrameNet-el, link to the license, identify modifications, and respect applicable third-party rights, including those in adapted Berkeley FrameNet material and corpus examples.
 
-## How to cite FrameNet-el
+## How to cite
 
-Please cite the specific dataset release used (including its version and permanent DOI once assigned) **and** the relevant scholarly publication(s) below. The draft `CITATION.cff` contains dataset metadata only; dataset creators and a permanent identifier must be confirmed before the public release.
+Please cite the specific FrameNet-el dataset snapshot or release and the relevant scholarly publication(s). Final dataset creator metadata, release tag and any DOI remain subject to maintainer confirmation.
 
 1. Giouli, V., Pilitsidou, V., & Christopoulos, H. (2020). **Greek within the Global FrameNet Initiative: Challenges and Conclusions so Far.** *Proceedings of the International FrameNet Workshop 2020: Towards a Global, Multilingual FrameNet*, 48–55. https://aclanthology.org/2020.framenet-1.7/
 2. Pilitsidou, V., & Giouli, V. (2021). **Frame semantics in the specialized domain of finance: Building a termbase to aid translation.** *Proceedings of the XIX EURALEX International Congress (EURALEX XIX).* [Proceedings PDF](https://www.researchgate.net/profile/Zoe-Gavriilidou/publication/346085030_XIX_Euralex_Proceedings_Lexicography_for_Inclusion/links/5fbab6b3a6fdcc6cc65c70a7/XIX-Euralex-Proceedings-Lexicography-for-Inclusion.pdf#page=265).
 3. Giouli, V., Pilitsidou, V., & Christopoulos, H. (2024). **A FrameNet approach to deep semantics for MWEs.** In *Multiword Expressions in Lexical Resources: Linguistic, Lexicographic, and Computational Perspectives*, 147–168. [Open-access book PDF](https://library.oapen.org/bitstream/handle/20.500.12657/93377/1/external_content.pdf#page=163).
 
-*Bibliographic metadata above is based on the references provided by the resource maintainer; verify final proceedings details, spelling, and publication metadata before public release.*
+The bibliographic information follows the preceding repository package; verify publication metadata and official dataset credits before a formally tagged release.
