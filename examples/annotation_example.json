@@ -4,11 +4,33 @@
   "text": "Η Μαρία εγκατέλειψε την ομάδα.",
   "frame_id": "Abandonment",
   "lu": "εγκαταλείπω.v",
-  "target": {"start": 8, "end": 19, "text": "εγκατέλειψε"},
+  "target": {
+    "start": 8,
+    "end": 19,
+    "text": "εγκατέλειψε"
+  },
   "frame_elements": [
-    {"name": "Agent", "start": 2, "end": 7, "text": "Μαρία", "status": "illustrative_unverified"},
-    {"name": "Theme", "start": 20, "end": 29, "text": "την ομάδα", "status": "illustrative_unverified"}
+    {
+      "name": "Agent",
+      "start": 2,
+      "end": 7,
+      "text": "Μαρία",
+      "status": "illustrative_unverified"
+    },
+    {
+      "name": "Abandoned_entity",
+      "start": 20,
+      "end": 29,
+      "text": "την ομάδα",
+      "status": "illustrative_unverified"
+    }
   ],
-  "annotation_layers": {"gf": [], "pt": []},
-  "provenance": {"source": "constructed_example", "license": "CC0-1.0"}
+  "annotation_layers": {
+    "gf": [],
+    "pt": []
+  },
+  "provenance": {
+    "source": "constructed_example",
+    "license": "CC0-1.0"
+  }
 }
