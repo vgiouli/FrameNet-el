@@ -8,7 +8,7 @@ The machine-readable data in this repository are an export of the publicly avail
 - **Frame index:** [Frame Index](https://sites.google.com/view/framenet-el/data/frame-index)
 - **Lexical unit index:** [LU Index](https://sites.google.com/view/framenet-el/data/lu-index)
 - **Data snapshot:** 24 December 2026
-- **Proposed release tag:** `v0.2.0-draft` (subject to maintainer confirmation)
+- **Release:** `v0.2.0-draft` (subject to maintainer confirmation)
 - **License:** CC BY 4.0, subject to third-party rights and attribution
 
 ## Coverage
